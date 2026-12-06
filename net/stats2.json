@@ -6600,7 +6600,7 @@
     "stats2:Q-U06-024"
    ],
    "en": "mode",
-   "short": "データの中でいちばん多く現れる値（度数分布では度数が最大の階級の階級値）",
+   "short": "データの中でいちばん多く現れる値（階級の幅がそろった度数分布では、度数が最大の階級の階級値）",
    "category": "要約（代表値・ばらつき）",
    "group": "stats2:GRP-sum-center",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-mode.svg",
@@ -7624,7 +7624,7 @@
     "stats2:Q-U08-024"
    ],
    "en": "quartile",
-   "short": "データを小さい順に並べて4等分する位置の値（第1・第2・第3四分位数）",
+   "short": "データを小さい順に並べ、おおよそ4等分する位置の値（第1・第2・第3四分位数）",
    "category": "要約（代表値・ばらつき）",
    "group": "stats2:GRP-sum-pos",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-quartile.svg",
@@ -21753,7 +21753,7 @@
      40
     ],
     "axis_label": "売上（万円）",
-    "note": "4日に同じだけ配り直すと 60÷4＝15。平均15は、3日の10と30の間に来る。中央値と最頻値は10。"
+    "note": "4日に同じだけ配り直すと 60÷4＝15。平均15は、10（3日）と30（1日）の間に来る。中央値と最頻値は10。"
    },
    "conditions_detail": [
     {
