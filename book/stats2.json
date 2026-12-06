@@ -323,9 +323,9 @@
         {
          "t": "fig",
          "id": "FIG-CH08-quartile",
-         "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.svg?v=e644ad908f",
+         "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.svg?v=b4bbdf3c2b",
          "caption": "10人の購入額の箱ひげ図。箱の左端が Q₁、右端が Q₃、箱の中の線が中央値、▲が平均、右の○はひげの外にある17千円（ひげと外れ値の目安は第9章）。箱の範囲に入る人数は、ちょうど半分とは限らない",
-         "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.dark.svg?v=5f20686325"
+         "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.dark.svg?v=96cc7a3f58"
         }
        ]
       },
