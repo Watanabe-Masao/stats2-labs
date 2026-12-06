@@ -6729,7 +6729,7 @@
     "stats2:Q-U08-024"
    ],
    "en": "median",
-   "short": "データを小さい順に並べたとき、真ん中にくる値",
+   "short": "データを小さい順に並べたとき、真ん中にくる値（偶数個なら、数のデータでは真ん中2つの平均）",
    "category": "要約（代表値・ばらつき）",
    "group": "stats2:GRP-sum-center",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-median.svg",
