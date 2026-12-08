@@ -1722,6 +1722,15 @@
        "md": "ⁿ√ は「n 回掛けるとその数になる正の数」（n 乗根）で、2つなら √ と同じである。表計算ソフトでは GEOMEAN 関数で求められ、n 乗根は「^(1/n)」でも計算できる。\n\n正の値については、いつも **H ≦ G ≦ x̄** が成り立ち、等号はすべての値が等しいときだけである。2, 8 でも 3.2 ≦ 4 ≦ 5 になっている。"
       },
       {
+       "t": "fig",
+       "id": "FIG-CH08-means-circle",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-means-circle.svg?v=db33b86fde",
+       "caption": "2つの値 2, 8 を直径に並べた半円。半径が算術平均 x̄、分け目に立てた垂線が幾何平均 G、その垂線の先から引いた半径へ分け目から下ろした垂線で切り取った長さが調和平均 H。長さの並びが H≦G≦x̄ になる",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-means-circle.dark.svg?v=96814f3d47",
+       "w": 360,
+       "h": 372
+      },
+      {
        "t": "box",
        "kind": "deep",
        "title": "2つの値で確かめる",
@@ -1751,6 +1760,19 @@
         {
          "t": "md",
          "md": "r を決めて $\\left(\\frac{1}{n}\\sum x_i^{\\,r}\\right)^{1/r}$ とすると、r＝1 で[[stats2:TERM-mean|算術平均]]、r＝−1 で調和平均、r を 0 に近づけると[[stats2:TERM-geomean|幾何平均]]になる。r が大きいほど大きい値が強く効く。3つの[[stats2:TERM-mean|平均]]は、1つの式の仲間として並んでいる。"
+        },
+        {
+         "t": "fig",
+         "id": "FIG-CH08-genmean",
+         "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-genmean.svg?v=60fa7af0cb",
+         "caption": "2つの値 2, 8 の一般化平均を、r の小さい方から順に並べた。r＝−1・0・1 が調和平均・幾何平均・算術平均で、r を小さくしていくと小さい方の値 2 に、大きくしていくと大きい方の値 8 に近づく（両端の −∞・＋∞ は、r をどこまでも小さく・大きくした行き先）。横の間隔は r の大きさに比例しない",
+         "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-genmean.dark.svg?v=d09dcc4ef4",
+         "w": 360,
+         "h": 258
+        },
+        {
+         "t": "md",
+         "md": "正の値で、すべてが等しくはないとき、r を大きくすると一般化平均は大きくなる（減ることはない）。r を大きくしていくと最大値に、小さくしていくと最小値に近づく。H≦G≦x̄ は、この図で r＝−1・0・1 の点が左から低い順に並ぶことと同じである。値がすべて等しければ、どの r でも同じ値になり、図の線は水平になる。"
         }
        ]
       }
