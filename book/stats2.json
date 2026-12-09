@@ -1622,7 +1622,7 @@
         {
          "t": "code",
          "lang": "python",
-         "code": "import numpy as np\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\nprint(np.percentile(buy, 75))\nprint(np.percentile(buy, 90))"
+         "code": "import numpy as np\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\n# round(…, 2) は小数第2位までに丸める（小数の計算の誤差で 6.1999… と出るのを防ぐ）\nprint(round(np.percentile(buy, 75), 2))\nprint(round(np.percentile(buy, 90), 2))"
         },
         {
          "t": "md",
