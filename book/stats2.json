@@ -2604,7 +2604,7 @@
        "blocks": [
         {
          "t": "md",
-         "md": "下の式とコードは、例題の購入額10件の[[stats2:TERM-data-var|データの分散]]と[[stats2:TERM-data-sd|データの標準偏差]]（どちらもnで割る）を求める。どのソフトでも、[[stats2:TERM-data-var|データの分散]]は20.2、[[stats2:TERM-data-sd|データの標準偏差]]は4.49（小数第2位に丸めた値）になることを確かめよう。\n\nExcelのVAR.P関数とSTDEV.P関数は、nで割った分散とその平方根を返す。2行あるので、[[book:CH-08|第8章]]8.5と同じく、下も空いているセルを選んで貼る。Rのvar() とsd() はn−1で割る（9.5）ので、ここでは「[[stats2:TERM-dev|偏差]]の2乗の[[stats2:TERM-mean|平均]]」をそのまま式に書く。PythonのNumPyのvarとstdは、初めの設定でnで割る。round（ExcelはROUND）は表示を小数第2位までに丸める。"
+         "md": "下の式とコードは、例題の購入額10件の[[stats2:TERM-dev|偏差]]の2乗の和をnで割って[[stats2:TERM-data-var|データの分散]]を求め、その平方根を[[stats2:TERM-data-sd|データの標準偏差]]とする。どのソフトでも、[[stats2:TERM-data-var|データの分散]]は20.2、[[stats2:TERM-data-sd|データの標準偏差]]は4.49（小数第2位に丸めた値）になることを確かめよう。\n\nExcelのVAR.P関数とSTDEV.P関数は、nで割った分散とその平方根を返す。2行あるので、[[book:CH-08|第8章]]8.5と同じく、下も空いているセルを選んで貼る。Rのvar() とsd() はn−1で割る（9.5）ので、ここでは「[[stats2:TERM-dev|偏差]]の2乗の[[stats2:TERM-mean|平均]]」をそのまま式に書く。PythonのNumPyのvarとstdは、初めの設定でnで割った分散と、その平方根を返す。round（ExcelはROUND）は表示を小数第2位までに丸める。"
         },
         {
          "t": "code",
@@ -2683,7 +2683,7 @@
        "blocks": [
         {
          "t": "md",
-         "md": "下の式とコードは、9.4の例題の購入額10件を[[stats2:TERM-sample|標本]]とみて、n−1で割った[[stats2:TERM-unbvar|不偏分散]]とその平方根を求める。どのソフトでも、[[stats2:TERM-unbvar|不偏分散]]は22.44、平方根は4.74（どちらも小数第2位に丸めた値）になることを確かめよう。nで割った[[stats2:TERM-data-var|データの分散]]20.2（9.4）より大きい。\n\nExcelのVAR.S関数とSTDEV.S関数、Rのvar() とsd() は、n−1で割る。PythonのNumPyでは、ddof=1を付けるとn−1で割る（付けないとnで割る）。貼り方と丸め方は9.4と同じ。"
+         "md": "下の式とコードは、9.4の例題の購入額10件を[[stats2:TERM-sample|標本]]とみて、n−1で割った[[stats2:TERM-unbvar|不偏分散]]とその平方根を求める。どのソフトでも、[[stats2:TERM-unbvar|不偏分散]]は22.44、平方根は4.74（どちらも小数第2位に丸めた値）になることを確かめよう。nで割った[[stats2:TERM-data-var|データの分散]]20.2（9.4）より大きい。\n\nExcelのVAR.S関数とSTDEV.S関数、Rのvar() とsd() は、[[stats2:TERM-dev|偏差]]の2乗の和をn−1で割った分散と、その平方根を返す。PythonのNumPyのvarとstdでは、ddof=1を付けるとn−1で割る（付けないとnで割る）。貼り方と丸め方は9.4と同じ。"
         },
         {
          "t": "code",
