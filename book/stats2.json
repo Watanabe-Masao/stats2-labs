@@ -1547,7 +1547,37 @@
       },
       {
        "t": "md",
-       "md": "客10人の購入額1, 1, 2, 2, 2, 3, 3, 4, 5, 17（千円）では、2千円が3人で最も多いので、[[stats2:TERM-mode|最頻値]]は**2千円**である。[[stats2:TERM-mean|平均]]4千円・[[stats2:TERM-median|中央値]]2.5千円とは、また違う値になる。\n\n[[stats2:TERM-mode|最頻値]]には、[[stats2:TERM-mean|平均]]や[[stats2:TERM-median|中央値]]にない強みがある。数でないデータにも使えることである。ある日に売れたシャツの色が、赤12枚・青30枚・白18枚だったとする。色は名前で区別するだけのデータで、[[stats2:TERM-scale|尺度]]でいえば名義尺度にあたり（[[book:CH-05|第5章]]）、足すことも並べることもできないので、[[stats2:TERM-mean|平均]]も[[stats2:TERM-median|中央値]]も求められない。それでも「最もよく売れた色は青」とは言える。売れ筋・人気のサイズ・最も多い回答のように、いちばん多いものを知りたいときの代表値が[[stats2:TERM-mode|最頻値]]である。"
+       "md": "客10人の購入額1, 1, 2, 2, 2, 3, 3, 4, 5, 17（千円）では、2千円が3人で最も多いので、[[stats2:TERM-mode|最頻値]]は**2千円**である。[[stats2:TERM-mean|平均]]4千円・[[stats2:TERM-median|中央値]]2.5千円とは、また違う値になる。"
+      },
+      {
+       "t": "box",
+       "kind": "toggle",
+       "title": "Excel・R・Pythonで確かめる",
+       "blocks": [
+        {
+         "t": "md",
+         "md": "下の式とコードは、購入額10件の[[stats2:TERM-mode|最頻値]]を求める。[[stats2:TERM-mode|最頻値]]が1つのデータなので、どのソフトでも2千円になることを確かめよう（Pythonは[2]、Rは\"2\"のように出す）。貼り方は8.2と同じ。\n\nExcelのMODE.SNGL関数は[[stats2:TERM-mode|最頻値]]を返す。ただし、[[stats2:TERM-mode|最頻値]]が2つ以上あっても1つしか返さない（下の注意）。Rには[[stats2:TERM-mode|最頻値]]を返す関数がないので、table() で値ごとの回数を数え、回数がいちばん多い値の名前を取り出す（Rのmode() は[[stats2:TERM-mode|最頻値]]ではなく、データの型を返す）。PythonはNumPyを使わず、初めから付いているstatisticsのmultimodeを使う。[[stats2:TERM-mode|最頻値]]が2つ以上なら、全部が並んで出る。"
+        },
+        {
+         "t": "code",
+         "lang": "excel",
+         "code": "=MODE.SNGL({1,1,2,2,2,3,3,4,5,17})"
+        },
+        {
+         "t": "code",
+         "lang": "r",
+         "code": "buy <- c(1, 1, 2, 2, 2, 3, 3, 4, 5, 17)\nnames(which(table(buy) == max(table(buy))))"
+        },
+        {
+         "t": "code",
+         "lang": "python",
+         "code": "from statistics import multimode\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\nprint(multimode(buy))"
+        }
+       ]
+      },
+      {
+       "t": "md",
+       "md": "[[stats2:TERM-mode|最頻値]]には、[[stats2:TERM-mean|平均]]や[[stats2:TERM-median|中央値]]にない強みがある。数でないデータにも使えることである。ある日に売れたシャツの色が、赤12枚・青30枚・白18枚だったとする。色は名前で区別するだけのデータで、[[stats2:TERM-scale|尺度]]でいえば名義尺度にあたり（[[book:CH-05|第5章]]）、足すことも並べることもできないので、[[stats2:TERM-mean|平均]]も[[stats2:TERM-median|中央値]]も求められない。それでも「最もよく売れた色は青」とは言える。売れ筋・人気のサイズ・最も多い回答のように、いちばん多いものを知りたいときの代表値が[[stats2:TERM-mode|最頻値]]である。"
       },
       {
        "t": "box",
@@ -1790,7 +1820,37 @@
       },
       {
        "t": "md",
-       "md": "ⁿ√ は「n回掛けるとその数になる正の数」（n乗根）で、2つなら √ と同じである。表計算ソフトではGEOMEAN関数で求められ、n乗根は「^(1/n)」でも計算できる。\n\n正の値については、いつもH ≦ G ≦ x̄ が成り立ち、等号はすべての値が等しいときだけである。2, 8でも3.2 ≦ 4 ≦ 5になっている。"
+       "md": "ⁿ√ は「n回掛けるとその数になる正の数」（n乗根）で、2つなら √ と同じである。表計算ソフトではGEOMEAN関数で求められ、n乗根は「^(1/n)」でも計算できる。"
+      },
+      {
+       "t": "box",
+       "kind": "toggle",
+       "title": "Excel・R・Pythonで確かめる",
+       "blocks": [
+        {
+         "t": "md",
+         "md": "下の式とコードは、2, 8の[[stats2:TERM-geomean|幾何平均]]を求める。どのソフトでも4になることを確かめよう（Pythonは4.0のように小数で出す）。貼り方は8.2と同じ。\n\nExcelのGEOMEAN関数は[[stats2:TERM-geomean|幾何平均]]を返す。Rには[[stats2:TERM-geomean|幾何平均]]の関数がないので、積（prod）のn乗根を「^(1/n)」で式に書く。PythonはNumPyを使わず、初めから付いているstatisticsのgeometric_meanを使う。"
+        },
+        {
+         "t": "code",
+         "lang": "excel",
+         "code": "=GEOMEAN({2,8})"
+        },
+        {
+         "t": "code",
+         "lang": "r",
+         "code": "x <- c(2, 8)\nprod(x)^(1/length(x))"
+        },
+        {
+         "t": "code",
+         "lang": "python",
+         "code": "from statistics import geometric_mean\nx = [2, 8]\nprint(geometric_mean(x))"
+        }
+       ]
+      },
+      {
+       "t": "md",
+       "md": "正の値については、いつもH ≦ G ≦ x̄ が成り立ち、等号はすべての値が等しいときだけである。2, 8でも3.2 ≦ 4 ≦ 5になっている。"
       },
       {
        "t": "fig",
