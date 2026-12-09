@@ -1381,6 +1381,32 @@
          "md": "ある日の客10人の購入額（千円）は1, 1, 2, 2, 2, 3, 3, 4, 5, 17だった。[[stats2:TERM-mean|平均]]を求めよ。\n\n合計は40、人数は10なので、[[stats2:TERM-mean|平均]]は40÷10＝**4千円**。"
         }
        ]
+      },
+      {
+       "t": "box",
+       "kind": "toggle",
+       "title": "Excel・R・Pythonで確かめる",
+       "blocks": [
+        {
+         "t": "md",
+         "md": "下の式とコードは、例題の購入額10件の[[stats2:TERM-mean|平均]]を求める。どのソフトでも4千円になることを確かめよう（Pythonは4.0のように小数で出す）。値は式とコードの中に書いてあるので、コピーして貼るとそのまま動く。\n\nExcel・Googleスプレッドシートでは、空いているセルを1つ選び、セルの中に入らずに貼る。{ }の中は購入額の一覧である。Rではコンソールに貼る。「[1]」の右に出る数が答えである。PythonではNumPy（数の計算をまとめた部品）を使う。NumPyが入っていない所では、Pythonに初めから付いているstatisticsのmeanでも同じ値になる。"
+        },
+        {
+         "t": "code",
+         "lang": "excel",
+         "code": "=AVERAGE({1,1,2,2,2,3,3,4,5,17})"
+        },
+        {
+         "t": "code",
+         "lang": "r",
+         "code": "buy <- c(1, 1, 2, 2, 2, 3, 3, 4, 5, 17)\nmean(buy)"
+        },
+        {
+         "t": "code",
+         "lang": "python",
+         "code": "import numpy as np\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\nprint(np.mean(buy))"
+        }
+       ]
       }
      ],
      "no": "8.2",
@@ -1443,6 +1469,32 @@
        "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U06-concept.dark.svg?v=f0809c7cdf",
        "w": 360,
        "h": 253
+      },
+      {
+       "t": "box",
+       "kind": "toggle",
+       "title": "Excel・R・Pythonで確かめる",
+       "blocks": [
+        {
+         "t": "md",
+         "md": "下の式とコードは、例題2の購入額10件の[[stats2:TERM-median|中央値]]を求める。並べ替えなくてよい。どのソフトでも2.5千円になることを確かめよう。貼り方は8.2と同じで、ExcelのMEDIAN関数は[[stats2:TERM-median|中央値]]を返す。"
+        },
+        {
+         "t": "code",
+         "lang": "excel",
+         "code": "=MEDIAN({1,1,2,2,2,3,3,4,5,17})"
+        },
+        {
+         "t": "code",
+         "lang": "r",
+         "code": "buy <- c(1, 1, 2, 2, 2, 3, 3, 4, 5, 17)\nmedian(buy)"
+        },
+        {
+         "t": "code",
+         "lang": "python",
+         "code": "import numpy as np\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\nprint(np.median(buy))"
+        }
+       ]
       },
       {
        "t": "box",
@@ -1607,7 +1659,7 @@
        "blocks": [
         {
          "t": "md",
-         "md": "下の式とコードは、購入額10件の0.75[[stats2:TERM-quantile|分位点]]と0.9[[stats2:TERM-quantile|分位点]]を、上のp[[stats2:TERM-quantile|分位点]]の決め方（1＋p(n−1) 番目の補間）で求める。どのソフトでも、順に3.75千円と6.2千円になることを確かめよう。この本で上半分の[[stats2:TERM-median|中央値]]として求めた第3[[stats2:TERM-quartile|四分位数]]は4千円だった。求め方が違うので値も違う。\n\nExcel・Googleスプレッドシートでは、下も空いているセルを1つ選び、セルの中に入らずに貼る。2行が1つのセルに入ったときは、式を1行ずつ別のセルへ貼る。{ }の中は購入額の一覧である（QUARTILE.INC関数は「第3[[stats2:TERM-quartile|四分位数]]」の名前で、この0.75[[stats2:TERM-quantile|分位点]]を返す）。Rではコンソールに貼る。「75%」「90%」の下に出る数が答えである。PythonではNumPy（数の計算をまとめた部品）を使い、位置を75・90のように百分率で渡す。NumPyが入っていない所では、Pythonに初めから付いているstatisticsのquantiles（method=\"inclusive\"）でも同じ値になる。"
+         "md": "下の式とコードは、購入額10件の0.75[[stats2:TERM-quantile|分位点]]と0.9[[stats2:TERM-quantile|分位点]]を、上のp[[stats2:TERM-quantile|分位点]]の決め方（1＋p(n−1) 番目の補間）で求める。どのソフトでも、順に3.75千円と6.2千円になることを確かめよう。この本で上半分の[[stats2:TERM-median|中央値]]として求めた第3[[stats2:TERM-quartile|四分位数]]は4千円だった。求め方が違うので値も違う。\n\nExcel・Googleスプレッドシートでは、下も空いているセルを1つ選び、セルの中に入らずに貼る。2行が1つのセルに入ったときは、式を1行ずつ別のセルへ貼る。{ }の中は購入額の一覧である（QUARTILE.INC関数は「第3[[stats2:TERM-quartile|四分位数]]」の名前で、この0.75[[stats2:TERM-quantile|分位点]]を返す）。Rではコンソールに貼る。「75%」「90%」の下に出る数が答えである。PythonではNumPyを使い、位置を75・90のように百分率で渡す。NumPyが入っていない所では、Pythonに初めから付いているstatisticsのquantiles（method=\"inclusive\"）でも同じ値になる。"
         },
         {
          "t": "code",
