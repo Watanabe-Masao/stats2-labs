@@ -1607,7 +1607,26 @@
        "blocks": [
         {
          "t": "md",
-         "md": "表計算ソフト（Excel・Googleスプレッドシート）には、[[stats2:TERM-quartile|四分位数]]を求める関数（計算をまとめて行う命令）がある。QUARTILE.INC関数は、セルに =QUARTILE.INC(データのセル, 3) と書くとQ₃ を返す（3の所を1にするとQ₁）。この関数は[[stats2:TERM-quartile|四分位数]]にも上のp[[stats2:TERM-quantile|分位点]]の決め方（「1＋p(n−1) 番目」の補間）を使うので、購入額では3.75になる。関数は「[[stats2:TERM-quartile|四分位数]]」と呼ぶが、決め方はこの本の0.75[[stats2:TERM-quantile|分位点]]と同じである。レポートには、たとえば「第3[[stats2:TERM-quartile|四分位数]]3.75千円（ExcelのQUARTILE.INC関数で求めた）」と、値と方式を1行で書く。PERCENTILE.INC関数（=PERCENTILE.INC(データのセル, 0.9)）は、p[[stats2:TERM-quantile|分位点]]を同じ決め方で返す。QUARTILE.EXC関数は、0と1の端を含まない別の決め方を使うので、値が違うことがある。Rのquantile() とPythonのnumpy.percentileも、初めの設定では同じ補間を使う。"
+         "md": "表計算ソフト（Excel・Googleスプレッドシート）には、[[stats2:TERM-quartile|四分位数]]を求める関数（計算をまとめて行う命令）がある。QUARTILE.INC関数は、セルに =QUARTILE.INC(データのセル, 3) と書くとQ₃ を返す（3の所を1にするとQ₁）。この関数は[[stats2:TERM-quartile|四分位数]]にも上のp[[stats2:TERM-quantile|分位点]]の決め方（「1＋p(n−1) 番目」の補間）を使うので、購入額では3.75になる。関数は「[[stats2:TERM-quartile|四分位数]]」と呼ぶが、決め方はこの本の0.75[[stats2:TERM-quantile|分位点]]と同じである。PERCENTILE.INC関数（=PERCENTILE.INC(データのセル, 0.9)）は、p[[stats2:TERM-quantile|分位点]]を同じ決め方で返す。QUARTILE.EXC関数は、0と1の端を含まない別の決め方を使うので、値が違うことがある。Rのquantile() とPythonのnumpy.percentileも、初めの設定では同じ補間を使う。\n\n下の式とコードは、購入額の10人分の値を中に書いてあるので、コピーして貼るとそのまま動く。Excelの式は空いたセルに貼る（データのセルの代わりに、値を { } で囲んで並べている）。どれで求めても、Q₃ が3.75、0.9[[stats2:TERM-quantile|分位点]]が6.2になることを確かめよう（Rは「75%」のような位置の名前を添えて出す）。"
+        },
+        {
+         "t": "code",
+         "lang": "excel",
+         "code": "=QUARTILE.INC({1,1,2,2,2,3,3,4,5,17},3)\n=PERCENTILE.INC({1,1,2,2,2,3,3,4,5,17},0.9)"
+        },
+        {
+         "t": "code",
+         "lang": "r",
+         "code": "buy <- c(1, 1, 2, 2, 2, 3, 3, 4, 5, 17)\nquantile(buy, 0.75)\nquantile(buy, 0.9)"
+        },
+        {
+         "t": "code",
+         "lang": "python",
+         "code": "import numpy as np\nbuy = [1, 1, 2, 2, 2, 3, 3, 4, 5, 17]\nprint(np.percentile(buy, 75))\nprint(np.percentile(buy, 90))"
+        },
+        {
+         "t": "md",
+         "md": "レポートには、たとえば「第3[[stats2:TERM-quartile|四分位数]]3.75千円（ExcelのQUARTILE.INC関数で求めた）」と、値と方式を1行で書く。"
         }
        ]
       },
