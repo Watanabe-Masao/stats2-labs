@@ -142,6 +142,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 .lk-in{animation:lk-in var(--dur) var(--ease)}
 @keyframes lk-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important}}
+/* 動く数は字の幅をそろえる（値が変わっても横にずれない。issue 761） */
+.res, .lk-formula, svg text{font-variant-numeric:tabular-nums}
 .chip{display:inline-block;padding:1px 7px;margin:2px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-family:ui-monospace,Menlo,monospace;font-size:13px}
 .grp{padding:4px 6px;border-radius:8px;margin:4px 0;border-left:5px solid var(--acc);background:var(--card)}
 .grp:nth-child(even){border-left-color:var(--mut)}
@@ -302,6 +304,8 @@ function show(k,ease){cur=k;order.forEach(m=>{const e=$("m-"+m);e.style.display=
 document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.m===k));
 if(modes[k].render)modes[k].render();live();}
 function fmtNum(v){if(typeof v!=="number")return String(v);return String(+v.toFixed(3));}
+function fixed(v,d){if(!isFinite(v))return "—";const s=v.toFixed(d);return Number(s)===0?(0).toFixed(d):s;}
+function approx(v,d,sep){const s=fixed(v,d),x=sep?Number(s).toLocaleString("ja-JP",{minimumFractionDigits:d,maximumFractionDigits:d}):s;return (Math.abs(Number(s)-v)>1e-9*Math.max(1,Math.abs(v))?"≈":"")+x;}
 function stepper(input,onchange){
 const wrap=document.createElement("div");wrap.className="lk-step ctl";
 const name=document.createElement("span");name.className="lk-name";name.textContent=input.dataset.name||"";
@@ -424,7 +428,7 @@ show(m);if(TOUR){tourStart();return;}fixPicks();taskCard();if(cfg.predict)lock(t
 if(!cfg.predict){const t=$("lk-task");if(t&&EMBED)t.after($("lk-bar"));bar();}else $("lk-bar").hidden=true;
 ["input","change","click"].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest(".mode"))moved=true;setTimeout(live,0);}));}
 const rng=seed=>{const R=MLRandom.createRandom(seed);const f=()=>R.next();f.seed=R.seed;f.int=(lo,hi)=>R.int(lo,hi);f.normal=()=>MLRandom.normal(R);f.shuffle=a=>MLRandom.shuffle(R,a);f.sample=(a,k)=>MLRandom.sampleWithout(R,a,k);return f;};
-return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
+return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,fixed,approx,embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
 tour:TOUR?{go:tGo,frame:tFrame,play:tPlay,free:tFree,back:tBack,get state(){return {i:T.i,f:T.f,free:T.free,playing:!!T.timer};}}:null};
 })();
 const $=LK.$,esc=LK.esc;
