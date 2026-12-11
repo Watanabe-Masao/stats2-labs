@@ -6794,7 +6794,7 @@
    "sources": [
     {
      "title": "公式2級範囲表",
-     "locator": "データの記述（代表値）",
+     "locator": "1変数データ（中心傾向の指標）",
      "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
     }
    ],
@@ -6922,7 +6922,7 @@
    "sources": [
     {
      "title": "公式2級範囲表",
-     "locator": "データの記述（代表値）",
+     "locator": "1変数データ（中心傾向の指標）",
      "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
     }
    ],
@@ -22642,7 +22642,7 @@
      "correction": "平均は代表値の1つ。中央値・最頻値も代表値で、外れ値があるときや、いちばん多い値を知りたいときは、平均より目的に合うことがある"
     }
    ],
-   "gist": "明日の売上を見込むのに、客1人あたりの購入額の中央値に客数を掛けると、大きな買い物をした客の分が抜けて、合計を少なく見積もる。合計を戻したいなら平均を使う。代表値は、何を代表させたいかを決めてから選ぶ。",
+   "gist": "客1人あたりの購入額の中央値に客数を掛けても、売上の合計には戻らない（多くなることも少なくなることもある）。同じお客さんの購入額を合計に戻すなら、1人あたりの算術平均×客数。明日の売上を見込むなら、明日の客数と1人あたりの購入額を別に見積もる。",
    "question": "たくさんの値を1つの数で言うとき、どの数を選べばよい？",
    "conditions_detail": [
     {
@@ -22663,8 +22663,13 @@
    "sources": [
     {
      "title": "公式2級範囲表",
-     "locator": "データの記述（代表値）",
+     "locator": "1変数データ（中心傾向の指標）",
      "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
+    },
+    {
+     "title": "公式3級範囲表",
+     "locator": "データの代表値（代表値とその利用法）",
+     "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade3_hani_20181214.pdf"
     }
    ],
    "basis": {
@@ -22914,7 +22919,7 @@
    "sources": [
     {
      "title": "公式2級範囲表",
-     "locator": "データの記述（代表値）",
+     "locator": "1変数データ（中心傾向の指標）",
      "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
     }
    ],
@@ -24333,7 +24338,7 @@
    "sources": [
     {
      "title": "公式2級範囲表",
-     "locator": "データの記述（代表値）",
+     "locator": "1変数データ（散らばりなどの指標：四分位範囲・箱ひげ図）",
      "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
     }
    ],
