@@ -4458,7 +4458,7 @@
     "id": "stats2:GRP-data-whole",
     "category": "データと変数",
     "name": "全体と一部",
-    "summary": "調べたい全体と取り出した一部、それぞれの性質を表す値"
+    "summary": "調べたい全体と取り出した一部、その1つ1つ（個体）と、それぞれの性質を表す値"
    },
    {
     "id": "stats2:GRP-data-var",
@@ -5514,7 +5514,7 @@
    "id": "stats2:TERM-sample",
    "name": "標本",
    "status": "filled",
-   "version": 1,
+   "version": 2,
    "units": [
     "stats2:U03",
     "stats2:U17"
@@ -5590,7 +5590,8 @@
    "basis": {
     "text": "母集団について調べるために（実際には抽出枠から）n 回選んだ個体（復元抽出では重なりうる）の、調べる変数の値を並べた組 X₁, …, Xₙ（どの個体が選ばれるかの偶然で値が決まる。選ばれた個体の集まり S は、標本の選ばれ方の結果として文の中で言う。n を標本の大きさと呼び、観測したあとの値 x₁, …, xₙ も同じ名前で呼ぶ）",
     "terms": [
-     "stats2:TERM-population"
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
     ]
    },
    "forms": [
@@ -6308,10 +6309,67 @@
    ]
   },
   {
+   "id": "stats2:TERM-individual",
+   "name": "個体",
+   "status": "filled",
+   "version": 1,
+   "units": [],
+   "problems": [],
+   "en": "individual",
+   "short": "調べる対象の1つ1つ（人・店・日など）で、個体ごとに1行で書いた表では1行にあたるもの",
+   "category": "データと変数",
+   "group": "stats2:GRP-data-whole",
+   "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-individual.svg",
+   "definition": "調べる対象の1つ1つ。変数はどの個体にも値を1つ対応させ、個体ごとに1行で書いた表では1行が1つの個体にあたる（度数分布表・クロス集計表の1行は個体ではない）。何を個体にするか（人・店・日・レシートなど）は、調べる目的で決める。",
+   "principle": "変数の値は個体ごとに決まるので、何を個体にするかで、同じ記録から作る表と、そこから求める数の意味が変わる。客を個体にすれば1人あたりの数、日を個体にすれば1日あたりの数になる。個体を決めてから変数を決める。",
+   "conditions": {
+    "math": [
+     "個体ごとに1行で書いた表では、どの個体もほかの個体と区別でき、同じ個体を2行に分けない（復元抽出の標本のように、同じ個体を選び直すと決めた場合を除く）"
+    ],
+    "data": [
+     "1行が何を表すか（人か・来店か・日か）を、表の見出しや注で確かめる",
+     "同じ個体が2回入っていないか（重複）を確かめる"
+    ]
+   },
+   "example": "ある日のレシートを1枚1行に並べると、個体はレシート（1回の買い物）で、購入額の平均は「1回の買い物あたり」の額になる。",
+   "counterexample": "同じレシートを客ごとにまとめ直すと（同じ客が2回来ていれば1行にまとめる）、個体は客になり、平均は「1人あたり」の額になる。同じ記録から出しても、2回来た客がいれば2つの平均は違う数になり、そのまま比べられない。",
+   "misconceptions": [
+    {
+     "misconception": "個体は人のこと",
+     "correction": "店・日・商品・レシートも個体になる。何を1行にするかは、調べる目的で決める"
+    }
+   ],
+   "gist": "チェーン全体の1か月の売上の記録は、1日を1つにして並べれば「1日あたり」の売上、1店を1つにして並べれば「1店あたり」の売上になる。どちらで出した数かを書かずに先月と比べると、数え方の違いを売上の増減と取り違える。",
+   "question": "データの表の1行は、何を表す？",
+   "conditions_detail": [
+    {
+     "text": "個体ごとに1行で書いた表では、どの個体もほかの個体と区別でき、同じ個体を2行に分けない（復元抽出の標本のように、同じ個体を選び直すと決めた場合を除く）",
+     "scope": "math",
+     "kind": "要件",
+     "outside": "同じ客を来店のたびに1行にすると、客を個体にした表ではなく、来店を個体にした表になる。どちらを個体にしたかを書いてから数える"
+    },
+    {
+     "text": "1行が何を表すか（人か・来店か・日か）を、表の見出しや注で確かめる",
+     "scope": "data"
+    },
+    {
+     "text": "同じ個体が2回入っていないか（重複）を確かめる",
+     "scope": "data"
+    }
+   ],
+   "basis": {
+    "text": "調べる対象の1つ1つ（人・店・日・レシートなど）。何を1つの個体にするかは、調べる目的で決める",
+    "terms": []
+   },
+   "forms": [
+    "event"
+   ]
+  },
+  {
    "id": "stats2:TERM-variable",
    "name": "変数",
    "status": "filled",
-   "version": 1,
+   "version": 2,
    "units": [],
    "problems": [],
    "en": "variable",
@@ -6338,7 +6396,7 @@
      "correction": "値は分類でもよい（質的変数）。数で書くかどうかではなく、個体ごとに値が1つ決まるかで変数になる"
     }
    ],
-   "gist": "10店のある日の記録を表にした。何を1行にし、何を1列にすれば、店どうしを比べられるかを考える。",
+   "gist": "店ごとの販売個数の列に、ある店だけケースの数を書いていたら、その列は足すことも平均することもできない。1列には、どの店にも同じ決め方・同じ単位で値を入れる。",
    "question": "データの表の1列は、何を表す？",
    "conditions_detail": [
     {
@@ -6356,6 +6414,12 @@
      "scope": "data"
     }
    ],
+   "basis": {
+    "text": "個体（調べる対象の1つ1つ）ごとに値を1つ対応させるもの。データの表では1列にあたる",
+    "terms": [
+     "stats2:TERM-individual"
+    ]
+   },
    "forms": [
     "function"
    ]
@@ -6450,7 +6514,7 @@
    "id": "stats2:TERM-quant",
    "name": "量的変数",
    "status": "filled",
-   "version": 1,
+   "version": 2,
    "units": [
     "stats2:U04"
    ],
@@ -6526,7 +6590,7 @@
     }
    ],
    "basis": {
-    "text": "個体（調べる対象の1つ1つ）ごとに値を1つ対応させる変数のうち、尺度が間隔尺度か比例尺度のもの。値は数量を表し、値どうしの差に意味がある（比例尺度なら比にも意味がある）",
+    "text": "個体（調べる対象の1つ1つ）ごとに値を1つ対応させる変数のうち、尺度が間隔尺度か比例尺度のもの。値は数量を表し、値どうしの差に意味がある（比例尺度なら比にも意味がある）。量が取りうる値で2つに分ける：離散型（数え上げる値。0、1、2、… のように飛び飛びで、間の値を取らない）と連続型（測る値。区間の中のどの値も取りうる）",
     "terms": [
      "stats2:TERM-scale"
     ]
@@ -22548,6 +22612,70 @@
    ]
   },
   {
+   "id": "stats2:TERM-center",
+   "name": "代表値",
+   "status": "filled",
+   "version": 1,
+   "units": [],
+   "problems": [],
+   "en": "representative value",
+   "short": "たくさんの値の「真ん中」「よく出る値」などを、1つの値で表したもの（平均・中央値・最頻値など）",
+   "category": "要約（代表値・ばらつき）",
+   "group": "stats2:GRP-sum-center",
+   "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-center.svg",
+   "definition": "たくさんの値の「真ん中」「よく出る値」など、分布の中心を1つの値で表した要約。平均・中央値・最頻値がその代表で、どれを使うかは何を代表させたいかで決める。",
+   "principle": "代表値は、データのある性質を1つの値に取り出す。取り出したおかげで全部の値を一度に見なくて済むが、取り出さなかった性質（散らばり・山の数・裾の長さ）は消える。だから、何を代表させたいか（合計を戻すか・典型の1件か・いちばん多い値か）と、その値で何が消えるかを一緒に決める。使える代表値は値の種類で決まる（平均は量的変数、幾何平均は正の値、中央値は順序のある値（偶数個で真ん中の2つが違うときは量的な値）、最頻値はどの値でも）。",
+   "conditions": {
+    "math": [
+     "値が1つ以上ある"
+    ],
+    "data": [
+     "散らばり・山の数・裾の長さは代表値に残らないので、図やほかの数で添える",
+     "何を代表させたいかを先に決める（合計を戻すなら平均。典型の1件は、山が1つなら中央値が目安で、山が2つ以上なら1つの値で言わない。いちばん多い値なら最頻値）"
+    ]
+   },
+   "example": "店Aの7日間の販売数 48・50・52・49・51・50・50（個）では、平均・中央値・最頻値がどれも50個で、3つの代表値が重なる。",
+   "counterexample": "店Bの7日間の販売数 10・90・20・80・50・30・70（個）も、平均も中央値も50個で店Aと同じ。それでも店Bは10個の日も90個の日もあり、発注の仕方は変わる。平均・中央値が同じだけでは、2つのデータを「同じ」とは言えない。",
+   "misconceptions": [
+    {
+     "misconception": "代表値は平均のこと",
+     "correction": "平均は代表値の1つ。中央値・最頻値も代表値で、外れ値があるときや、いちばん多い値を知りたいときは、平均より目的に合うことがある"
+    }
+   ],
+   "gist": "明日の売上を見込むのに、客1人あたりの購入額の中央値に客数を掛けると、大きな買い物をした客の分が抜けて、合計を少なく見積もる。合計を戻したいなら平均を使う。代表値は、何を代表させたいかを決めてから選ぶ。",
+   "question": "たくさんの値を1つの数で言うとき、どの数を選べばよい？",
+   "conditions_detail": [
+    {
+     "text": "値が1つ以上ある",
+     "scope": "math",
+     "kind": "要件",
+     "outside": "値が1つもなければ、どの代表値も決まらない"
+    },
+    {
+     "text": "散らばり・山の数・裾の長さは代表値に残らないので、図やほかの数で添える",
+     "scope": "data"
+    },
+    {
+     "text": "何を代表させたいかを先に決める（合計を戻すなら平均。典型の1件は、山が1つなら中央値が目安で、山が2つ以上なら1つの値で言わない。いちばん多い値なら最頻値）",
+     "scope": "data"
+    }
+   ],
+   "sources": [
+    {
+     "title": "公式2級範囲表",
+     "locator": "データの記述（代表値）",
+     "url": "https://www.toukei-kentei.jp/hubfs/files/grade_range/grade2_hani_20181214.pdf"
+    }
+   ],
+   "basis": {
+    "text": "データのたくさんの値を、分布の中心（値を均した値・並びの真ん中・最もよく出る値など）を表す1つの値で表した要約",
+    "terms": []
+   },
+   "forms": [
+    "number"
+   ]
+  },
+  {
    "id": "stats2:TERM-mean",
    "name": "平均（算術平均）",
    "status": "filled",
@@ -28564,6 +28692,28 @@
    ]
   },
   {
+   "id": "stats2:REL-individual-variable",
+   "version": 1,
+   "from": "stats2:TERM-individual",
+   "to": "stats2:TERM-variable",
+   "type": "定める",
+   "description": "変数は、個体ごとに値を1つ対応させるもの。個体が定義に直接出る（何を個体にするかで、変数の値の意味が変わる）。",
+   "units": [
+    "stats2:U04"
+   ]
+  },
+  {
+   "id": "stats2:REL-individual-sample",
+   "version": 1,
+   "from": "stats2:TERM-individual",
+   "to": "stats2:TERM-sample",
+   "type": "定める",
+   "description": "標本は、母集団から選んだ個体の、調べる変数の値を並べた組。選ぶものが個体で、定義に直接出る。",
+   "units": [
+    "stats2:U17"
+   ]
+  },
+  {
    "id": "stats2:REL-variable-qual",
    "version": 1,
    "from": "stats2:TERM-qual",
@@ -28608,8 +28758,52 @@
    ]
   },
   {
+   "id": "stats2:REL-center-mean",
+   "version": 1,
+   "from": "stats2:TERM-mean",
+   "to": "stats2:TERM-center",
+   "type": "一種",
+   "description": "平均は、すべての値の和を個数で割って、合計を均等に分けた値で中心を表す代表値。",
+   "units": [
+    "stats2:U06"
+   ]
+  },
+  {
+   "id": "stats2:REL-center-median",
+   "version": 1,
+   "from": "stats2:TERM-median",
+   "to": "stats2:TERM-center",
+   "type": "一種",
+   "description": "中央値は、値を小さい順に並べた真ん中の位置の値で中心を表す代表値。",
+   "units": [
+    "stats2:U06"
+   ]
+  },
+  {
+   "id": "stats2:REL-center-mode",
+   "version": 1,
+   "from": "stats2:TERM-mode",
+   "to": "stats2:TERM-center",
+   "type": "一種",
+   "description": "最頻値は、いちばん多く現れる値で中心（典型的な値）を表す代表値。度数が最大の値が2つ以上あると1つに決まらないので、1つの値で表せるのは、最も多い値が1つに決まるとき。",
+   "units": [
+    "stats2:U06"
+   ]
+  },
+  {
+   "id": "stats2:REL-center-geomean",
+   "version": 1,
+   "from": "stats2:TERM-geomean",
+   "to": "stats2:TERM-center",
+   "type": "一種",
+   "description": "幾何平均は、正の値の積を保つように均した値で中心を表す代表値（倍率の平均に使う）。",
+   "units": [
+    "stats2:U06"
+   ]
+  },
+  {
    "id": "stats2:REL-median-mean-contrast",
-   "version": 2,
+   "version": 3,
    "from": "stats2:TERM-median",
    "to": "stats2:TERM-mean",
    "type": "比べる",
@@ -28617,7 +28811,7 @@
    "units": [
     "stats2:U06"
    ],
-   "axis": "何で中心を決めるか（値の並び順か、値の和か）",
+   "axis": "外れ値への強さ（端の値を大きくしたとき、代表値が動くか）",
    "gist": "年収のように一部にとても大きな値があると、平均は上に引っ張られる。「ふつうの人」に近いのは中央値のほう。",
    "same": "どちらもデータの中心（代表値）を1つの値で表す（量的なデータで比べるとき、どちらも元の単位の数になる）",
    "differ": "平均はすべての値の和から決まるので、外れ値1つで大きく動く。中央値は並び順だけで決まるので、外れ値の影響を受けにくい。右に裾が長い分布では、平均が中央値より大きくなることが多い（いつもではない）",
@@ -28640,7 +28834,7 @@
    "units": [
     "stats2:U06"
    ],
-   "axis": "何で中心を決めるか（現れる回数か、値の和か）",
+   "axis": "外れ値への強さと、1つに決まるか",
    "gist": "靴屋がいちばん多く仕入れるべきサイズは、売れたサイズの平均ではなく、いちばん多く売れたサイズ（最頻値）。",
    "same": "どちらもデータの中心（代表値）を1つの値で表す（量的なデータで比べるとき、どちらも元の単位の数になる）",
    "differ": "平均はすべての値の和から決まるので、外れ値1つで大きく動く。最頻値はいちばん多く現れる値なので、外れ値には動かないが、度数が同じ値が2つ以上あると1つに決まらない。度数分布表から読む最頻値（階級値）は、階級の分け方で変わる",
@@ -28655,7 +28849,7 @@
   },
   {
    "id": "stats2:REL-mean-dev",
-   "version": 2,
+   "version": 3,
    "from": "stats2:TERM-mean",
    "to": "stats2:TERM-dev",
    "type": "定める",
@@ -29299,7 +29493,7 @@
   },
   {
    "id": "stats2:REL-mean-geomean-contrast",
-   "version": 2,
+   "version": 3,
    "from": "stats2:TERM-mean",
    "to": "stats2:TERM-geomean",
    "type": "比べる",
@@ -29308,7 +29502,7 @@
     "stats2:U05T",
     "stats2:U06"
    ],
-   "axis": "値を足して平均するか、掛けて平均するか",
+   "axis": "どの全体を再現するか（n 個を足した合計か、n 回掛けた全体の倍率か）",
    "gist": "1年目に2倍、2年目に半分になったら、元に戻っている。足し算の平均（1.25倍）では合わず、掛け算の平均（1倍）が合う。",
    "same": "どちらも n 個の値を1つの代表の値にまとめる",
    "differ": "算術平均は値の和を n で割る。幾何平均は正の値の積の n 乗根で、倍率（1＋伸び率）のように掛け算で積み重なる量では、幾何平均の倍率を n 回掛けると全体の倍率に戻る（2倍と半分なら幾何平均は1倍、算術平均は1.25倍）。正の値では幾何平均は算術平均以下（等しいのは全部の値が同じとき）",
@@ -43533,6 +43727,14 @@
    "version": 1
   },
   {
+   "id": "stats2:LRN-remove-center-geomean",
+   "op": "remove",
+   "from": "stats2:TERM-center",
+   "to": "stats2:TERM-geomean",
+   "reason": "幾何平均の基準の定義（正の値の積の n 乗根）は代表値の名前を使わずに読め、第6章は倍率の平均として代表値の名前を出さずに教える。平均・中央値・最頻値は第8章で代表値（8.1）のあとに教えるので外さない。",
+   "version": 1
+  },
+  {
    "id": "stats2:LRN-hist-pdf",
    "op": "add",
    "from": "stats2:TERM-hist",
@@ -44537,6 +44739,18 @@
    "via": "stats2:REL-scale-quant"
   },
   {
+   "from": "stats2:TERM-individual",
+   "to": "stats2:TERM-variable",
+   "source": "candidate",
+   "via": "stats2:REL-individual-variable"
+  },
+  {
+   "from": "stats2:TERM-individual",
+   "to": "stats2:TERM-sample",
+   "source": "candidate",
+   "via": "stats2:REL-individual-sample"
+  },
+  {
    "from": "stats2:TERM-variable",
    "to": "stats2:TERM-qual",
    "source": "candidate",
@@ -44547,6 +44761,24 @@
    "to": "stats2:TERM-quant",
    "source": "candidate",
    "via": "stats2:REL-variable-quant"
+  },
+  {
+   "from": "stats2:TERM-center",
+   "to": "stats2:TERM-mean",
+   "source": "candidate",
+   "via": "stats2:REL-center-mean"
+  },
+  {
+   "from": "stats2:TERM-center",
+   "to": "stats2:TERM-median",
+   "source": "candidate",
+   "via": "stats2:REL-center-median"
+  },
+  {
+   "from": "stats2:TERM-center",
+   "to": "stats2:TERM-mode",
+   "source": "candidate",
+   "via": "stats2:REL-center-mode"
   },
   {
    "from": "stats2:TERM-mean",
