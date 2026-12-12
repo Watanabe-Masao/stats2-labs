@@ -1,0 +1,39 @@
+{
+ "definitions": [
+  {
+   "id": "stats2:ch06:week2-change",
+   "meaning": "いちごのパックの販売数の、1週目から2週目への増減率",
+   "source": {
+    "where": "教科書 第6章 6.4",
+    "what": "増減率＝(後−前)÷前"
+   },
+   "expr": {
+    "call": "C-RELATIVE-CHANGE",
+    "args": [
+     {
+      "call": "P-AT",
+      "args": [
+       {
+        "data": "straw3"
+       },
+       {
+        "num": "0"
+       }
+      ]
+     },
+     {
+      "call": "P-AT",
+      "args": [
+       {
+        "data": "straw3"
+       },
+       {
+        "num": "1"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
