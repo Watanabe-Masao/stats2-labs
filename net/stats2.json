@@ -1,7 +1,7 @@
 {
  "schema": "kn-schema",
  "version": 2,
- "schema_revision": 21,
+ "schema_revision": 23,
  "experiment_revision": 26,
  "course": {
   "id": "stats2",
@@ -25262,8 +25262,8 @@
    "figures": [
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=65b073d984",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=5f4b2e3978",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ],
@@ -26424,8 +26424,8 @@
     },
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=65b073d984",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=5f4b2e3978",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ]
@@ -27985,14 +27985,14 @@
    "figures": [
     {
      "id": "FIG-LAB-tcf-rel-t-normal-tour-1",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-1.svg?v=d17f7562b5",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-1.dark.svg?v=c4c67627f8",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-1.svg?v=4206faba2a",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-1.dark.svg?v=f7c351865e",
      "caption": "自由度5の t 分布（実線）は、標準正規分布（点線）より山が低く、裾が厚い。両側5%の点は 2.571 で、正規の 1.96 より外。"
     },
     {
      "id": "FIG-LAB-tcf-rel-t-normal-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-3.svg?v=3baaf19e9f",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-3.dark.svg?v=1c29bc5685",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-3.svg?v=044b96a4bd",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-normal-tour-3.dark.svg?v=f303888adf",
      "caption": "自由度120では 1.98 で、正規の 1.96 との差は 0.02 ほど。図では見分けにくいが、等しくはならない（自由度を限りなく大きくした極限で標準正規分布になる）。"
     }
    ]
@@ -28288,14 +28288,14 @@
    "figures": [
     {
      "id": "FIG-LAB-two-rel-paired-welch-tour-2",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.svg?v=b921d7282f",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.dark.svg?v=b45ece856a",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.svg?v=2cf78c8b07",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.dark.svg?v=334cfdfd7a",
      "caption": "同じ数を、前と後が別々の10店ずつの2群（どちらも標準偏差10）とみてウェルチで区間を作ると、標準誤差は 4.47、区間は −6.40〜12.40 と広がり、0を含む。店ごとの違いが2群のばらつきに残ったまま。"
     },
     {
      "id": "FIG-LAB-two-rel-paired-welch-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.svg?v=44b0b07e7f",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.dark.svg?v=9c50c9fe36",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.svg?v=824d2ed1a8",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.dark.svg?v=3f568fd4a6",
      "caption": "前と後に相関がなければ、差の標準偏差は √(10²＋10²)≒14.1。区間は −7.09〜13.09 で、自由度が9に減る分、ウェルチより少し広い。10店なら、相関が0.14ほどを超えると対応ありの方が狭い。"
     }
    ]
@@ -28455,14 +28455,14 @@
    "figures": [
     {
      "id": "FIG-LAB-test-rel-pvalue-alpha-tour-2",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-2.svg?v=952f4fbbed",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-2.dark.svg?v=aa53886d28",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-2.svg?v=1044f44d98",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-2.dark.svg?v=9dd9fdff02",
      "caption": "同じデータで、有意水準を1%（境目2.576）にすると、p 値 0.036 は1%より大きく、棄却しない。有意水準は判断の線で、データを見る前に決める数。"
     },
     {
      "id": "FIG-LAB-test-rel-pvalue-alpha-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-3.svg?v=15f9886a12",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-3.dark.svg?v=a3af140606",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-3.svg?v=a66502002d",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-test-rel-pvalue-alpha-tour-3.dark.svg?v=cf594c0698",
      "caption": "有意水準を5%に戻し、別の36人で平均が102.6 だったとする。z＝1.3、p 値は 0.194 に変わり、棄却しない。p 値は標本ごとに変わる数。"
     }
    ]
@@ -30032,8 +30032,8 @@
    "figures": [
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=65b073d984",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=5f4b2e3978",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ]
@@ -30290,8 +30290,8 @@
    "figures": [
     {
      "id": "FIG-LAB-tcf-rel-t-f-tour-1",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-f-tour-1.svg?v=a960e6dcae",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-f-tour-1.dark.svg?v=b91d8eb5cd",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-f-tour-1.svg?v=ae98d5c9a4",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-tcf-rel-t-f-tour-1.dark.svg?v=5c57d53fb4",
      "caption": "自由度9の t 分布で、両側5%の点は 2.262。|T| が 2.262 を超える確率が 5%。"
     },
     {
