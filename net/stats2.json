@@ -10194,7 +10194,7 @@
     "stats2:Q-U07-026"
    ],
    "en": "coefficient of variation",
-   "short": "標準偏差（この教材では s）を平均で割った値で、平均の大きさが違う正の量どうしのばらつきを比べる",
+   "short": "標準偏差（この教材では s）を平均で割った値で、平均の大きさが違う量（0に意味があり、平均が正）どうしのばらつきを比べる",
    "category": "要約（代表値・ばらつき）",
    "group": "stats2:GRP-sum-spread",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-cv.svg",
