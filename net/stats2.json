@@ -5270,6 +5270,14 @@
      "scope": "data"
     }
    ],
+   "figures": [
+    {
+     "id": "FIG-U02-concept",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U02-concept.svg?v=444cd5a492",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U02-concept.dark.svg?v=9cbd7975b1",
+     "caption": "(Σx)² の正方形を、値ごとに区切った。対角の正方形の合計が Σx²、残りの対角以外の長方形が組の積で、足してから2乗するとこの分が入る"
+    }
+   ],
    "sources": [
     {
      "title": "公式2級範囲表",
@@ -5495,6 +5503,14 @@
      "scope": "data"
     }
    ],
+   "figures": [
+    {
+     "id": "FIG-U03-exA",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.svg?v=e6d9c7d3b1",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.dark.svg?v=71a5cd755e",
+     "caption": "協力してくれた10店は全100店の一部。2.4% は10店から計算した統計量で、自分から手を挙げた店なので偏りうる"
+    }
+   ],
    "sources": [
     {
      "title": "公式2級範囲表",
@@ -5587,6 +5603,14 @@
      "scope": "data"
     }
    ],
+   "figures": [
+    {
+     "id": "FIG-U03-exA",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.svg?v=e6d9c7d3b1",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.dark.svg?v=71a5cd755e",
+     "caption": "協力してくれた10店は全100店の一部。2.4% は10店から計算した統計量で、自分から手を挙げた店なので偏りうる"
+    }
+   ],
    "sources": [
     {
      "title": "公式2級範囲表",
@@ -5664,6 +5688,14 @@
     {
      "text": "推し量りたい母数がどの母集団のものかを、標本の取り方といっしょに書く。取った標本が別の集団から来ていれば、推し量れるのはその集団の母数",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-U03-exA",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.svg?v=e6d9c7d3b1",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.dark.svg?v=71a5cd755e",
+     "caption": "協力してくれた10店は全100店の一部。2.4% は10店から計算した統計量で、自分から手を挙げた店なので偏りうる"
     }
    ],
    "sources": [
@@ -5752,6 +5784,14 @@
     {
      "text": "計算に使った値が全部手元にあるかを確かめる。母標準偏差 σ を過去の記録の値で置いたなら、その値を分かっているものとして扱ったことを書く",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-U03-exA",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.svg?v=e6d9c7d3b1",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U03-exA.dark.svg?v=71a5cd755e",
+     "caption": "協力してくれた10店は全100店の一部。2.4% は10店から計算した統計量で、自分から手を挙げた店なので偏りうる"
     }
    ],
    "sources": [
@@ -5965,6 +6005,14 @@
     {
      "text": "同じ要素の重複（2回載っている要素は選ばれやすい）と、対象外の要素（選んだあとで外すと、調べる数が予定より減る）を確かめる",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-U17-concept",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U17-concept.svg?v=9a0b4894ad",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U17-concept.dark.svg?v=6583c3a650",
+     "caption": "母集団（結論を広げたい範囲）の中に抽出枠（選べる一覧）、その中に標本（調べた一部）。枠の中の店は単純無作為抽出で同じ確率 0.1、枠の外の5店は確率0"
     }
    ],
    "sources": [
@@ -22476,6 +22524,14 @@
      "scope": "data"
     }
    ],
+   "figures": [
+    {
+     "id": "FIG-CH02-census",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.svg?v=da6abec083",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.dark.svg?v=bd26393d90",
+     "caption": "全数調査は、全部の値が正しく集まれば母数をそのまま計算できる。標本調査は手早いが、どの店が入ったか（選ばれ方）で数がずれうる"
+    }
+   ],
    "sources": [
     {
      "title": "公式2級範囲表",
@@ -22540,6 +22596,14 @@
      "scope": "data"
     }
    ],
+   "figures": [
+    {
+     "id": "FIG-CH02-census",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.svg?v=da6abec083",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.dark.svg?v=bd26393d90",
+     "caption": "全数調査は、全部の値が正しく集まれば母数をそのまま計算できる。標本調査は手早いが、どの店が入ったか（選ばれ方）で数がずれうる"
+    }
+   ],
    "sources": [
     {
      "title": "公式2級範囲表",
@@ -22602,6 +22666,14 @@
     {
      "text": "測った場所や道具（検査機器・アンケート）ではなく、処理の割り当てを誰がしたかで分ける",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-CH03-obsexp",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "caption": "店が自分で決めると、大きい店ほど処理を受け、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
@@ -22670,6 +22742,14 @@
     {
      "text": "処理のほかに、処理を受けた群だけ（前と後の比べでは、その間）に一緒に変わったこと（担当者・時期・季節）がないかを確かめる",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-CH03-obsexp",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "caption": "店が自分で決めると、大きい店ほど処理を受け、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
@@ -22762,6 +22842,14 @@
     {
      "text": "決まり方がどの要因とも関わらない取り方（くじなど）かを確かめる。そうした取り方なのに群の間に出た差は、偶然のばらつきとして扱う",
      "scope": "data"
+    }
+   ],
+   "figures": [
+    {
+     "id": "FIG-CH03-obsexp",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "caption": "店が自分で決めると、大きい店ほど処理を受け、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
