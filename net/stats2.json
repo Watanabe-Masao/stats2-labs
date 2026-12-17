@@ -31894,9 +31894,9 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=063773af94",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=7c1eb58e10",
-     "caption": "同じ全体（1升が1店。上の行ほど大きい店）。青い升が処理を受けた店、薄い色の升が受けなかった店。観察研究では店が自分で決め、実験研究では本部がくじで決めた"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "caption": "店が自分で決めると、大きい店ほど処理を受け、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ]
   },
@@ -31923,9 +31923,9 @@
    "figures": [
     {
      "id": "FIG-CH02-census",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.svg?v=61fa4339c7",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.dark.svg?v=5297e34fce",
-     "caption": "同じ全体（1升が1店）。全数調査は全部の店を調べ、標本調査は一部の店を選んで調べる"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.svg?v=da6abec083",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH02-census.dark.svg?v=bd26393d90",
+     "caption": "全数調査は、全部の値が正しく集まれば母数をそのまま計算できる。標本調査は手早いが、どの店が入ったか（選ばれ方）で数がずれうる"
     }
    ]
   }
