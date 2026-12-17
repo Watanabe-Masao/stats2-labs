@@ -1,7 +1,7 @@
 {
  "schema": "kn-schema",
  "version": 2,
- "schema_revision": 23,
+ "schema_revision": 24,
  "experiment_revision": 26,
  "course": {
   "id": "stats2",
@@ -134,7 +134,13 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-ratio",
+      "stats2:TERM-eqtransform"
+     ]
+    }
    },
    {
     "id": "stats2:U02",
@@ -263,7 +269,12 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-fact"
+     ]
+    }
    },
    {
     "id": "stats2:U03",
@@ -402,7 +413,15 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-population",
+      "stats2:TERM-sample",
+      "stats2:TERM-parameter",
+      "stats2:TERM-statistic"
+     ]
+    }
    },
    {
     "id": "stats2:U04",
@@ -546,7 +565,14 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-scale",
+      "stats2:TERM-mean",
+      "stats2:TERM-center"
+     ]
+    }
    },
    {
     "id": "stats2:U05",
@@ -715,7 +741,15 @@
       "goal": "統計検定の枠の外。要因の混ざったデータから自分で問いを立てて動かし、統計で言えることと自分の解釈を分けて書く。答えは1つではない。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-freqtable",
+      "stats2:TERM-hist",
+      "stats2:TERM-boxplot",
+      "stats2:TERM-outlier"
+     ]
+    }
    },
    {
     "id": "stats2:U05T",
@@ -849,7 +883,15 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-growth",
+      "stats2:TERM-geomean",
+      "stats2:TERM-ma",
+      "stats2:TERM-acf"
+     ]
+    }
    },
    {
     "id": "stats2:U06",
@@ -993,7 +1035,14 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-mean",
+      "stats2:TERM-median",
+      "stats2:TERM-mode"
+     ]
+    }
    },
    {
     "id": "stats2:U07",
@@ -1137,7 +1186,15 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-var",
+      "stats2:TERM-sd",
+      "stats2:TERM-mean",
+      "stats2:TERM-cv"
+     ]
+    }
    },
    {
     "id": "stats2:U08",
@@ -1276,7 +1333,16 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-mean",
+      "stats2:TERM-sd",
+      "stats2:TERM-outlier",
+      "stats2:TERM-skew",
+      "stats2:TERM-kurt"
+     ]
+    }
    },
    {
     "id": "stats2:U09",
@@ -1415,7 +1481,13 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-perm",
+      "stats2:TERM-comb"
+     ]
+    }
    },
    {
     "id": "stats2:U10",
@@ -1544,7 +1616,14 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-exclusive",
+      "stats2:TERM-indep"
+     ]
+    }
    },
    {
     "id": "stats2:U11",
@@ -1673,7 +1752,13 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-indep"
+     ]
+    }
    },
    {
     "id": "stats2:U12",
@@ -1802,7 +1887,14 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-ratio",
+      "stats2:TERM-prior"
+     ]
+    }
    },
    {
     "id": "stats2:U13",
@@ -1931,7 +2023,17 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-dist",
+      "stats2:TERM-mean",
+      "stats2:TERM-expect",
+      "stats2:TERM-var",
+      "stats2:TERM-sd"
+     ]
+    }
    },
    {
     "id": "stats2:U14",
@@ -2060,7 +2162,15 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-binom",
+      "stats2:TERM-mean",
+      "stats2:TERM-var"
+     ]
+    }
    },
    {
     "id": "stats2:U15",
@@ -2189,7 +2299,13 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-poisson"
+     ]
+    }
    },
    {
     "id": "stats2:U16",
@@ -2318,7 +2434,15 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-prob",
+      "stats2:TERM-normal",
+      "stats2:TERM-std",
+      "stats2:TERM-expo"
+     ]
+    }
    },
    {
     "id": "stats2:U17",
@@ -2447,7 +2571,15 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-population",
+      "stats2:TERM-frame",
+      "stats2:TERM-prob",
+      "stats2:TERM-sample-mean"
+     ]
+    }
    },
    {
     "id": "stats2:U18",
@@ -2576,7 +2708,15 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-mean",
+      "stats2:TERM-se",
+      "stats2:TERM-sd",
+      "stats2:TERM-pop-var"
+     ]
+    }
    },
    {
     "id": "stats2:U19",
@@ -2705,7 +2845,17 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-mean",
+      "stats2:TERM-lln",
+      "stats2:TERM-clt",
+      "stats2:TERM-binom",
+      "stats2:TERM-prob",
+      "stats2:TERM-cc"
+     ]
+    }
    },
    {
     "id": "stats2:U20",
@@ -2834,7 +2984,15 @@
       "goal": "答えが1つに決まらない探究。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えることと解釈を切り分ける。解釈は2つ以上並べ、正解を決めない。",
       "evidence": "探究か課題を1つ行い、統計で言えることと解釈を分けて書いた（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-mean",
+      "stats2:TERM-var",
+      "stats2:TERM-statistic",
+      "stats2:TERM-df"
+     ]
+    }
    },
    {
     "id": "stats2:U21",
@@ -2963,7 +3121,16 @@
       "goal": "答えが1つに決まらない課題。何のために推定するかを決める→仮定を置く→推定量を選ぶ→小さな例で検証する→統計で言えることと解釈を分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-estimator",
+      "stats2:TERM-unbiased",
+      "stats2:TERM-consistency",
+      "stats2:TERM-efficiency",
+      "stats2:TERM-var"
+     ]
+    }
    },
    {
     "id": "stats2:U22",
@@ -3092,7 +3259,14 @@
       "goal": "答えが1つに決まらない課題。だれの何を知りたいかを決める→仮定を置く→区間を作る→統計で言えることと解釈を分ける→次に確かめる記録を書くの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-pop-mean",
+      "stats2:TERM-ci",
+      "stats2:TERM-se"
+     ]
+    }
    },
    {
     "id": "stats2:U23",
@@ -3221,7 +3395,16 @@
       "goal": "答えが1つに決まらない課題。何と何を比べると知りたい効果になるかを決める→仮定を置く→比べ方ごとに差の区間を作る→統計で言えることと解釈を分ける→次に確かめる記録を書くの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-pop-var",
+      "stats2:TERM-mean",
+      "stats2:TERM-indep",
+      "stats2:TERM-var",
+      "stats2:TERM-ci"
+     ]
+    }
    },
    {
     "id": "stats2:U24",
@@ -3350,7 +3533,13 @@
       "goal": "答えが1つに決まらない課題。報告の中で、データを見る前と後に決めたことを分ける→仮定を置く→計画どおりなら何が言えたかを考える→統計で言えることと解釈を分ける→次に確かめる記録を書くの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-statistic",
+      "stats2:TERM-power"
+     ]
+    }
    },
    {
     "id": "stats2:U25",
@@ -3479,7 +3668,13 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-sample",
+      "stats2:TERM-df"
+     ]
+    }
    },
    {
     "id": "stats2:U26",
@@ -3608,7 +3803,14 @@
       "goal": "答えが1つに決まらない課題。問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に進める。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-pop-var",
+      "stats2:TERM-var",
+      "stats2:TERM-statistic"
+     ]
+    }
    },
    {
     "id": "stats2:U27",
@@ -3737,7 +3939,16 @@
       "goal": "統計検定の枠の外。要因の混ざったデータから自分で問いを立てて動かし、統計で言えることと自分の解釈を分けて書く。答えは1つではない。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-expected",
+      "stats2:TERM-indep",
+      "stats2:TERM-df",
+      "stats2:TERM-band",
+      "stats2:TERM-ratio"
+     ]
+    }
    },
    {
     "id": "stats2:U28",
@@ -3866,7 +4077,17 @@
       "goal": "答えが1つに決まらない課題。売上＝客数×客単価のように式で結ばれた量の r を、問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に読む。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-scatter",
+      "stats2:TERM-mean",
+      "stats2:TERM-dev",
+      "stats2:TERM-cov",
+      "stats2:TERM-corr",
+      "stats2:TERM-outlier"
+     ]
+    }
    },
    {
     "id": "stats2:U29",
@@ -3995,7 +4216,15 @@
       "goal": "答えが1つに決まらない課題。今ある店の回帰直線で新しい店を見込むとき、データに何が入っていないかを、問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に考える。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-scatter",
+      "stats2:TERM-resid",
+      "stats2:TERM-r2",
+      "stats2:TERM-extrap"
+     ]
+    }
    },
    {
     "id": "stats2:U30",
@@ -4124,7 +4353,17 @@
       "goal": "答えが1つに決まらない課題。キャンペーンの効果を見る重回帰に何を入れるかを、問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に考える。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-variable",
+      "stats2:TERM-r2",
+      "stats2:TERM-adjr2",
+      "stats2:TERM-dummy",
+      "stats2:TERM-multicol",
+      "stats2:TERM-extrap"
+     ]
+    }
    },
    {
     "id": "stats2:U31",
@@ -4253,7 +4492,12 @@
       "goal": "答えが1つに決まらない課題。くじで選んだ店が断り、代わりの店で聞いた調査の結果を、問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に考え、断った店の扱いと報告する数を選ぶ。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-multistage-sampling"
+     ]
+    }
    },
    {
     "id": "stats2:U32",
@@ -4382,7 +4626,16 @@
       "goal": "答えが1つに決まらない課題。規模の組でくじを引いた実験を、問いを立てる→仮定を置く→方法を組む→小さな例で検証する→統計で言えること・言えないことを切り分けるの順に読み、組を無視した分散分析と組の中の差を比べ、次の実験の組の作り方を選ぶ。",
       "evidence": "課題を1つ作り、検証まで行った（任意）"
      }
-    ]
+    ],
+    "words": {
+     "goal": [
+      "stats2:TERM-randomize",
+      "stats2:TERM-confound",
+      "stats2:TERM-mean",
+      "stats2:TERM-anova",
+      "stats2:TERM-ms"
+     ]
+    }
    }
   ],
   "pillars": [
@@ -4947,7 +5200,20 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-fact"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-comb",
@@ -5195,7 +5461,19 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-perm"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sigma",
@@ -5291,7 +5569,23 @@
    },
    "forms": [
     "operation"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-dist",
+     "stats2:TERM-expect"
+    ],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-fact",
@@ -5437,7 +5731,17 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-population",
@@ -5524,7 +5828,28 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-individual"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-frame",
+     "stats2:TERM-sample",
+     "stats2:TERM-variable",
+     "stats2:TERM-prob"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sample",
@@ -5628,7 +5953,40 @@
    "forms": [
     "number",
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-individual",
+     "stats2:TERM-variable",
+     "stats2:TERM-prob",
+     "stats2:TERM-random-sampling"
+    ],
+    "principle": [
+     "stats2:TERM-population",
+     "stats2:TERM-prob",
+     "stats2:TERM-individual",
+     "stats2:TERM-random-sampling",
+     "stats2:TERM-statistic",
+     "stats2:TERM-rv",
+     "stats2:TERM-parameter"
+    ],
+    "example": [
+     "stats2:TERM-sample-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-population",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-parameter",
@@ -5713,7 +6071,58 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-ratio",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-binom",
+     "stats2:TERM-normal"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample",
+      "stats2:TERM-population",
+      "stats2:TERM-sample-mean",
+      "stats2:TERM-statistic"
+     ],
+     [
+      "stats2:TERM-population",
+      "stats2:TERM-mean",
+      "stats2:TERM-var",
+      "stats2:TERM-ratio",
+      "stats2:TERM-sample",
+      "stats2:TERM-statistic"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-statistic",
@@ -5810,7 +6219,45 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-unbvar"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-unbvar",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-population",
+     "stats2:TERM-mean",
+     "stats2:TERM-sample",
+     "stats2:TERM-rv",
+     "stats2:TERM-sampdist"
+    ],
+    "example": [
+     "stats2:TERM-sample-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample",
+      "stats2:TERM-rv"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sample-space",
@@ -5875,7 +6322,23 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-event"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-event",
@@ -5945,7 +6408,24 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-sample-space"
+    ],
+    "definition": [
+     "stats2:TERM-sample-space"
+    ],
+    "principle": [
+     "stats2:TERM-complement"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-frame",
@@ -6028,7 +6508,38 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-population"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
+    ],
+    "principle": [
+     "stats2:TERM-random-sampling",
+     "stats2:TERM-prob",
+     "stats2:TERM-population",
+     "stats2:TERM-sample"
+    ],
+    "example": [
+     "stats2:TERM-population",
+     "stats2:TERM-ratio",
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-population"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-random-sampling",
@@ -6195,7 +6706,35 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-prob",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-frame",
+     "stats2:TERM-prob",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-sample"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-bias",
@@ -6362,7 +6901,42 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [],
+    "definition": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-expect",
+     "stats2:TERM-parameter",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sample",
+     "stats2:TERM-frame",
+     "stats2:TERM-se"
+    ],
+    "example": [
+     "stats2:TERM-population",
+     "stats2:TERM-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-expect"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample",
+     "stats2:TERM-prob",
+     "stats2:TERM-estimator",
+     "stats2:TERM-expect"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-individual",
@@ -6419,7 +6993,28 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-variable",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-crosstab"
+    ],
+    "principle": [
+     "stats2:TERM-variable"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-variable",
@@ -6478,7 +7073,34 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-individual"
+    ],
+    "principle": [
+     "stats2:TERM-individual",
+     "stats2:TERM-qual",
+     "stats2:TERM-quant",
+     "stats2:TERM-scale"
+    ],
+    "example": [
+     "stats2:TERM-individual"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-qual",
+      "stats2:TERM-individual"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-qual",
@@ -6564,7 +7186,40 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-variable"
+    ],
+    "definition": [
+     "stats2:TERM-individual",
+     "stats2:TERM-variable",
+     "stats2:TERM-scale"
+    ],
+    "principle": [
+     "stats2:TERM-individual",
+     "stats2:TERM-freq",
+     "stats2:TERM-ratio",
+     "stats2:TERM-scale",
+     "stats2:TERM-median",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-median"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-quant",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-quant",
@@ -6653,7 +7308,33 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-variable"
+    ],
+    "definition": [
+     "stats2:TERM-individual",
+     "stats2:TERM-variable",
+     "stats2:TERM-scale"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-dev",
+     "stats2:TERM-scale"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-scale"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-scale",
@@ -6753,7 +7434,24 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-variable"
+    ],
+    "principle": [
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-mode",
@@ -6867,7 +7565,40 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-classmark"
+    ],
+    "definition": [
+     "stats2:TERM-freq",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class",
+     "stats2:TERM-classmark",
+     "stats2:TERM-freqdens"
+    ],
+    "principle": [
+     "stats2:TERM-scale",
+     "stats2:TERM-outlier",
+     "stats2:TERM-freq",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-freq",
+     "stats2:TERM-center",
+     "stats2:TERM-class"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-median",
@@ -6993,7 +7724,35 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-outlier"
+     ],
+     [
+      "stats2:TERM-outlier",
+      "stats2:TERM-mean",
+      "stats2:TERM-center"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-freqtable",
@@ -7110,7 +7869,36 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-relfreq",
+     "stats2:TERM-cumfreq"
+    ],
+    "principle": [
+     "stats2:TERM-class"
+    ],
+    "example": [
+     "stats2:TERM-class"
+    ],
+    "counterexample": [
+     "stats2:TERM-class"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-class",
+      "stats2:TERM-classmark"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-freq",
@@ -7174,7 +7962,34 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-class"
+    ],
+    "short": [
+     "stats2:TERM-class"
+    ],
+    "definition": [
+     "stats2:TERM-quant",
+     "stats2:TERM-class",
+     "stats2:TERM-qual"
+    ],
+    "principle": [
+     "stats2:TERM-relfreq"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-class"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-class",
+      "stats2:TERM-freqdens",
+      "stats2:TERM-relfreq"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-relfreq",
@@ -7245,7 +8060,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-freq",
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-freq",
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-freq"
+    ],
+    "example": [
+     "stats2:TERM-class"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-freq"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-class",
@@ -7315,7 +8156,25 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-freqtable"
+    ],
+    "definition": [
+     "stats2:TERM-freqtable"
+    ],
+    "principle": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-hist",
+     "stats2:TERM-freq"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-freq"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-classmark",
@@ -7380,7 +8239,37 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class"
+    ],
+    "short": [
+     "stats2:TERM-class"
+    ],
+    "definition": [
+     "stats2:TERM-class",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-class",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-class",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-freq",
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-class",
+     "stats2:TERM-mean"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cumfreq",
@@ -7446,7 +8335,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-freq"
+    ],
+    "short": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "principle": [
+     "stats2:TERM-freq",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class"
+    ],
+    "example": [
+     "stats2:TERM-freqtable"
+    ],
+    "counterexample": [
+     "stats2:TERM-class",
+     "stats2:TERM-freqtable"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cumrelfreq",
@@ -7511,7 +8426,32 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-cumfreq",
+     "stats2:TERM-ratio",
+     "stats2:TERM-relfreq"
+    ],
+    "definition": [
+     "stats2:TERM-cumfreq",
+     "stats2:TERM-relfreq",
+     "stats2:TERM-class"
+    ],
+    "principle": [
+     "stats2:TERM-class",
+     "stats2:TERM-median",
+     "stats2:TERM-cumfreq"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-class",
+     "stats2:TERM-median"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-freqdens",
@@ -7572,7 +8512,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-freq",
+     "stats2:TERM-class"
+    ],
+    "short": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-hist"
+    ],
+    "principle": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "example": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "counterexample": [
+     "stats2:TERM-class"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cumgraph",
@@ -7632,7 +8598,33 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-cumfreq",
+     "stats2:TERM-ratio",
+     "stats2:TERM-cumrelfreq"
+    ],
+    "short": [
+     "stats2:TERM-cumrelfreq",
+     "stats2:TERM-cumfreq"
+    ],
+    "definition": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-cumrelfreq",
+     "stats2:TERM-cumfreq",
+     "stats2:TERM-class"
+    ],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-median"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-median",
+     "stats2:TERM-class"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-stem",
@@ -7695,7 +8687,25 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-hist"
+    ],
+    "short": [],
+    "definition": [
+     "stats2:TERM-hist"
+    ],
+    "principle": [
+     "stats2:TERM-median",
+     "stats2:TERM-freq",
+     "stats2:TERM-hist"
+    ],
+    "example": [
+     "stats2:TERM-median"
+    ],
+    "counterexample": []
+   }
   },
   {
    "id": "stats2:TERM-bar",
@@ -7814,7 +8824,31 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-freq"
+    ],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-scale"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [],
+     [],
+     [
+      "stats2:TERM-hist",
+      "stats2:TERM-quant",
+      "stats2:TERM-class",
+      "stats2:TERM-freq"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pie",
@@ -7926,7 +8960,36 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-band",
+     "stats2:TERM-bar"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-bar"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-ratio",
+      "stats2:TERM-bar",
+      "stats2:TERM-band"
+     ],
+     [
+      "stats2:TERM-ratio"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-band",
@@ -8052,7 +9115,30 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ratio"
+    ],
+    "example": [
+     "stats2:TERM-ratio"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-ratio",
+      "stats2:TERM-bar"
+     ],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-line",
@@ -8158,7 +9244,22 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-bar"
+    ],
+    "misconceptions": [
+     [],
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-hist",
@@ -8270,7 +9371,44 @@
    "forms": [
     "function",
     "random_set"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class",
+     "stats2:TERM-freq"
+    ],
+    "short": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-freqtable",
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-relfreq"
+    ],
+    "principle": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-freqdens"
+    ],
+    "example": [
+     "stats2:TERM-freqtable"
+    ],
+    "counterexample": [
+     "stats2:TERM-class",
+     "stats2:TERM-freq",
+     "stats2:TERM-relfreq"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-bar",
+      "stats2:TERM-class",
+      "stats2:TERM-freq"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-boxplot",
@@ -8381,7 +9519,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-quartile",
+     "stats2:TERM-median"
+    ],
+    "definition": [
+     "stats2:TERM-quartile",
+     "stats2:TERM-median",
+     "stats2:TERM-outlier"
+    ],
+    "principle": [
+     "stats2:TERM-median"
+    ],
+    "example": [
+     "stats2:TERM-median"
+    ],
+    "counterexample": [
+     "stats2:TERM-median"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-median"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-quartile",
@@ -8476,7 +9640,26 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-median"
+    ],
+    "principle": [
+     "stats2:TERM-outlier"
+    ],
+    "example": [
+     "stats2:TERM-median"
+    ],
+    "counterexample": [
+     "stats2:TERM-median"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-iqr",
@@ -8613,7 +9796,27 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-quartile"
+    ],
+    "definition": [
+     "stats2:TERM-quartile",
+     "stats2:TERM-boxplot"
+    ],
+    "principle": [
+     "stats2:TERM-outlier"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-boxplot"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-outlier",
@@ -8737,7 +9940,23 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-boxplot",
+     "stats2:TERM-iqr"
+    ],
+    "definition": [
+     "stats2:TERM-boxplot"
+    ],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-ratio",
@@ -8913,7 +10132,22 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-mean"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-point",
@@ -8995,7 +10229,28 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ratio"
+    ],
+    "example": [
+     "stats2:TERM-ratio"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-growth",
@@ -9167,7 +10422,19 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-index",
@@ -9311,7 +10578,21 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-growth"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-dev",
@@ -9393,7 +10674,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-var"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-var",
@@ -9838,7 +11145,33 @@
    "forms": [
     "operation",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-expect",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-expect"
+    ],
+    "principle": [
+     "stats2:TERM-expect"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-indep",
+     "stats2:TERM-cov"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ],
+     [
+      "stats2:TERM-sd"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-unbvar",
@@ -10092,7 +11425,58 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-mean",
+     "stats2:TERM-dev",
+     "stats2:TERM-pop-var"
+    ],
+    "short": [
+     "stats2:TERM-dev",
+     "stats2:TERM-var",
+     "stats2:TERM-indep",
+     "stats2:TERM-sample",
+     "stats2:TERM-expect",
+     "stats2:TERM-pop-var"
+    ],
+    "definition": [
+     "stats2:TERM-dev",
+     "stats2:TERM-var",
+     "stats2:TERM-pop-var",
+     "stats2:TERM-indep",
+     "stats2:TERM-expect"
+    ],
+    "principle": [
+     "stats2:TERM-dev",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-sample",
+     "stats2:TERM-indep",
+     "stats2:TERM-mean",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-prob",
+     "stats2:TERM-population",
+     "stats2:TERM-pop-var",
+     "stats2:TERM-indep",
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample",
+     "stats2:TERM-dev"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sd",
@@ -10232,7 +11616,38 @@
    "forms": [
     "operation",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob",
+     "stats2:TERM-var",
+     "stats2:TERM-expect"
+    ],
+    "definition": [
+     "stats2:TERM-var"
+    ],
+    "principle": [
+     "stats2:TERM-var",
+     "stats2:TERM-expect",
+     "stats2:TERM-mean"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio",
+     "stats2:TERM-normal",
+     "stats2:TERM-uniform"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ],
+     [
+      "stats2:TERM-se",
+      "stats2:TERM-sample-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cv",
@@ -10414,7 +11829,41 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "short": [
+     "stats2:TERM-sd",
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-sd",
+     "stats2:TERM-mean",
+     "stats2:TERM-unbvar"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-ratio"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-ratio",
+      "stats2:TERM-sd"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-unbiased",
@@ -10498,7 +11947,48 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-expect",
+     "stats2:TERM-parameter"
+    ],
+    "definition": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-expect",
+     "stats2:TERM-parameter",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-estimator",
+     "stats2:TERM-pop-mean"
+    ],
+    "example": [
+     "stats2:TERM-indep",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-unbvar",
+     "stats2:TERM-pop-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample",
+     "stats2:TERM-estimator",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-expect"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-parameter",
+      "stats2:TERM-mean",
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-std",
@@ -10726,7 +12216,50 @@
    },
    "forms": [
     "operation"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-rv"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-expect",
+     "stats2:TERM-sd"
+    ],
+    "principle": [
+     "stats2:TERM-expect",
+     "stats2:TERM-sd",
+     "stats2:TERM-normal",
+     "stats2:TERM-std-normal",
+     "stats2:TERM-prob",
+     "stats2:TERM-mean",
+     "stats2:TERM-data-sd",
+     "stats2:TERM-data-std"
+    ],
+    "example": [
+     "stats2:TERM-expect",
+     "stats2:TERM-sd",
+     "stats2:TERM-rv"
+    ],
+    "counterexample": [
+     "stats2:TERM-rv",
+     "stats2:TERM-normal",
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-expo",
+     "stats2:TERM-std-normal"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-normal",
+      "stats2:TERM-sample",
+      "stats2:TERM-sd",
+      "stats2:TERM-t"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-skew",
@@ -10819,7 +12352,40 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-std",
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-dev",
+     "stats2:TERM-data-sd",
+     "stats2:TERM-std",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-std"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-dev"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-dev"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-median"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-kurt",
@@ -10901,7 +12467,44 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "short": [
+     "stats2:TERM-std",
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "definition": [
+     "stats2:TERM-sd",
+     "stats2:TERM-mean",
+     "stats2:TERM-std",
+     "stats2:TERM-normal",
+     "stats2:TERM-expect",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-std"
+    ],
+    "example": [
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-dev",
+     "stats2:TERM-mean",
+     "stats2:TERM-normal",
+     "stats2:TERM-population"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-chisq-uniform",
@@ -10977,7 +12580,31 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-qual",
+     "stats2:TERM-freq"
+    ],
+    "principle": [
+     "stats2:TERM-freq"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-freq"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-freq",
+      "stats2:TERM-ratio"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-normal",
@@ -11599,7 +13226,36 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-indep",
+     "stats2:TERM-clt"
+    ],
+    "example": [
+     "stats2:TERM-binom",
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-expect",
@@ -11998,7 +13654,35 @@
    "forms": [
     "operation",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-prob",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-mean",
+     "stats2:TERM-lln"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-mode",
+     "stats2:TERM-median"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ],
+     [
+      "stats2:TERM-mode"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-geomean",
@@ -12094,7 +13778,37 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-growth",
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-growth"
+    ],
+    "principle": [
+     "stats2:TERM-growth",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-growth",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-growth"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-ma",
@@ -12202,7 +13916,29 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-acf",
@@ -12290,7 +14026,36 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-corr"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-corr"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-corr",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-indep",
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-corr",
@@ -12421,7 +14186,28 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-quant"
+    ],
+    "definition": [
+     "stats2:TERM-quant",
+     "stats2:TERM-variable",
+     "stats2:TERM-cov",
+     "stats2:TERM-sd"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-complement",
@@ -12499,7 +14285,31 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [
+     "stats2:TERM-event",
+     "stats2:TERM-sample-space"
+    ],
+    "definition": [
+     "stats2:TERM-event",
+     "stats2:TERM-sample-space"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-event"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-exclusive",
@@ -12566,7 +14376,33 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [
+     "stats2:TERM-event"
+    ],
+    "definition": [
+     "stats2:TERM-event"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-addition"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-event",
+      "stats2:TERM-prob",
+      "stats2:TERM-complement"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-indep",
@@ -12760,7 +14596,35 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-event",
+     "stats2:TERM-cond",
+     "stats2:TERM-rv",
+     "stats2:TERM-cov",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-event",
+     "stats2:TERM-exclusive"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-exclusive",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cond",
@@ -12933,7 +14797,34 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-sample-space",
+     "stats2:TERM-ratio",
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-bayes",
@@ -13139,7 +15030,39 @@
    ],
    "claims": [
     "stats2:CLM-23"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "definition": [
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "principle": [
+     "stats2:TERM-multiplication",
+     "stats2:TERM-prob",
+     "stats2:TERM-total-prob"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prior",
+     "stats2:TERM-likelihood",
+     "stats2:TERM-posterior"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-prior"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-prior",
@@ -13228,7 +15151,32 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-bayes",
+     "stats2:TERM-posterior",
+     "stats2:TERM-ratio"
+    ],
+    "example": [
+     "stats2:TERM-ratio"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-posterior"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-likelihood",
@@ -13314,7 +15262,33 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-cond"
+    ],
+    "principle": [
+     "stats2:TERM-dist",
+     "stats2:TERM-bayes",
+     "stats2:TERM-prior",
+     "stats2:TERM-posterior"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-rv",
@@ -13513,7 +15487,29 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "definition": [
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-dist"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ],
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-dist",
@@ -13666,7 +15662,33 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-bar"
+     ],
+     [
+      "stats2:TERM-event",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cov",
@@ -14006,7 +16028,37 @@
    "forms": [
     "operation",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-expect"
+    ],
+    "principle": [
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-uncorr",
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-indep"
+     ],
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-binom",
@@ -14668,7 +16720,39 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-comb",
+     "stats2:TERM-prob",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-prob",
+     "stats2:TERM-indep",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-indep",
+     "stats2:TERM-hyper"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-expect",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-poisson",
@@ -14975,7 +17059,33 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-binom",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-ratio",
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-geom",
@@ -15312,7 +17422,33 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "definition": [
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-indep"
+    ],
+    "example": [
+     "stats2:TERM-expect"
+    ],
+    "counterexample": [
+     "stats2:TERM-expect",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-indep",
+      "stats2:TERM-prob"
+     ],
+     [
+      "stats2:TERM-expect"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-negbinom",
@@ -15571,7 +17707,24 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-geom"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-binom"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-hyper",
@@ -15964,7 +18117,28 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-comb",
+     "stats2:TERM-ratio",
+     "stats2:TERM-indep"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-binom",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-binom"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-expo",
@@ -16576,7 +18750,29 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-poisson"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pdf",
@@ -16814,7 +19010,32 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-dist",
+     "stats2:TERM-rv",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-uniform",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-uniform",
@@ -17340,7 +19561,31 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio",
+     "stats2:TERM-normal",
+     "stats2:TERM-sd"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sampdist",
@@ -17416,7 +19661,47 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic",
+     "stats2:TERM-dist"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-parameter",
+     "stats2:TERM-sd",
+     "stats2:TERM-se"
+    ],
+    "example": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-prob",
+     "stats2:TERM-mean",
+     "stats2:TERM-population"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-sd"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample",
+      "stats2:TERM-hist",
+      "stats2:TERM-statistic",
+      "stats2:TERM-sample-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-se",
@@ -17679,7 +19964,51 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-sampdist",
+     "stats2:TERM-sd"
+    ],
+    "definition": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-sampdist",
+     "stats2:TERM-sd",
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-sd",
+     "stats2:TERM-mean",
+     "stats2:TERM-estimator",
+     "stats2:TERM-parameter",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-unbvar"
+    ],
+    "example": [
+     "stats2:TERM-sd",
+     "stats2:TERM-indep",
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-mean",
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-sample"
+     ],
+     [
+      "stats2:TERM-population"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-lln",
@@ -17746,7 +20075,53 @@
    ],
    "claims": [
     "stats2:CLM-20b"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean"
+    ],
+    "definition": [
+     "stats2:TERM-indep",
+     "stats2:TERM-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-indep",
+     "stats2:TERM-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-expect",
+     "stats2:TERM-prob",
+     "stats2:TERM-rv"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-prob",
+     "stats2:TERM-var",
+     "stats2:TERM-se",
+     "stats2:TERM-clt"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-expect",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-indep",
+      "stats2:TERM-prob",
+      "stats2:TERM-pop-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-clt",
@@ -17820,7 +20195,50 @@
    ],
    "claims": [
     "stats2:CLM-6b"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-indep",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-normal"
+    ],
+    "definition": [
+     "stats2:TERM-indep",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-normal"
+    ],
+    "principle": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-lln",
+     "stats2:TERM-std-normal",
+     "stats2:TERM-prob",
+     "stats2:TERM-skew",
+     "stats2:TERM-population"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-expo",
+     "stats2:TERM-normal",
+     "stats2:TERM-skew",
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-indep",
+     "stats2:TERM-normal"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-normal",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cc",
@@ -17891,7 +20309,35 @@
    },
    "forms": [
     "operation"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob",
+     "stats2:TERM-normal"
+    ],
+    "short": [],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-prob",
+     "stats2:TERM-normal"
+    ],
+    "principle": [
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-prob",
+     "stats2:TERM-normal",
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-binom"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-t",
@@ -18024,7 +20470,47 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-normal",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-std"
+    ],
+    "short": [
+     "stats2:TERM-pop-var",
+     "stats2:TERM-unbvar",
+     "stats2:TERM-std",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-df",
+     "stats2:TERM-std-normal"
+    ],
+    "definition": [
+     "stats2:TERM-std-normal",
+     "stats2:TERM-indep",
+     "stats2:TERM-unbvar",
+     "stats2:TERM-std",
+     "stats2:TERM-sample-mean"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-std",
+     "stats2:TERM-normal",
+     "stats2:TERM-df",
+     "stats2:TERM-std-normal"
+    ],
+    "example": [
+     "stats2:TERM-df"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-statistic"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-chi2",
@@ -18138,7 +20624,46 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-std-normal",
+     "stats2:TERM-indep"
+    ],
+    "short": [
+     "stats2:TERM-indep",
+     "stats2:TERM-std-normal",
+     "stats2:TERM-rv"
+    ],
+    "definition": [
+     "stats2:TERM-indep",
+     "stats2:TERM-std-normal",
+     "stats2:TERM-rv",
+     "stats2:TERM-df",
+     "stats2:TERM-unbvar",
+     "stats2:TERM-var"
+    ],
+    "principle": [
+     "stats2:TERM-expect",
+     "stats2:TERM-var",
+     "stats2:TERM-df",
+     "stats2:TERM-clt",
+     "stats2:TERM-normal"
+    ],
+    "example": [
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-f",
@@ -18249,7 +20774,40 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-normal",
+     "stats2:TERM-unbvar"
+    ],
+    "short": [
+     "stats2:TERM-indep",
+     "stats2:TERM-chi2",
+     "stats2:TERM-rv",
+     "stats2:TERM-df"
+    ],
+    "definition": [
+     "stats2:TERM-indep",
+     "stats2:TERM-rv",
+     "stats2:TERM-df",
+     "stats2:TERM-var",
+     "stats2:TERM-sample",
+     "stats2:TERM-unbvar"
+    ],
+    "principle": [],
+    "example": [
+     "stats2:TERM-unbvar"
+    ],
+    "counterexample": [
+     "stats2:TERM-rv",
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-df"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-df",
@@ -18383,7 +20941,39 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-statistic",
+     "stats2:TERM-f"
+    ],
+    "definition": [
+     "stats2:TERM-statistic",
+     "stats2:TERM-dev",
+     "stats2:TERM-f",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-dev",
+     "stats2:TERM-t"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-dev"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-estimator",
@@ -18447,7 +21037,45 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-statistic",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-statistic",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-median",
+     "stats2:TERM-mse"
+    ],
+    "example": [
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-median"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-rv",
+      "stats2:TERM-sample"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pop-mean",
@@ -18468,7 +21096,14 @@
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-pop-mean.svg",
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "correspondence": [
+     "stats2:TERM-population",
+     "stats2:TERM-expect",
+     "stats2:TERM-prob"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pop-var",
@@ -18489,7 +21124,14 @@
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-pop-var.svg",
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "correspondence": [
+     "stats2:TERM-population",
+     "stats2:TERM-var",
+     "stats2:TERM-data-var"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-point-est",
@@ -18556,7 +21198,42 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-estimator"
+    ],
+    "definition": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-estimator",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-se",
+     "stats2:TERM-interval-est"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-data-sd",
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-outlier",
+     "stats2:TERM-estimator",
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-parameter",
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-consistency",
@@ -18633,7 +21310,49 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-mean",
+     "stats2:TERM-sample"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-estimator",
+     "stats2:TERM-parameter"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-estimator",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-var",
+     "stats2:TERM-estimator",
+     "stats2:TERM-mse"
+    ],
+    "example": [
+     "stats2:TERM-indep",
+     "stats2:TERM-var",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-se",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-efficiency",
@@ -18708,7 +21427,43 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-var"
+    ],
+    "definition": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-var"
+    ],
+    "principle": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-median",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-se",
+     "stats2:TERM-median"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-var"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-estimator",
+      "stats2:TERM-mse"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-mse",
@@ -18870,7 +21625,46 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-parameter",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "definition": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-parameter",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "principle": [
+     "stats2:TERM-estimator",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-estimator"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-estimator"
+     ],
+     [
+      "stats2:TERM-estimator",
+      "stats2:TERM-resid",
+      "stats2:TERM-ms",
+      "stats2:TERM-expect",
+      "stats2:TERM-var",
+      "stats2:TERM-df"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-ci",
@@ -18980,7 +21774,48 @@
    },
    "forms": [
     "random_set"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob",
+     "stats2:TERM-conf-level"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic",
+     "stats2:TERM-rv",
+     "stats2:TERM-parameter",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-normal",
+     "stats2:TERM-prob",
+     "stats2:TERM-conf-level"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-se"
+     ],
+     [
+      "stats2:TERM-parameter",
+      "stats2:TERM-pop-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-conf-level",
@@ -19058,7 +21893,40 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-ci",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-ci",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-parameter",
+     "stats2:TERM-prob",
+     "stats2:TERM-ratio",
+     "stats2:TERM-mean"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-parameter",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-paired-t",
@@ -19142,7 +22010,38 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-t"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-se",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-ci"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-df"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-df"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-welch",
@@ -19217,7 +22116,7 @@
     }
    ],
    "basis": {
-    "text": "独立な2群の標本について、H₀：2つの母平均が等しい を、2群の母分散が等しいと仮定せずに、t＝(X̄₁−X̄₂)/√(s₁²/n₁＋s₂²/n₂)（X̄ⱼ・sⱼ² は群ごとの標本平均・不偏分散）で検定する仮説検定",
+    "text": "独立な2群の標本について、H₀：2つの母平均が等しい を、2群の母分散が等しいと仮定せずに、t＝(X̄₁−X̄₂)/√(s₁²/n₁＋s₂²/n₂)（X̄_{j・}s_{j}² は群ごとの標本平均・不偏分散）で検定する仮説検定",
     "terms": [
      "stats2:TERM-test",
      "stats2:TERM-sample-mean",
@@ -19226,7 +22125,47 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-var",
+     "stats2:TERM-mean",
+     "stats2:TERM-t"
+    ],
+    "definition": [
+     "stats2:TERM-indep",
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-var",
+     "stats2:TERM-df"
+    ],
+    "principle": [
+     "stats2:TERM-var",
+     "stats2:TERM-se",
+     "stats2:TERM-df",
+     "stats2:TERM-h0",
+     "stats2:TERM-t"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-df"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep",
+     "stats2:TERM-var",
+     "stats2:TERM-se"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-df",
+      "stats2:TERM-ratio",
+      "stats2:TERM-alpha"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-h0",
@@ -19294,7 +22233,34 @@
    },
    "forms": [
     "proposition"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-test-stat",
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-pop-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-power"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-h1",
@@ -19360,7 +22326,30 @@
    },
    "forms": [
     "proposition"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-h0"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-population"
+    ],
+    "principle": [
+     "stats2:TERM-reject"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-h0",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-test-stat",
@@ -19434,7 +22423,33 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-h0",
+     "stats2:TERM-statistic"
+    ],
+    "definition": [
+     "stats2:TERM-h0"
+    ],
+    "principle": [
+     "stats2:TERM-h0",
+     "stats2:TERM-mean",
+     "stats2:TERM-prob"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-sample"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pvalue",
@@ -19537,7 +22552,32 @@
    "forms": [
     "rv",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-test-stat",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-h0",
+     "stats2:TERM-reject",
+     "stats2:TERM-prob"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-h0",
+      "stats2:TERM-prob"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-alpha",
@@ -19616,7 +22656,34 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-reject",
+     "stats2:TERM-type1",
+     "stats2:TERM-type2"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-h0",
+      "stats2:TERM-prob",
+      "stats2:TERM-power"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-reject",
@@ -19730,7 +22797,33 @@
    },
    "forms": [
     "event"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-test-stat",
+     "stats2:TERM-h0"
+    ],
+    "definition": [
+     "stats2:TERM-test-stat",
+     "stats2:TERM-h0"
+    ],
+    "principle": [
+     "stats2:TERM-h0",
+     "stats2:TERM-test-stat",
+     "stats2:TERM-prob",
+     "stats2:TERM-h1"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-pvalue",
+      "stats2:TERM-alpha",
+      "stats2:TERM-test-stat"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sides",
@@ -19809,7 +22902,28 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-h1",
+     "stats2:TERM-parameter",
+     "stats2:TERM-reject"
+    ],
+    "definition": [
+     "stats2:TERM-h1",
+     "stats2:TERM-reject"
+    ],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-alpha"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-type1",
@@ -19879,7 +22993,31 @@
    "forms": [
     "event",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-h0"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-reject",
+     "stats2:TERM-alpha",
+     "stats2:TERM-h0",
+     "stats2:TERM-indep"
+    ],
+    "example": [
+     "stats2:TERM-h0"
+    ],
+    "counterexample": [
+     "stats2:TERM-h0",
+     "stats2:TERM-pop-mean"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-type2",
@@ -19951,7 +23089,36 @@
    "forms": [
     "event",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-h0"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-h0",
+     "stats2:TERM-h1"
+    ],
+    "example": [
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-power"
+    ],
+    "counterexample": [
+     "stats2:TERM-pop-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-h0"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-power",
@@ -20022,7 +23189,38 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob",
+     "stats2:TERM-type2"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-h0",
+     "stats2:TERM-se",
+     "stats2:TERM-h1"
+    ],
+    "example": [
+     "stats2:TERM-pop-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-pop-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-parameter"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-pool",
@@ -20097,7 +23295,38 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-h0"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio",
+     "stats2:TERM-sample-prop",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-se",
+     "stats2:TERM-interval-est"
+    ],
+    "example": [
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-interval-est",
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-expected",
@@ -20183,7 +23412,45 @@
    "forms": [
     "number",
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-h0",
+     "stats2:TERM-indep",
+     "stats2:TERM-ratio",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-crosstab",
+     "stats2:TERM-freq",
+     "stats2:TERM-ratio",
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-indep",
+     "stats2:TERM-prob",
+     "stats2:TERM-freq",
+     "stats2:TERM-expect",
+     "stats2:TERM-ratio"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-ratio"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-h0",
+      "stats2:TERM-freq",
+      "stats2:TERM-expect"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-indep-test",
@@ -20283,7 +23550,53 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-crosstab",
+     "stats2:TERM-expected",
+     "stats2:TERM-chi2",
+     "stats2:TERM-indep-ctx",
+     "stats2:TERM-homog-ctx"
+    ],
+    "definition": [
+     "stats2:TERM-crosstab",
+     "stats2:TERM-expected",
+     "stats2:TERM-df",
+     "stats2:TERM-chi2",
+     "stats2:TERM-indep-ctx",
+     "stats2:TERM-variable",
+     "stats2:TERM-indep",
+     "stats2:TERM-sample",
+     "stats2:TERM-homog-ctx",
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-indep-ctx",
+     "stats2:TERM-prob",
+     "stats2:TERM-homog-ctx",
+     "stats2:TERM-ratio",
+     "stats2:TERM-expected",
+     "stats2:TERM-df"
+    ],
+    "example": [
+     "stats2:TERM-expected",
+     "stats2:TERM-df",
+     "stats2:TERM-ratio",
+     "stats2:TERM-homog-ctx"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep-ctx",
+     "stats2:TERM-individual"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-indep-ctx",
+      "stats2:TERM-variable"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-indep-ctx",
@@ -20333,7 +23646,12 @@
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-indep-ctx.svg",
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "correspondence": [
+     "stats2:TERM-indep-test"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-homog-ctx",
@@ -20352,7 +23670,7 @@
     "context": {
      "sampling": "行ごとの標本数 n₁, …, nᵣ を先に決め、各集団から個体を独立に取って、列の区分に分ける（行の合計は決めた数で、列の合計は偶然で決まる）",
      "null_hypothesis": {
-      "text": "どの行でも、列の区分の確率が等しい（p₁ⱼ＝…＝pᵣⱼ。j＝1, …, c）"
+      "text": "どの行でも、列の区分の確率が等しい（p_{1j}＝…＝p_{rj}。j＝1, …, c）"
      },
      "conditions": [
       {
@@ -20380,7 +23698,13 @@
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-homog-ctx.svg",
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "correspondence": [
+     "stats2:TERM-indep-test",
+     "stats2:TERM-sample"
+    ]
+   }
   },
   {
    "id": "stats2:TERM-gof",
@@ -20464,7 +23788,49 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-freq",
+     "stats2:TERM-ratio",
+     "stats2:TERM-chi2"
+    ],
+    "definition": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-expected",
+     "stats2:TERM-df",
+     "stats2:TERM-parameter",
+     "stats2:TERM-chi2"
+    ],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-expected",
+     "stats2:TERM-freq",
+     "stats2:TERM-df",
+     "stats2:TERM-parameter"
+    ],
+    "example": [
+     "stats2:TERM-expected",
+     "stats2:TERM-df"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-alpha"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-df",
+      "stats2:TERM-ratio",
+      "stats2:TERM-parameter",
+      "stats2:TERM-freq",
+      "stats2:TERM-poisson",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-crosstab",
@@ -20543,7 +23909,33 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-qual",
+     "stats2:TERM-comb",
+     "stats2:TERM-freq"
+    ],
+    "definition": [
+     "stats2:TERM-qual",
+     "stats2:TERM-individual",
+     "stats2:TERM-freq"
+    ],
+    "principle": [
+     "stats2:TERM-variable",
+     "stats2:TERM-freqtable",
+     "stats2:TERM-ratio"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-freq",
+      "stats2:TERM-ratio"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-scatter",
@@ -20664,7 +24056,37 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-quant"
+    ],
+    "definition": [
+     "stats2:TERM-individual",
+     "stats2:TERM-quant",
+     "stats2:TERM-variable"
+    ],
+    "principle": [
+     "stats2:TERM-individual",
+     "stats2:TERM-hist",
+     "stats2:TERM-boxplot",
+     "stats2:TERM-variable",
+     "stats2:TERM-mean",
+     "stats2:TERM-cov",
+     "stats2:TERM-corr"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-variable",
+      "stats2:TERM-corr"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-partial-corr",
@@ -20741,7 +24163,32 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-variable",
+     "stats2:TERM-corr"
+    ],
+    "definition": [
+     "stats2:TERM-quant",
+     "stats2:TERM-corr"
+    ],
+    "principle": [
+     "stats2:TERM-resid",
+     "stats2:TERM-corr",
+     "stats2:TERM-uncorr"
+    ],
+    "example": [
+     "stats2:TERM-corr"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-variable"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-spurious",
@@ -20815,7 +24262,38 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-variable"
+    ],
+    "definition": [
+     "stats2:TERM-variable",
+     "stats2:TERM-corr"
+    ],
+    "principle": [
+     "stats2:TERM-corr",
+     "stats2:TERM-variable",
+     "stats2:TERM-partial-corr"
+    ],
+    "example": [
+     "stats2:TERM-corr"
+    ],
+    "counterexample": [
+     "stats2:TERM-corr"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-corr",
+      "stats2:TERM-partial-corr",
+      "stats2:TERM-variable"
+     ],
+     [
+      "stats2:TERM-confound"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-ols",
@@ -20990,7 +24468,35 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-resid"
+    ],
+    "definition": [
+     "stats2:TERM-resid",
+     "stats2:TERM-slr"
+    ],
+    "principle": [
+     "stats2:TERM-resid",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-dev",
+     "stats2:TERM-resid"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-resid",
+      "stats2:TERM-corr"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-regcoef",
@@ -21186,7 +24692,34 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-slr",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-slr",
+     "stats2:TERM-corr",
+     "stats2:TERM-sd",
+     "stats2:TERM-variable"
+    ],
+    "example": [
+     "stats2:TERM-dev",
+     "stats2:TERM-corr",
+     "stats2:TERM-sd"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-resid",
@@ -21253,7 +24786,23 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-scatter"
+    ],
+    "principle": [
+     "stats2:TERM-r2",
+     "stats2:TERM-sd"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-r2",
@@ -21442,7 +24991,43 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-resid",
+     "stats2:TERM-dev",
+     "stats2:TERM-ols",
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ols",
+     "stats2:TERM-dev",
+     "stats2:TERM-resid",
+     "stats2:TERM-slr",
+     "stats2:TERM-corr"
+    ],
+    "example": [
+     "stats2:TERM-corr"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-dev",
+      "stats2:TERM-ratio",
+      "stats2:TERM-resid",
+      "stats2:TERM-sd"
+     ],
+     [
+      "stats2:TERM-ratio",
+      "stats2:TERM-variable"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-extrap",
@@ -21513,7 +25098,22 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-resid"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-r2"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-mreg",
@@ -21681,7 +25281,32 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ols"
+    ],
+    "definition": [
+     "stats2:TERM-ols",
+     "stats2:TERM-slr"
+    ],
+    "principle": [
+     "stats2:TERM-resid",
+     "stats2:TERM-variable",
+     "stats2:TERM-regcoef"
+    ],
+    "example": [
+     "stats2:TERM-slr"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-slr",
+      "stats2:TERM-variable"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-dummy",
@@ -21753,7 +25378,33 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-qual",
+     "stats2:TERM-variable"
+    ],
+    "definition": [
+     "stats2:TERM-qual",
+     "stats2:TERM-individual",
+     "stats2:TERM-variable"
+    ],
+    "principle": [
+     "stats2:TERM-ols"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-variable"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-adjr2",
@@ -21823,7 +25474,38 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-r2",
+     "stats2:TERM-variable"
+    ],
+    "short": [
+     "stats2:TERM-r2",
+     "stats2:TERM-df"
+    ],
+    "definition": [
+     "stats2:TERM-r2",
+     "stats2:TERM-df",
+     "stats2:TERM-resid"
+    ],
+    "principle": [
+     "stats2:TERM-df",
+     "stats2:TERM-resid",
+     "stats2:TERM-ratio",
+     "stats2:TERM-variable"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-resid",
+     "stats2:TERM-df"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-variable"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-ms",
@@ -21898,7 +25580,40 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-slr",
+     "stats2:TERM-df"
+    ],
+    "short": [
+     "stats2:TERM-df",
+     "stats2:TERM-anova"
+    ],
+    "definition": [
+     "stats2:TERM-df",
+     "stats2:TERM-resid",
+     "stats2:TERM-anova"
+    ],
+    "principle": [
+     "stats2:TERM-df",
+     "stats2:TERM-resid",
+     "stats2:TERM-sd"
+    ],
+    "example": [
+     "stats2:TERM-resid"
+    ],
+    "counterexample": [
+     "stats2:TERM-slr",
+     "stats2:TERM-resid",
+     "stats2:TERM-df"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-df"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-multicol",
@@ -21969,7 +25684,36 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-mreg",
+     "stats2:TERM-regcoef"
+    ],
+    "definition": [
+     "stats2:TERM-mreg"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-se",
+     "stats2:TERM-var"
+    ],
+    "example": [
+     "stats2:TERM-se",
+     "stats2:TERM-sample"
+    ],
+    "counterexample": [
+     "stats2:TERM-slr",
+     "stats2:TERM-se"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-variable",
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-strat-sampling",
@@ -22042,7 +25786,39 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-frame",
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-population",
+     "stats2:TERM-ratio"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-population",
+      "stats2:TERM-ratio"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-cluster-sampling",
@@ -22113,7 +25889,27 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-population"
+    ],
+    "definition": [
+     "stats2:TERM-frame",
+     "stats2:TERM-population"
+    ],
+    "principle": [],
+    "example": [
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-multistage-sampling"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-systematic-sampling",
@@ -22179,7 +25975,29 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-frame"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-sample"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-multistage-sampling",
@@ -22249,7 +26067,31 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-population"
+    ],
+    "principle": [
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob"
+     ],
+     [
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sampling-error",
@@ -22318,7 +26160,47 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-frame",
+     "stats2:TERM-sample"
+    ],
+    "principle": [
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-mean",
+     "stats2:TERM-se",
+     "stats2:TERM-sample",
+     "stats2:TERM-cluster-sampling"
+    ],
+    "example": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio",
+     "stats2:TERM-frame",
+     "stats2:TERM-mean",
+     "stats2:TERM-se"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-nonsampling-error"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-nonsampling-error",
@@ -22400,7 +26282,38 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-frame",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-frame"
+    ],
+    "principle": [
+     "stats2:TERM-sample"
+    ],
+    "example": [
+     "stats2:TERM-ratio"
+    ],
+    "counterexample": [
+     "stats2:TERM-frame"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-random-sampling"
+     ],
+     [
+      "stats2:TERM-census"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-randomize",
@@ -22473,7 +26386,30 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-indep",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-census",
@@ -22545,7 +26481,35 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-individual",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
+    ],
+    "example": [
+     "stats2:TERM-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-individual",
+     "stats2:TERM-parameter"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sample-survey",
@@ -22617,7 +26581,37 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-parameter"
+    ],
+    "principle": [
+     "stats2:TERM-sample",
+     "stats2:TERM-individual",
+     "stats2:TERM-parameter",
+     "stats2:TERM-population",
+     "stats2:TERM-prob"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-census"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sample"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-obs-study",
@@ -22689,7 +26683,24 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-confound"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-experiment"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-experiment"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-experiment",
@@ -22765,7 +26776,30 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-individual"
+    ],
+    "definition": [
+     "stats2:TERM-individual"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-obs-study"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-obs-study"
+    ],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-obs-study"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-confound",
@@ -22865,7 +26899,21 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-ratio"
+    ],
+    "principle": [],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-anova",
@@ -22950,7 +26998,47 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-f"
+    ],
+    "definition": [
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-df",
+     "stats2:TERM-ms"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ms",
+     "stats2:TERM-var",
+     "stats2:TERM-pop-mean"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-df",
+     "stats2:TERM-pop-mean"
+    ],
+    "counterexample": [
+     "stats2:TERM-indep",
+     "stats2:TERM-df",
+     "stats2:TERM-f",
+     "stats2:TERM-alpha"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-mean"
+     ],
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-pop-mean",
+      "stats2:TERM-multcomp"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-multcomp",
@@ -23024,7 +27112,37 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob",
+     "stats2:TERM-alpha"
+    ],
+    "principle": [
+     "stats2:TERM-h0",
+     "stats2:TERM-prob"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-posterior",
@@ -23113,7 +27231,35 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-bayes",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-prob",
+     "stats2:TERM-bayes",
+     "stats2:TERM-prior"
+    ],
+    "principle": [
+     "stats2:TERM-prior",
+     "stats2:TERM-likelihood",
+     "stats2:TERM-indep"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-indep"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-indep"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-center",
@@ -23182,7 +27328,47 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-median",
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-median",
+     "stats2:TERM-mode"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-median",
+     "stats2:TERM-mode"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-quant",
+     "stats2:TERM-geomean",
+     "stats2:TERM-median",
+     "stats2:TERM-mode"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-median",
+     "stats2:TERM-mode"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-median"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-median",
+      "stats2:TERM-mode",
+      "stats2:TERM-outlier"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-mean",
@@ -23433,7 +27619,23 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-dev"
+    ],
+    "example": [
+     "stats2:TERM-dev"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-prob",
@@ -23574,7 +27776,34 @@
    "forms": [
     "function",
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-event",
+     "stats2:TERM-exclusive"
+    ],
+    "definition": [
+     "stats2:TERM-event",
+     "stats2:TERM-sample-space",
+     "stats2:TERM-exclusive"
+    ],
+    "principle": [
+     "stats2:TERM-exclusive",
+     "stats2:TERM-ratio",
+     "stats2:TERM-complement",
+     "stats2:TERM-addition"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     [
+      "stats2:TERM-ratio",
+      "stats2:TERM-lln"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-addition",
@@ -23753,7 +27982,35 @@
    ],
    "claims": [
     "stats2:CLM-32"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-exclusive"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-prob",
+      "stats2:TERM-exclusive"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-multiplication",
@@ -23911,7 +28168,38 @@
    ],
    "claims": [
     "stats2:CLM-33"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "definition": [
+     "stats2:TERM-event",
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "principle": [
+     "stats2:TERM-cond",
+     "stats2:TERM-prob",
+     "stats2:TERM-ratio",
+     "stats2:TERM-indep"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-prob"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-hyper"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-total-prob",
@@ -24115,7 +28403,34 @@
    ],
    "claims": [
     "stats2:CLM-34"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-exclusive",
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "definition": [
+     "stats2:TERM-prob",
+     "stats2:TERM-cond"
+    ],
+    "principle": [
+     "stats2:TERM-multiplication",
+     "stats2:TERM-cond",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": [],
+    "misconceptions": [
+     [
+      "stats2:TERM-cond",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-bernoulli",
@@ -24284,7 +28599,29 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob"
+    ],
+    "short": [
+     "stats2:TERM-prob"
+    ],
+    "definition": [
+     "stats2:TERM-prob",
+     "stats2:TERM-rv"
+    ],
+    "principle": [
+     "stats2:TERM-prob",
+     "stats2:TERM-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-binom"
+    ],
+    "example": [
+     "stats2:TERM-prob"
+    ],
+    "counterexample": []
+   }
   },
   {
    "id": "stats2:TERM-sample-mean",
@@ -24510,7 +28847,49 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "short": [
+     "stats2:TERM-sample"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-statistic",
+     "stats2:TERM-expect",
+     "stats2:TERM-pop-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-indep"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-indep",
+     "stats2:TERM-var",
+     "stats2:TERM-expect",
+     "stats2:TERM-sd"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-indep",
+     "stats2:TERM-expect",
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-indep",
+     "stats2:TERM-var"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sd",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-sample-prop",
@@ -24610,7 +28989,43 @@
    },
    "forms": [
     "rv"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-ratio"
+    ],
+    "short": [
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-sample",
+     "stats2:TERM-ratio",
+     "stats2:TERM-sample-mean"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sample-mean",
+     "stats2:TERM-expect",
+     "stats2:TERM-var",
+     "stats2:TERM-indep",
+     "stats2:TERM-se"
+    ],
+    "example": [
+     "stats2:TERM-var",
+     "stats2:TERM-se"
+    ],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio",
+     "stats2:TERM-var"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-se"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-interval-est",
@@ -24686,7 +29101,29 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-parameter"
+    ],
+    "definition": [
+     "stats2:TERM-parameter",
+     "stats2:TERM-sample",
+     "stats2:TERM-conf-level"
+    ],
+    "principle": [
+     "stats2:TERM-point-est",
+     "stats2:TERM-se",
+     "stats2:TERM-mean",
+     "stats2:TERM-ratio",
+     "stats2:TERM-conf-level"
+    ],
+    "example": [
+     "stats2:TERM-ci"
+    ],
+    "counterexample": []
+   }
   },
   {
    "id": "stats2:TERM-test",
@@ -24759,7 +29196,27 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-population"
+    ],
+    "definition": [
+     "stats2:TERM-h0",
+     "stats2:TERM-h1",
+     "stats2:TERM-alpha",
+     "stats2:TERM-test-stat",
+     "stats2:TERM-reject"
+    ],
+    "principle": [
+     "stats2:TERM-h0"
+    ],
+    "example": [],
+    "counterexample": []
+   }
   },
   {
    "id": "stats2:TERM-quantile",
@@ -24853,7 +29310,26 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [
+     "stats2:TERM-ratio"
+    ],
+    "definition": [
+     "stats2:TERM-ratio"
+    ],
+    "principle": [
+     "stats2:TERM-ratio",
+     "stats2:TERM-median",
+     "stats2:TERM-outlier"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-range",
@@ -24922,7 +29398,20 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-sd"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-slr",
@@ -25027,7 +29516,31 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [
+     "stats2:TERM-ols"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-r2",
+     "stats2:TERM-corr",
+     "stats2:TERM-mreg"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-r2"
+    ],
+    "counterexample": [
+     "stats2:TERM-resid",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-eqtransform",
@@ -25111,7 +29624,22 @@
    },
    "forms": [
     "procedure"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-std",
+     "stats2:TERM-ratio"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     [],
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-function",
@@ -25168,7 +29696,21 @@
    },
    "forms": [
     "function"
-   ]
+   ],
+   "words": {
+    "gist": [],
+    "short": [],
+    "definition": [],
+    "principle": [
+     "stats2:TERM-rv",
+     "stats2:TERM-pdf"
+    ],
+    "example": [],
+    "counterexample": [],
+    "misconceptions": [
+     []
+    ]
+   }
   },
   {
    "id": "stats2:TERM-data-std",
@@ -25285,7 +29827,53 @@
    },
    "forms": [
     "operation"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-data-sd",
+     "stats2:TERM-sd"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-data-sd",
+     "stats2:TERM-sd"
+    ],
+    "principle": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-hist",
+     "stats2:TERM-rv",
+     "stats2:TERM-std",
+     "stats2:TERM-expect"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd"
+    ],
+    "counterexample": [
+     "stats2:TERM-data-sd",
+     "stats2:TERM-sd",
+     "stats2:TERM-mean"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-mean",
+      "stats2:TERM-median"
+     ],
+     [
+      "stats2:TERM-std",
+      "stats2:TERM-normal",
+      "stats2:TERM-mean",
+      "stats2:TERM-sd",
+      "stats2:TERM-hist"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-std-normal",
@@ -25721,7 +30309,51 @@
    },
    "forms": [
     "distribution"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-normal"
+    ],
+    "short": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-normal",
+     "stats2:TERM-std"
+    ],
+    "definition": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-normal",
+     "stats2:TERM-rv",
+     "stats2:TERM-std",
+     "stats2:TERM-prob"
+    ],
+    "principle": [
+     "stats2:TERM-std",
+     "stats2:TERM-prob",
+     "stats2:TERM-binom",
+     "stats2:TERM-clt",
+     "stats2:TERM-df",
+     "stats2:TERM-t",
+     "stats2:TERM-chi2"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-mean",
+     "stats2:TERM-sd",
+     "stats2:TERM-expo",
+     "stats2:TERM-std"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-std",
+      "stats2:TERM-var",
+      "stats2:TERM-sd"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-uncorr",
@@ -25785,7 +30417,40 @@
    },
    "forms": [
     "property"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-prob",
+     "stats2:TERM-cov"
+    ],
+    "short": [
+     "stats2:TERM-rv",
+     "stats2:TERM-cov"
+    ],
+    "definition": [
+     "stats2:TERM-rv",
+     "stats2:TERM-cov"
+    ],
+    "principle": [
+     "stats2:TERM-cov",
+     "stats2:TERM-expect",
+     "stats2:TERM-indep",
+     "stats2:TERM-var"
+    ],
+    "example": [],
+    "counterexample": [
+     "stats2:TERM-prob",
+     "stats2:TERM-indep",
+     "stats2:TERM-var"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-indep",
+      "stats2:TERM-cov"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-data-var",
@@ -25996,7 +30661,43 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-dev",
+     "stats2:TERM-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-population",
+     "stats2:TERM-sample",
+     "stats2:TERM-unbvar"
+    ],
+    "example": [
+     "stats2:TERM-mean",
+     "stats2:TERM-dev",
+     "stats2:TERM-var"
+    ],
+    "counterexample": [
+     "stats2:TERM-var"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-var",
+      "stats2:TERM-mean",
+      "stats2:TERM-sd"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-data-sd",
@@ -26185,7 +30886,39 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-var",
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-data-var"
+    ],
+    "definition": [
+     "stats2:TERM-data-var"
+    ],
+    "principle": [
+     "stats2:TERM-var",
+     "stats2:TERM-mean"
+    ],
+    "example": [
+     "stats2:TERM-var",
+     "stats2:TERM-sd"
+    ],
+    "counterexample": [
+     "stats2:TERM-sd",
+     "stats2:TERM-mean",
+     "stats2:TERM-var",
+     "stats2:TERM-iqr"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-sd",
+      "stats2:TERM-mean"
+     ]
+    ]
+   }
   },
   {
    "id": "stats2:TERM-data-cov",
@@ -26301,7 +31034,45 @@
    },
    "forms": [
     "number"
-   ]
+   ],
+   "words": {
+    "gist": [
+     "stats2:TERM-mean"
+    ],
+    "short": [
+     "stats2:TERM-quant",
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "definition": [
+     "stats2:TERM-quant",
+     "stats2:TERM-dev",
+     "stats2:TERM-mean"
+    ],
+    "principle": [
+     "stats2:TERM-scatter",
+     "stats2:TERM-mean",
+     "stats2:TERM-dev",
+     "stats2:TERM-corr",
+     "stats2:TERM-var",
+     "stats2:TERM-cov"
+    ],
+    "example": [
+     "stats2:TERM-dev"
+    ],
+    "counterexample": [
+     "stats2:TERM-dev",
+     "stats2:TERM-cov"
+    ],
+    "misconceptions": [
+     [
+      "stats2:TERM-cov",
+      "stats2:TERM-variable",
+      "stats2:TERM-sd",
+      "stats2:TERM-corr"
+     ]
+    ]
+   }
   }
  ],
  "relations": [
@@ -40996,7 +45767,7 @@
     },
     {
      "source": {
-      "title": "区分の境目を前もって決め、生のデータ（区分する前の値）から最尤法で推定すると、極限は χ²(k−1−m)＋Σ_{j=1}^{m} λⱼZⱼ²（Z は独立に N(0, 1)、0≦λⱼ＜1、λ は未知の母数による）の形で、確率の大小の意味で χ²(k−1−m) と χ²(k−1) の間になり、分布によらない検定にならない（Chernoff・Lehmann 1954。原典は未照合）。境目をデータから決める場合は範囲外",
+      "title": "区分の境目を前もって決め、生のデータ（区分する前の値）から最尤法で推定すると、極限は χ²(k−1−m)＋Σ_{j=1}^{m} λ_{j}Z_{j}²（Z は独立に N(0, 1)、0≦λ_{j}＜1、λ は未知の母数による）の形で、確率の大小の意味で χ²(k−1−m) と χ²(k−1) の間になり、分布によらない検定にならない（Chernoff・Lehmann 1954。原典は未照合）。境目をデータから決める場合は範囲外",
       "locator": "照合した2次資料：Cornell BU-503-M、core.ac.uk 85220922"
      },
      "external": true
@@ -41008,7 +45779,7 @@
    "label": "④-28c",
    "kind": "極限",
    "statement": {
-    "text": "行の合計 n₁, …, nᵣ（r≧2）をデータを取る前に決めた r 個の独立な多項の標本（列の区分は c≧2 個）で、H₀：どの行でも列の区分の確率が等しい（p₁ⱼ＝…＝pᵣⱼ、j＝1, …, c）が正しいとき、どの nᵢ も→∞ で、共通の確率を列の合計の割合 n・ⱼ÷n（H₀ のもとでの最尤推定）で推定した期待度数 Eᵢⱼ＝nᵢ×n・ⱼ÷n による Σ(O−E)²/E の分布は、自由度 (r−1)(c−1) のカイ二乗分布 χ²((r−1)(c−1)) に近づく（同質性の検定。1つの集団から総数を取る適合度の χ² の主張と同じ統計量・同じ自由度だが、取り方と H₀ が違う。列の合計が0 の列があると Eᵢⱼ＝0 で統計量が定まらないが、どの列の確率も正なので、その確率は0に近づき、極限は変わらない）"
+    "text": "行の合計 n₁, …, nᵣ（r≧2）をデータを取る前に決めた r 個の独立な多項の標本（列の区分は c≧2 個）で、H₀：どの行でも列の区分の確率が等しい（p_{1j}＝…＝p_{rj}、j＝1, …, c）が正しいとき、どの nᵢ も→∞ で、共通の確率を列の合計の割合 n_{・j}÷n（H₀ のもとでの最尤推定）で推定した期待度数 E_{ij}＝nᵢ×n_{・j}÷n による Σ(O−E)²/E の分布は、自由度 (r−1)(c−1) のカイ二乗分布 χ²((r−1)(c−1)) に近づく（同質性の検定。1つの集団から総数を取る適合度の χ² の主張と同じ統計量・同じ自由度だが、取り方と H₀ が違う。列の合計が0 の列があると E_{ij}＝0 で統計量が定まらないが、どの列の確率も正なので、その確率は0に近づき、極限は変わらない）"
    },
    "teaching": {
     "conclusion": true,
@@ -41077,19 +45848,19 @@
    "grounds": [
     {
      "source": {
-      "title": "独立な多項の標本（積多項）での Pearson のカイ二乗統計量の極限（原典は未照合。2次資料で、取り方・H₀・期待度数 nᵢ・n・ⱼ÷n・自由度 (r−1)(c−1) と「H₀ のもとで χ² に従う」という結論まで確かめた。極限の条件はその資料に書かれていない）",
+      "title": "独立な多項の標本（積多項）での Pearson のカイ二乗統計量の極限（原典は未照合。2次資料で、取り方・H₀・期待度数 nᵢ・n_{・j}÷n・自由度 (r−1)(c−1) と「H₀ のもとで χ² に従う」という結論まで確かめた。極限の条件はその資料に書かれていない）",
       "locator": "照合した2次資料：UC Berkeley Stat 135（2026年春）Lecture 32「Chi-square Test of Homogeneity」https://stat135.berkeley.edu/spring-2026/lectures/lecture-32.html"
      },
      "external": true
     },
     {
      "source": {
-      "title": "残差 Wᵢⱼ＝(Oᵢⱼ−nᵢpⱼ)/√(nᵢpⱼ) の行は独立に N(0, I−vv′)（v＝(√pⱼ)ⱼ）に近づき、統計量は W を行の重みの方向 u＝(√(nᵢ/n))ᵢ と v に直交する部分へ射影した長さの2乗に近づく。残る次元は (r−1)(c−1) で、極限は u によらないので、行の合計の比 nᵢ÷n の条件は要らない"
+      "title": "残差 W_{ij}＝(O_{ij}−nᵢp_{j})/√(nᵢp_{j}) の行は独立に N(0, I−vv′)（v は、成分が √p_{j} のベクトル）に近づき、統計量は W を行の重みの方向 u＝(√(nᵢ/n))ᵢ と v に直交する部分へ射影した長さの2乗に近づく。残る次元は (r−1)(c−1) で、極限は u によらないので、行の合計の比 nᵢ÷n の条件は要らない"
      }
     },
     {
      "source": {
-      "title": "有限の n で列の合計 n・ⱼ＝0 となり E＝0 で統計量が定まらない事象は、列 j では確率 (1−pⱼ)^n（H₀ のもとで、n 個の観測がどれも列 j に入らない確率）で、どれかの列で起きる確率は Σⱼ(1−pⱼ)^n 以下になり0に近づくので、この事象を除いても分布の極限は変わらない（どの区分の確率も正の仮定から）"
+      "title": "有限の n で列の合計 n_{・j}＝0 となり E＝0 で統計量が定まらない事象は、列 j では確率 (1−p_{j})^n（H₀ のもとで、n 個の観測がどれも列 j に入らない確率）で、どれかの列で起きる確率は Σ_{j}(1−p_{j})^n 以下になり0に近づくので、この事象を除いても分布の極限は変わらない（どの区分の確率も正の仮定から）"
      }
     },
     {
@@ -42771,7 +47542,7 @@
     },
     {
      "source": {
-      "title": "要素 i が標本に入るかを Iᵢ（0 か 1）とすると、単純無作為抽出の主張から E(Iᵢ)＝n/N なので E(ȳ)＝Ȳ。i≠j で E(IᵢIⱼ)＝n(n−1)÷(N(N−1)) から V(ȳ)＝(1÷n−1÷N)S²",
+      "title": "要素 i が標本に入るかを Iᵢ（0 か 1）とすると、単純無作為抽出の主張から E(Iᵢ)＝n/N なので E(ȳ)＝Ȳ。i≠j で E(IᵢI_{j})＝n(n−1)÷(N(N−1)) から V(ȳ)＝(1÷n−1÷N)S²",
       "uses": [
        "stats2:CLM-40"
       ]
@@ -43386,7 +48157,7 @@
    "label": "④-66",
    "kind": "等しい",
    "statement": {
-    "text": "2つ以上のグループ（グループ j は nⱼ 個〔nⱼ≧1〕で、平均 x̄ⱼ、データの分散 vⱼ〔nⱼ で割る〕）を合わせた N＝Σnⱼ 個のデータの平均は x̄＝Σnⱼx̄ⱼ÷N（個数で重みを付けた平均）で、データの分散（N で割る）は Σnⱼvⱼ÷N＋Σnⱼ(x̄ⱼ−x̄)²÷N（グループの中のばらつきの平均と、グループの平均どうしのばらつきの和）"
+    "text": "2つ以上のグループ（グループ j は n_{j} 個〔n_{j}≧1〕で、平均 x̄_{j}、データの分散 v_{j}〔n_{j} で割る〕）を合わせた N＝Σn_{j} 個のデータの平均は x̄＝Σn_{j}x̄_{j}÷N（個数で重みを付けた平均）で、データの分散（N で割る）は Σn_{j}v_{j}÷N＋Σn_{j}(x̄_{j}−x̄)²÷N（グループの中のばらつきの平均と、グループの平均どうしのばらつきの和）"
    },
    "teaching": {
     "conclusion": true,
@@ -43416,7 +48187,7 @@
     },
     {
      "source": {
-      "title": "合計は Σnⱼx̄ⱼ。各グループで、ずれの2乗の和の等式 Σ(xᵢ−c)²＝Σ(xᵢ−x̄ⱼ)²＋nⱼ(x̄ⱼ−c)² を c＝全体の平均 x̄ として使うと、グループの偏差平方和は nⱼvⱼ＋nⱼ(x̄ⱼ−x̄)²。グループについて足して N で割る",
+      "title": "合計は Σn_{j}x̄_{j}。各グループで、ずれの2乗の和の等式 Σ(xᵢ−c)²＝Σ(xᵢ−x̄_{j})²＋n_{j}(x̄_{j}−c)² を c＝全体の平均 x̄ として使うと、グループの偏差平方和は n_{j}v_{j}＋n_{j}(x̄_{j}−x̄)²。グループについて足して N で割る",
       "uses": [
        "stats2:CLM-61"
       ]
@@ -43507,7 +48278,7 @@
    "grounds": [
     {
      "source": {
-      "title": "Σ(xⱼ−x̄)＝0 なので、xᵢ 以外の偏差の和は −(xᵢ−x̄)。コーシー・シュワルツの不等式から、それらの2乗の和は (xᵢ−x̄)²÷(n−1) 以上（等号は n−1 個が等しいとき）。よって nS²≧(xᵢ−x̄)²·n÷(n−1)。s²＝nS²÷(n−1) なので、s で割った z は √(n−1)·√((n−1)/n)＝(n−1)/√n を超えない"
+      "title": "Σ(x_{j}−x̄)＝0 なので、xᵢ 以外の偏差の和は −(xᵢ−x̄)。コーシー・シュワルツの不等式から、それらの2乗の和は (xᵢ−x̄)²÷(n−1) 以上（等号は n−1 個が等しいとき）。よって nS²≧(xᵢ−x̄)²·n÷(n−1)。s²＝nS²÷(n−1) なので、s で割った z は √(n−1)·√((n−1)/n)＝(n−1)/√n を超えない"
      }
     }
    ]
@@ -43838,7 +48609,7 @@
    "label": "④-75",
    "kind": "等しい",
    "statement": {
-    "text": "2行2列のクロス集計表（行の合計 n₁・n₂ と列の合計がどれも正）で、Σ(O−E)²÷E（Eᵢⱼ＝行の合計×列の合計÷総数）は、2つの行の同じ列（たとえば1列目）の割合の差を、合わせた割合で標準化した z（z＝(p̂₁−p̂₂)÷√(p̂(1−p̂)(1/n₁＋1/n₂))、p̂ は2行を合わせたその列の割合）の2乗にちょうど等しい（連続修正をしない場合。列を替えると z の符号が変わるが z² は同じ）"
+    "text": "2行2列のクロス集計表（行の合計 n₁・n₂ と列の合計がどれも正）で、Σ(O−E)²÷E（E_{ij}＝行の合計×列の合計÷総数）は、2つの行の同じ列（たとえば1列目）の割合の差を、合わせた割合で標準化した z（z＝(p̂₁−p̂₂)÷√(p̂(1−p̂)(1/n₁＋1/n₂))、p̂ は2行を合わせたその列の割合）の2乗にちょうど等しい（連続修正をしない場合。列を替えると z の符号が変わるが z² は同じ）"
    },
    "teaching": {
     "conclusion": true,
@@ -43872,7 +48643,7 @@
    "grounds": [
     {
      "source": {
-      "title": "どの欄でも O−E は同じ大きさ d（符号だけが違う）。d＝n₁n₂(p̂₁−p̂₂)÷n。Σ1/Eᵢⱼ をまとめると n³÷(n₁n₂·a·b)（a・b は列の合計）。Σ(O−E)²÷E＝d²×n³÷(n₁n₂ab) を p̂＝a÷n で書き直すと、z² の形になる"
+      "title": "どの欄でも O−E は同じ大きさ d（符号だけが違う）。d＝n₁n₂(p̂₁−p̂₂)÷n。Σ1/E_{ij} をまとめると n³÷(n₁n₂·a·b)（a・b は列の合計）。Σ(O−E)²÷E＝d²×n³÷(n₁n₂ab) を p̂＝a÷n で書き直すと、z² の形になる"
      }
     }
    ]
@@ -43917,7 +48688,7 @@
    "grounds": [
     {
      "source": {
-      "title": "適合度では Eᵢ＝総数×pᵢ、クロス集計表では Eᵢⱼ＝行の合計×列の合計÷総数で、どちらも度数を c 倍すると c 倍になる。(cO−cE)²÷(cE)＝c(O−E)²÷E を足すと c 倍"
+      "title": "適合度では Eᵢ＝総数×pᵢ、クロス集計表では E_{ij}＝行の合計×列の合計÷総数で、どちらも度数を c 倍すると c 倍になる。(cO−cE)²÷(cE)＝c(O−E)²÷E を足すと c 倍"
      }
     }
    ]
