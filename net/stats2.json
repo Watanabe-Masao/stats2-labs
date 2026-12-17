@@ -30289,8 +30289,8 @@
    "figures": [
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=080e005dae",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=e375095d85",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ],
@@ -31634,8 +31634,8 @@
     },
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=080e005dae",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=e375095d85",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ]
@@ -34447,8 +34447,8 @@
     },
     {
      "id": "FIG-U04-bands",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U04-bands.svg?v=6990f8c3a7",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U04-bands.dark.svg?v=d5a40aaae1",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U04-bands.svg?v=290be67181",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U04-bands.dark.svg?v=84c2641e31",
      "caption": "A 店と B 店の売上の内訳を、同じ長さの帯にそろえて上下に並べた帯グラフ。いくつかの全体の内訳を、同じ分類の長さで比べる"
     }
    ]
@@ -34803,8 +34803,8 @@
    "figures": [
     {
      "id": "FIG-U05T-concept",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U05T-concept.svg?v=44a2cb51c6",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U05T-concept.dark.svg?v=69197d9e06",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U05T-concept.svg?v=69ee79dc4c",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U05T-concept.dark.svg?v=ef70a58767",
      "caption": "実際の 100→150→81 と、毎期同じ倍率で100から81に届く線（幾何平均）、率の算術平均（＋2%）で増やした線"
     }
    ]
@@ -35256,8 +35256,8 @@
    "figures": [
     {
      "id": "FIG-U16-stdnormal",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=ebd7f990e6",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=7495b840f2",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.svg?v=080e005dae",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U16-stdnormal.dark.svg?v=e375095d85",
      "caption": "標準正規分布 N(0, 1)。どの正規分布も、平均を引いて標準偏差で割ると、この形になる。−1〜1 に約68%。"
     }
    ]
@@ -36306,8 +36306,8 @@
    "figures": [
     {
      "id": "FIG-U07-cov",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U07-cov.svg?v=875c0838e3",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U07-cov.dark.svg?v=374ac4a2ec",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U07-cov.svg?v=36a4e3203e",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-U07-cov.dark.svg?v=03b25b01da",
      "caption": "売場A（横）と売場C（縦）の同じ日の販売数。平均の点からの偏差の積を長方形にした。同じ向きに動く5日では、長方形がみな正の側に来る"
     }
    ]

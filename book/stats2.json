@@ -2915,9 +2915,9 @@
       {
        "t": "fig",
        "id": "FIG-CH06-growth",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH06-growth.svg?v=3ea0221f63",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH06-growth.svg?v=480b647605",
        "caption": "実際の80→100→90パックと、増減率の算術平均で毎週増やした線、毎週同じ倍率（倍率の幾何平均）で80から90に届く線。3週目は、実際の値と幾何平均の線が同じ点に重なる",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH06-growth.dark.svg?v=902b098b59",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH06-growth.dark.svg?v=d5a44e52dd",
        "w": 360,
        "h": 370
       },
@@ -3569,9 +3569,9 @@
       {
        "t": "fig",
        "id": "FIG-CH07-merge-ng",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-merge-ng.svg?v=285673e22e",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-merge-ng.svg?v=bed92daec8",
        "caption": "誤った描き方。30〜60の3つの階級を1つにまとめ、度数7をそのまま高さにした。幅が3倍の柱は面積も大きく、20〜30（9日）より多いように見える",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-merge-ng.dark.svg?v=bff3a3255c",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-merge-ng.dark.svg?v=8fee5fba70",
        "w": 360,
        "h": 319
       },
@@ -3930,11 +3930,11 @@
       {
        "t": "fig",
        "id": "FIG-CH07-band",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-band.svg?v=8cea5919f4",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-band.svg?v=809d55484b",
        "caption": "A店（40人）とB店（90人）の来店手段の内訳を、同じ長さの帯にそろえた。車の割合はA店50%、B店30%",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-band.dark.svg?v=c66eb1a83d",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH07-band.dark.svg?v=40142949b8",
        "w": 360,
-       "h": 162
+       "h": 180
       },
       {
        "t": "md",
@@ -4627,9 +4627,9 @@
         {
          "t": "fig",
          "id": "FIG-CH08-quartile",
-         "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.svg?v=b816f29404",
+         "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.svg?v=20ed971408",
          "caption": "10人の購入額の箱ひげ図。箱の左端がQ₁、右端がQ₃、箱の中の線が中央値、▲が平均、右の○はひげの外にある17千円（ひげを最大値まで伸ばす形もあるが、ここではQ₃＋1.5×(Q₃−Q₁) より大きい値を○で分ける描き方。外れ値の目安は第9章）。箱の範囲に入る人数は、ちょうど半分とは限らない",
-         "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.dark.svg?v=73eb36b647",
+         "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH08-quartile.dark.svg?v=57feb2a726",
          "w": 360,
          "h": 162
         }
@@ -6692,7 +6692,7 @@
      "blocks": [
       {
        "t": "md",
-       "md": "ある日の昼、弁当・惣菜・パンのどれか1つを買った客を、年代と買った品の組ごとに数えた。この節で「客」と言うときは、この3品のどれか1つを買った200人を指す。何も買わなかった客や、2品以上買った客は入っていない。"
+       "md": "ある日の昼、20代・40代・60代の客のうち、弁当・惣菜・パンのどれか1つを買った人を、年代と買った品の組ごとに数えた。この節で「客」と言うときは、この200人を指す。ほかの年代の客、何も買わなかった客、この3品のうち2つ以上を買った客は入っていない。"
       },
       {
        "t": "fig",
@@ -6705,7 +6705,7 @@
       },
       {
        "t": "md",
-       "md": "表の人数は、20代が弁当25・惣菜5・パン20、40代が弁当40・惣菜30・パン30、60代が弁当15・惣菜30・パン5（人）である。\n\n惣菜を買った人は、40代も60代も30人で同じである。それでも「惣菜の選ばれやすさは40代と60代で同じ」とは言えない。40代の30人は100人の中の人数で、60代の30人は50人の中の人数だからである。年代ごとの客の数が違うと、人数だけでは、どちらの年代の客が惣菜を選びやすかったかは分からない。人数は「何人が買ったか」に答え、[[stats2:TERM-ratio|割合]]は「その年代の客のどれだけが買ったか」に答える。選びやすさを比べるなら、[[stats2:TERM-ratio|割合]]にする。\n\n[[stats2:TERM-ratio|割合]]にするときは、何を全体（もとにする量。[[book:CH-06|第6章]]6.1）にするかを先に決める。この表では、全体の選び方が3通りある。"
+       "md": "表の人数は、20代が弁当25・惣菜5・パン20、40代が弁当40・惣菜30・パン30、60代が弁当15・惣菜30・パン5（人）である。\n\n惣菜を買った人は、40代も60代も30人で同じである。それでも「惣菜の選ばれやすさは40代と60代で同じ」とは言えない。40代の30人は100人の中の人数で、60代の30人は50人の中の人数だからである。年代ごとの客の数が違うと、人数だけでは、どちらの年代の客が惣菜を選びやすかったかは分からない。人数は「何人が買ったか」に答え、年代の合計で割った[[stats2:TERM-ratio|割合]]は「その年代の客のどれだけが買ったか」に答える。選びやすさを比べるなら、[[stats2:TERM-ratio|割合]]にする。\n\n[[stats2:TERM-ratio|割合]]にするときは、何を全体（もとにする量。[[book:CH-06|第6章]]6.1）にするかを先に決める。この表では、全体の選び方が3通りある。"
       },
       {
        "t": "box",
@@ -6725,18 +6725,18 @@
       {
        "t": "fig",
        "id": "FIG-CH11-row",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-row.svg?v=221dffa133",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-row.svg?v=0898fe6da3",
        "caption": "60代の行の合計で割る。60代の客のうち、惣菜を買った人の割合",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-row.dark.svg?v=8cc270b63e",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-row.dark.svg?v=1ebd757682",
        "w": 360,
        "h": 258
       },
       {
        "t": "fig",
        "id": "FIG-CH11-col",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-col.svg?v=65f0f0ee4a",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-col.svg?v=07332f3655",
        "caption": "惣菜の列の合計で割る。惣菜を買った人のうち、60代の割合",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-col.dark.svg?v=8710eeb8b2",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-col.dark.svg?v=3466ee5abd",
        "w": 360,
        "h": 258
       },
@@ -6747,9 +6747,9 @@
       {
        "t": "fig",
        "id": "FIG-CH11-share",
-       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-share.svg?v=c8f3b34691",
+       "src": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-share.svg?v=86b625c03d",
        "caption": "年代ごとの客を100%にそろえた帯（行ごとの割合）。惣菜の割合は20代10%・40代30%・60代60%",
-       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-share.dark.svg?v=0a986eb15c",
+       "dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH11-share.dark.svg?v=6eceac28e2",
        "w": 360,
        "h": 224
       },
@@ -6764,7 +6764,7 @@
        "blocks": [
         {
          "t": "md",
-         "md": "- **何を全体にしたかを添える。** 「惣菜は60代に人気」は、「60代の客の中で惣菜を選ぶ[[stats2:TERM-ratio|割合]]が高い」（行ごとの[[stats2:TERM-ratio|割合]]）とも、「惣菜を買った人の多くが60代」（列ごとの[[stats2:TERM-ratio|割合]]）とも読める。どちらの意味かを、割った数で言う。\n- **足して100% になるのは、同じ全体の内訳だけである。** 行ごとの[[stats2:TERM-ratio|割合]]は、同じ行の中で足すと100% になる。列の方向に足しても100% になるとは限らず、たまたま100% になっても、共通の全体の内訳ではない。[[stats2:TERM-ratio|割合]]を足すときは、同じ全体を分母にしているかを確かめる。整数の% に丸めた[[stats2:TERM-ratio|割合]]は、足すと99% や101% になることもある。\n- **[[stats2:TERM-ratio|割合]]だけを書くと、何人中かが消える。** [[stats2:TERM-ratio|割合]]を並べるときは、全体の人数を添える。少ない人数の中の[[stats2:TERM-ratio|割合]]は、1人の違いで大きく動く。"
+         "md": "- **何を全体にしたかを添える。** 「惣菜は60代に人気」は、「60代の客の中で惣菜を選ぶ[[stats2:TERM-ratio|割合]]が高い」（行ごとの[[stats2:TERM-ratio|割合]]）とも、「惣菜を買った人の多くが60代」（列ごとの[[stats2:TERM-ratio|割合]]）とも読める。どちらの意味かを、割った数で言う。\n- **[[stats2:TERM-ratio|割合]]を足すときは、何を全体にしたかを確かめる。** 同じ全体を重なりなく分けた内訳の[[stats2:TERM-ratio|割合]]は、全部足すと100% になる。この表では1人が1つの品だけに入るので、行ごとの[[stats2:TERM-ratio|割合]]は、同じ行の中で足すと100% になる。全体の違う[[stats2:TERM-ratio|割合]]（列の方向に並ぶ行ごとの[[stats2:TERM-ratio|割合]]など）は、足しても100% になるとは限らず、たまたま100% になっても、1つの全体の内訳を表すわけではない。整数の% に丸めた[[stats2:TERM-ratio|割合]]は、足すと99% や101% になることもある。\n- **[[stats2:TERM-ratio|割合]]だけを書くと、何人中かが消える。** [[stats2:TERM-ratio|割合]]を並べるときは、全体の人数を添える。少ない人数の中の[[stats2:TERM-ratio|割合]]は、1人の違いで大きく動く。"
         }
        ]
       },
