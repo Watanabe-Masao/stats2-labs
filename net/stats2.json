@@ -5880,7 +5880,7 @@
     "stats2:Q-U07-040"
    ],
    "en": "sample",
-   "short": "母集団について調べるために選んで調べた一部の個体と、その値の組",
+   "short": "母集団について調べるために選んで調べた一部の個体と、その値の組（応じた個体だけが集まった組も含む）",
    "category": "データと変数",
    "group": "stats2:GRP-data-whole",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-sample.svg",
@@ -6446,7 +6446,7 @@
     "stats2:Q-U31-040"
    ],
    "en": "sampling frame",
-   "short": "標本を選ぶときに実際に使う、名簿や台帳などの一覧で、知りたい母集団とずれることがある",
+   "short": "標本を選ぶときに実際に使う、名簿や台帳などの一覧で、知りたい母集団とずれることがある（一覧の1行が個体1つとは限らない）",
    "category": "データと変数",
    "group": "stats2:GRP-data-whole",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-frame.svg",
@@ -6513,7 +6513,8 @@
     "gist": [],
     "short": [
      "stats2:TERM-sample",
-     "stats2:TERM-population"
+     "stats2:TERM-population",
+     "stats2:TERM-individual"
     ],
     "definition": [
      "stats2:TERM-sample",
@@ -26665,8 +26666,8 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
      "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
@@ -26758,8 +26759,8 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
      "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
@@ -26881,8 +26882,8 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
      "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
@@ -29557,7 +29558,7 @@
     "stats2:Q-U01-021"
    ],
    "en": "transforming equations",
-   "short": "等式の両辺に同じ操作をして、知りたい文字について解くこと",
+   "short": "等式の両辺に同じ操作（0では割らない）をして、知りたい文字について解くこと",
    "category": "数学の道具",
    "group": "stats2:GRP-math-expr",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-eqtransform.svg",
@@ -36753,8 +36754,8 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=c795b23390",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=2883ebf5a4",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
      "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ]
