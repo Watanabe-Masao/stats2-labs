@@ -5855,7 +5855,7 @@
    "id": "stats2:TERM-sample",
    "name": "標本",
    "status": "filled",
-   "version": 4,
+   "version": 5,
    "units": [
     "stats2:U03",
     "stats2:U17"
@@ -5880,11 +5880,11 @@
     "stats2:Q-U07-040"
    ],
    "en": "sample",
-   "short": "母集団について調べるために選んで調べた一部の個体と、その値の組（応じた個体だけが集まった組も含む）",
+   "short": "母集団について調べるために値が集まった一部の個体と、その値の組（選んだ組も、応じた個体だけの組も）",
    "category": "データと変数",
    "group": "stats2:GRP-data-whole",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-sample.svg",
-   "definition": "母集団について調べるために選んだ n 個の個体と、その個体の調べる変数の値の組 x₁, …, xₙ（ふつうは値の組を指して標本と呼ぶ）。協力を募って、応じた個体だけが集まった組も標本である（選んだのは個体の側）。n を標本の大きさと呼ぶ。どの個体を選ぶかを、前もって決めた確率に従うくじで決めるとき（無作為抽出）は、選ばれ方の偶然で値が決まる組 X₁, …, Xₙ として扱う。",
+   "definition": "母集団について調べるために値が集まった n 個の個体と、その個体の調べる変数の値の組 x₁, …, xₙ（ふつうは値の組を指して標本と呼ぶ）。くじなどで選んだ組でも、協力を募って応じた個体だけが集まった組でもよく、選んだり頼んだりしたのに答えなかった個体は入らない。n を標本の大きさと呼ぶ。どの個体を選ぶかを、前もって決めた確率に従うくじで決めるとき（無作為抽出）は、選ばれ方の偶然で値が決まる組 X₁, …, Xₙ として扱う。",
    "principle": "標本は母集団の一部なので、選ばれ方が変われば値も変わる。協力してくれた店・答えてくれた人のように、選ばれ方を確率で決めていない標本からも数は計算できるが、その数を母集団に広げる根拠は、選ばれ方が知りたい性質と関わらないという見立て（統計的な主張に添える前提。手元のデータでは確かめられない）しかない。母集団の全部の個体が載った一覧から、どの個体がどの確率で選ばれるかを前もって決め（無作為抽出）、選んだ個体の全部の値が集まれば、標本から計算した数（統計量）は選ばれ方の偶然で値が決まる確率変数になり、母集団の数（母数）との違いの大きさを確率で表せる。",
    "conditions": {
     "math": [
@@ -26516,19 +26516,19 @@
    "id": "stats2:TERM-sample-survey",
    "name": "標本調査",
    "status": "filled",
-   "version": 1,
+   "version": 2,
    "units": [],
    "problems": [],
    "en": "sample survey",
-   "short": "母集団の一部（標本）を選んで調べ、全体について推し量る調査",
+   "short": "母集団の一部だけを、はじめから調べる対象にする調査（選んだ一部・手を挙げた一部）",
    "category": "調査・実験",
    "group": "stats2:GRP-survey-exp",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-sample-survey.svg",
-   "definition": "母集団の一部（標本）を選んで調べる調査。標本から計算した数を手がかりに、母数を推し量る。",
+   "definition": "母集団のはじめから決めた一部（くじなどで選んだ一部や、協力を募って手を挙げた一部）だけを調べる対象にする調査。値が集まった個体の組が標本で、標本から計算した数を手がかりに、母数を推し量る。",
    "principle": "全部を調べるより時間・費用が小さく、調べると壊れるものにも使える。そのかわり、標本から計算した数はどの個体が選ばれたかによって変わり、母数とずれうる。選ばれ方の偏りは、選ばれ方（どの個体が標本に入るか）の仕組みから来るずれで、同じ選ばれ方のまま標本を大きくしても直らない。母集団を覆う一覧からくじで選び、選んだ個体の全部の値が集まれば、たまたまの違いの大きさを確率で表せ、標本を大きくすると小さくなりやすい。視聴率や世論調査が例。",
    "conditions": {
     "math": [
-     "母集団の一部の個体を選んで調べる"
+     "母集団のはじめから決めた一部の個体（選んだ一部・手を挙げた一部）だけを調べる対象にする"
     ],
     "data": [
      "どの一覧から、どう選んだか（くじか、手を挙げた個体か）を確かめる",
@@ -26547,7 +26547,7 @@
    "question": "一部だけを調べて、全体について言えるのは、どんなとき？",
    "conditions_detail": [
     {
-     "text": "母集団の一部の個体を選んで調べる",
+     "text": "母集団のはじめから決めた一部の個体（選んだ一部・手を挙げた一部）だけを調べる対象にする",
      "scope": "math",
      "kind": "要件",
      "outside": "母集団の全部を調べたなら、全数調査である"
@@ -26588,11 +26588,11 @@
      "stats2:TERM-mean"
     ],
     "short": [
-     "stats2:TERM-population",
-     "stats2:TERM-sample"
+     "stats2:TERM-population"
     ],
     "definition": [
      "stats2:TERM-population",
+     "stats2:TERM-individual",
      "stats2:TERM-sample",
      "stats2:TERM-parameter"
     ],
@@ -26666,9 +26666,9 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
-     "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=add7eed11b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=075f53d51e",
+     "caption": "この図では、比べるための割り当てをせず、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
@@ -26759,9 +26759,9 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
-     "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=add7eed11b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=075f53d51e",
+     "caption": "この図では、比べるための割り当てをせず、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
@@ -26882,9 +26882,9 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
-     "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=add7eed11b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=075f53d51e",
+     "caption": "この図では、比べるための割り当てをせず、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ],
    "sources": [
@@ -29558,7 +29558,7 @@
     "stats2:Q-U01-021"
    ],
    "en": "transforming equations",
-   "short": "等式の両辺に同じ操作（0では割らない）をして、知りたい文字について解くこと",
+   "short": "等式の両辺に同じ操作（0を掛けない・0で割らない）をして、知りたい文字について解くこと",
    "category": "数学の道具",
    "group": "stats2:GRP-math-expr",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-eqtransform.svg",
@@ -36754,9 +36754,9 @@
    "figures": [
     {
      "id": "FIG-CH03-obsexp",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=cdf0e8557e",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=84d3be3bdf",
-     "caption": "この図では、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.svg?v=add7eed11b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-CH03-obsexp.dark.svg?v=075f53d51e",
+     "caption": "この図では、比べるための割り当てをせず、店が自分で決めて、大きい店ほど手を挙げたとしている。そうなると、大きさの違いが比べた差に混ざりうる。くじで決めると、決め方は大きさと関わらない。実験研究でも、調べる側が大きい店を選んで与えれば、左と同じように混ざる"
     }
    ]
   },
