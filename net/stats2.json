@@ -32546,8 +32546,8 @@
    "figures": [
     {
      "id": "FIG-LAB-count-rel-perm-comb-contrast-tour-1",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-contrast-tour-1.svg?v=b794296e79",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-contrast-tour-1.dark.svg?v=98bd5aa57c",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-contrast-tour-1.svg?v=25bdfdad9a",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-contrast-tour-1.dark.svg?v=636a4716ba",
      "caption": "どちらも 6人から3人を取り出す数で、取り出す3人の組は同じ 20 組。"
     },
     {
@@ -33369,14 +33369,14 @@
    "figures": [
     {
      "id": "FIG-LAB-ci-rel-point-interval-tour-2",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-2.svg?v=2e72992848",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-2.dark.svg?v=ed837e5533",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-2.svg?v=dd09741b50",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-2.dark.svg?v=9099d9707a",
      "caption": "点推定は 120 のまま変わらないが、区間は信頼係数で幅が変わる。99%にすると確率点が 2.576 になり、誤差幅は 10.304、区間は 109.696〜130.304 に広がる。"
     },
     {
      "id": "FIG-LAB-ci-rel-point-interval-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-3.svg?v=3e93e5b47c",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-3.dark.svg?v=7a119c6e63",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-3.svg?v=59c5a2bc0b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-ci-rel-point-interval-tour-3.dark.svg?v=894fb6a184",
      "caption": "95%に戻して n を 100 にすると、標準誤差は 2 に半減し、区間は 116.08〜123.92 に狭まる。点推定の 120 は同じでも、区間の幅が「どれだけ確かか」を伝える。"
     }
    ]
@@ -33501,14 +33501,14 @@
    "figures": [
     {
      "id": "FIG-LAB-two-rel-paired-welch-tour-2",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.svg?v=2cf78c8b07",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.dark.svg?v=334cfdfd7a",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.svg?v=efff7b00c4",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-2.dark.svg?v=db8ded7ce8",
      "caption": "同じ数を、前と後が別々の10店ずつの2群（どちらも標準偏差10）とみてウェルチで区間を作ると、標準誤差は 4.47、区間は −6.40〜12.40 と広がり、0を含む。店ごとの違いが2群のばらつきに残ったまま。"
     },
     {
      "id": "FIG-LAB-two-rel-paired-welch-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.svg?v=824d2ed1a8",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.dark.svg?v=3f568fd4a6",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.svg?v=706f6cf600",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-two-rel-paired-welch-tour-3.dark.svg?v=d14c78e5f7",
      "caption": "前と後に相関がなければ、差の標準偏差は √(10²＋10²)≒14.1。区間は −7.09〜13.09 で、自由度が9に減る分、ウェルチより少し広い。10店なら、相関が0.14ほどを超えると対応ありの方が狭い。"
     }
    ]
@@ -36610,14 +36610,14 @@
     },
     {
      "id": "FIG-LAB-count-rel-perm-comb-tour-2",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-2.svg?v=b8e98846d0",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-2.dark.svg?v=3de4cadce2",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-2.svg?v=34368e3bc1",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-2.dark.svg?v=d1a68a6f2e",
      "caption": "区別したときの帯1本（A→B と B→A）が、役割を区別しないと 1つの組 {A,B} になる。どの組も 2!＝2 回ずつ数えていたので、30÷2＝15 通り。"
     },
     {
      "id": "FIG-LAB-count-rel-perm-comb-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-3.svg?v=b794296e79",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-3.dark.svg?v=98bd5aa57c",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-3.svg?v=25bdfdad9a",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-count-rel-perm-comb-tour-3.dark.svg?v=636a4716ba",
      "caption": "3人を選ぶと、1つの組の中の並べ方は 3!＝6 通り。順列 120 通りを 6 で割ると、組合せは 20 通り。"
     }
    ]
