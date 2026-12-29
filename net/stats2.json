@@ -1845,7 +1845,7 @@
      {
       "id": "stats2:Q-U12-040",
       "stage": "応用",
-      "prompt": "例題Aで1回目に検出された品の不良率を約27%とし、これを事前確率にして同じ検品（検出率90%・偽陽性率5%）にもう一度かける。また検出されたとき、不良である確率は？ 初学の問3（2回まとめて計算）と比べよ。"
+      "prompt": "例題Aで1回目に検出された品の不良率は18÷67（約27%）である。丸めずに、これを事前確率にして同じ検品（検出率90%・偽陽性率5%）にもう一度かける（間に手を加えず、2回目も同じ割合で、不良品どうし・良品どうしで見て、2回の結果は独立…"
      }
     ],
     "entry": "不良率2%の商品を、不良品の90%を見つける検品にかける。ただし良品も5%は誤って引っかかる。「引っかかった品はほぼ不良なので、全部捨てる」という方針は妥当か。何を確かめればよいか。",
@@ -16133,7 +16133,7 @@
    "group": "stats2:GRP-prob-calc",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-indep.svg",
    "definition": "一方が起きたかどうかで、もう一方の起こりやすさが変わらないこと。",
-   "principle": "P(A∩B)＝P(A)P(B)。これが独立の定義で、確率0の事象も含めて使える。「一方が起きたかどうかで、もう一方の起こりやすさが変わらない」（P(A|B)＝P(A)）は、P(B)＞0 のときのこの式の言い換え。P(B)＝0 のときは条件付き確率 P(A|B) が定まらないが、積の式では B はどんな事象 A とも独立になる。式は A と B を入れ替えても同じなので、P(A)＞0 なら P(B|A)＝P(B) と言い換えてもよい。この式は定義として読むほかに、両辺を計算して比べれば、独立かどうかの判定にも使える。確率変数なら同時の確率が積に分かれる。独立なら共分散は0になり、和の分散は分散の和になる。",
+   "principle": "P(A∩B)＝P(A)P(B)。これが独立の定義で、確率0の事象も含めて使える。「一方が起きたかどうかで、もう一方の起こりやすさが変わらない」（P(A|B)＝P(A)）は、P(B)＞0 のときのこの式の言い換え。P(B)＝0 のときは条件付き確率 P(A|B) が定まらないが、積の式では B はどんな事象 A とも独立になる。式は A と B を入れ替えても同じなので、P(A)＞0 なら P(B|A)＝P(B) と言い換えてもよい。この式は定義として読むほかに、両辺を計算して比べれば、独立かどうかの判定にも使える。2つ以上の試行で、それぞれの試行の結果についての事象を1つずつ、どう選んでも、それらが互いに独立なとき、独立試行（独立な試行）という。さいころの次に硬貨、のように違う試行でもよい。確率変数なら同時の確率が積に分かれる。独立なら共分散は0になり、和の分散は分散の和になる。",
    "formulas": [
     {
      "id": "F-indep-def",
@@ -16213,7 +16213,7 @@
      "データで「独立」と言うには、仕組み（別々のさいころ・別々の客）から言えるか、検定などで確かめる。相関が0でも独立とは限らない"
     ]
    },
-   "example": "さいころを2回投げると、1回目と2回目の目は独立。両方6になる確率は 1/6×1/6＝1/36。",
+   "example": "どの目も同じ確率で出るさいころを2回投げると、1回目と2回目の目は独立。両方6になる確率は 1/6×1/6＝1/36。",
    "counterexample": "どちらの確率も0でない2つの事象は、排反（同時に起きない）なら独立ではない。P(A∩B)＝0 だが P(A)P(B)＞0 になるからである。",
    "misconceptions": [
     {
@@ -16222,7 +16222,11 @@
     },
     {
      "misconception": "排反なら独立",
-     "correction": "排反は「同時に起きない」。一方が起きたらもう一方は起きないので、どちらの確率も0でなければ、むしろ強く関係している"
+     "correction": "排反は「同時に起きない」。一方が起きたらもう一方は起きないので、どちらの確率も0でなければ、独立ではない"
+    },
+    {
+     "misconception": "どの回も起きる確率が同じなら、独立試行である",
+     "correction": "確率が同じことと、独立なことは別。赤2個・青3個の袋から戻さずに2回引くと、赤の確率はどちらの回も 2/5 だが、2回とも赤は 1/10 で、2/5×2/5＝4/25 ではない。逆に、独立試行でも、回ごとに確率が違ってよい"
     }
    ],
    "gist": "2人の客が、当たりが10本に1本の箱から順にくじを引き、引いたくじは箱に戻す。1人目が当たったと分かったとき、2人目が当たる見込みが変わるかを、1人ずつ当たる確率と両方が当たる確率を並べて考える。",
@@ -16305,6 +16309,9 @@
      ],
      [
       "stats2:TERM-exclusive",
+      "stats2:TERM-prob"
+     ],
+     [
       "stats2:TERM-prob"
      ]
     ]
@@ -29682,7 +29689,7 @@
    "id": "stats2:TERM-posterior",
    "name": "事後確率",
    "status": "filled",
-   "version": 2,
+   "version": 3,
    "units": [
     "stats2:U12"
    ],
@@ -29699,21 +29706,21 @@
    "group": "stats2:GRP-prob-bayes",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-posterior.svg",
    "definition": "観測した結果（データ）の全部 D を見たあとの、原因や仮説 H の確率 P(H|D)。ベイズの定理で、事前確率を結果で更新して求める。",
-   "principle": "事後確率は「事前確率×尤度」に比例する。新しい結果が、原因を決めたもとで前の結果と独立なら、今の事後確率を次の事前確率にして、もう一度更新できる。",
+   "principle": "事後確率は「事前確率×尤度」に比例する。原因や仮説の当否が、間に変わっていなければ、新しい結果が出たとき、今の事後確率を次の事前確率にして、もう一度更新できる。次の尤度は、それまでに見た結果の全部が出たもとでの値を使う。原因を決めたもとで、それらと独立なら、新しい結果だけで決めた尤度と同じになる。",
    "conditions": {
     "math": [
      "条件にするのは、観測した結果の全体 D（一部の結果だけを選んで条件にしない）"
     ],
     "data": [
-     "2回目の結果で更新するときは、1回目と2回目の結果が（原因を決めたもとで）独立かを確かめる。同じ人を同じ検査で測り直すと、誤りが繰り返されやすい"
+     "ほかの手がかりや、それで選ばれたことも、見た結果に入れる。2回目の結果で更新するときは、間に原因や仮説の当否が変わっていないか、2回目の検査の割合はいくつか（1回目と同じとは限らない）、1回目と2回目の結果が（原因を決めたもとで）独立かを確かめる。同じ人を同じ検査で測り直すと、誤りが繰り返されやすい"
     ]
    },
    "example": "有病率 1%・感度 0.9・偽陽性 0.05 の検査で1回陽性なら、事後確率は 0.01×0.9÷0.0585≒0.154。",
-   "counterexample": "同じ人に、病気かどうかを決めたもとで独立な検査を2回して、陽性と陰性が1回ずつ出た。陽性だけで更新した約 0.154 は、陽性の1回を見たあとの確率ではあるが、2回とも見たあとの事後確率ではない。両方の結果で更新すると約 0.019 になる。",
+   "counterexample": "同じ人に、同じ性能で、病気かどうかを決めたもとで独立な検査を2回して、陽性と陰性が1回ずつ出た。陽性だけで更新した約 0.154 は、陽性の1回を見たあとの確率ではあるが、2回とも見たあとの事後確率ではない。両方の結果で更新すると約 0.019 になる。",
    "misconceptions": [
     {
      "misconception": "事後確率は、計算したら確定した値",
-     "correction": "次の結果を見るたびに更新される。1回陽性で 0.154 でも、病気かどうかを決めたもとで独立なもう1回の検査でも陽性なら、約 0.766 になる"
+     "correction": "次の結果を見るたびに更新される。1回陽性で 0.154 でも、同じ性能で、病気かどうかを決めたもとで独立なもう1回の検査でも陽性なら、約 0.766 になる"
     }
    ],
    "gist": "工場Aと工場Bの品が7対3で混ざった倉庫から1つ取ると、不良品だった。工場ごとの不良の割合は記録にあり、取る前の7対3をどう直すかを考える。",
@@ -29726,7 +29733,7 @@
      "outside": "見た結果の一部だけで条件付けた数は、その一部を見たあとの確率ではあるが、見た結果の全部についての、この定義の事後確率としては対象外"
     },
     {
-     "text": "2回目の結果で更新するときは、1回目と2回目の結果が（原因を決めたもとで）独立かを確かめる。同じ人を同じ検査で測り直すと、誤りが繰り返されやすい",
+     "text": "ほかの手がかりや、それで選ばれたことも、見た結果に入れる。2回目の結果で更新するときは、間に原因や仮説の当否が変わっていないか、2回目の検査の割合はいくつか（1回目と同じとは限らない）、1回目と2回目の結果が（原因を決めたもとで）独立かを確かめる。同じ人を同じ検査で測り直すと、誤りが繰り返されやすい",
      "scope": "data"
     }
    ],
@@ -29737,7 +29744,7 @@
      "title": "確率ラボ",
      "kind": "check",
      "preset": "c-bayes-ex",
-     "purpose": "1%だった病気の確率が、陽性という結果を見て15%ほどに更新される。2回続けて陽性なら、さらに上がる",
+     "purpose": "1%だった病気の確率が、陽性という結果を見て15%ほどに更新される。病気かどうかを決めたもとで、2回の結果が独立なら、2回続けて陽性でさらに上がる",
      "play": {
       "mode": "bayes",
       "set": {
@@ -30381,11 +30388,11 @@
     "stats2:Q-U11-012"
    ],
    "en": "addition rule",
-   "short": "2つの事象のどちらかが起こる確率は、それぞれの確率の和から両方が起こる確率を引いたもの",
+   "short": "2つの事象の少なくとも一方が起こる確率は、それぞれの確率の和から両方が起こる確率を引いたもの",
    "category": "確率",
    "group": "stats2:GRP-prob-calc",
    "icon": "https://watanabe-masao.github.io/stats2-labs/icons/TERM-addition.svg",
-   "definition": "2つの事象のどちらかが起こる確率は、それぞれの確率の和から、両方が起こる確率を引いたもの。P(A∪B)＝P(A)＋P(B)−P(A∩B)。",
+   "definition": "2つの事象の少なくとも一方が起こる確率は、それぞれの確率の和から、両方が起こる確率を引いたもの。P(A∪B)＝P(A)＋P(B)−P(A∩B)。",
    "principle": "P(A)＋P(B) は、A と B の両方に入る結果（A∩B）を二重に数えている。その分を1回引くと、A∪B の確率になる。A と B が排反なら A∩B は空なので、ただ足すだけになる。",
    "formulas": [
     {
@@ -30511,7 +30518,7 @@
     }
    ],
    "gist": "さいころを1回投げて、「偶数」か「5以上」の目が出る確率を考える。2つの確率をそのまま足した値と、出る目を1つずつ数えた結果を比べる。",
-   "question": "2つの出来事のどちらかが起こる確率は、足すだけで求まる？",
+   "question": "2つの出来事の少なくとも一方が起こる確率は、足すだけで求まる？",
    "conditions_detail": [
     {
      "text": "重なり（両方に当てはまる人・品）を数えているかを確かめる。アンケートの「どちらかに当てはまる」を、2つの割合の和で出すと重なりの分だけ多くなる",
@@ -35635,8 +35642,8 @@
    "figures": [
     {
      "id": "FIG-LAB-prob-rel-mult-total-tour-1",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-mult-total-tour-1.svg?v=222bee2ff0",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-mult-total-tour-1.dark.svg?v=a0259da9cd",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-mult-total-tour-1.svg?v=ecfe7e4f2b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-mult-total-tour-1.dark.svg?v=f385d74182",
      "caption": "1000 個のうち不良 20 個 × 検出 90% ＝ 18 個（乗法定理：P(不良)×P(検出｜不良)）。"
     }
    ]
@@ -35773,20 +35780,20 @@
    "figures": [
     {
      "id": "FIG-LAB-prob-rel-prior-post-tour-1",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-1.svg?v=222bee2ff0",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-1.dark.svg?v=a0259da9cd",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-1.svg?v=ecfe7e4f2b",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-1.dark.svg?v=f385d74182",
      "caption": "元の不良率 2%（事前確率）。検出の道すじは、不良で 18 個・良品で 49 個。"
     },
     {
      "id": "FIG-LAB-prob-rel-prior-post-tour-3",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-3.svg?v=f515ddc7ee",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-3.dark.svg?v=1046b2a4b4",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-3.svg?v=72da5372fc",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-3.dark.svg?v=a1a5770e86",
      "caption": "誤りが独立な同じ検品をもう1回。2回とも検出なら約 87%。"
     },
     {
      "id": "FIG-LAB-prob-rel-prior-post-tour-4",
-     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-4.svg?v=ce91ae8b5f",
-     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-4.dark.svg?v=915360eb91",
+     "url": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-4.svg?v=3dcf0a8389",
+     "url_dark": "https://watanabe-masao.github.io/stats2-labs/fig/FIG-LAB-prob-rel-prior-post-tour-4.dark.svg?v=ec0e8c9bc7",
      "caption": "1回の検品で、元の不良率を 0.5% と 10% にすると、事後確率は約 8% と約 67%。"
     }
    ]
