@@ -144,6 +144,39 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important}}
 /* 動く数は字の幅をそろえる（値が変わっても横にずれない。issue 761） */
 .res, .lk-formula, svg text{font-variant-numeric:tabular-nums}
+/* ハンズオン（hands）：番号つきの手順と「つまり」の場所を、初めから出す。済んでも行の高さは変えない */
+.lk-hands{border:1px solid var(--line);border-radius:12px;margin:6px 0;overflow:hidden;font-size:14px;line-height:1.45}
+.lk-hands ol{list-style:none;margin:0;padding:0}
+.lk-hands li{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;min-height:54px;padding:6px 10px;border-bottom:1px solid var(--line)}
+.lk-hands li.lk-hnow{background:var(--task)}
+.lk-hno{width:24px;height:24px;border-radius:50%;border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--mut)}
+.lk-hands .lk-hnow .lk-hno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.lk-hands .done .lk-hno{border-color:var(--ok);color:var(--ok)}
+.lk-hrec{width:5.4em;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:pre-line}
+.lk-hands li:first-child{grid-template-columns:24px 1fr}
+.lk-hands li:first-child .lk-hrec{display:none}
+.lk-hopt{display:flex;gap:6px;margin-top:4px}
+.lk-hopt button{flex:1;min-height:44px;padding:4px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:15px;cursor:pointer}
+.lk-hopt button.on{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent);opacity:1}
+.lk-hgo{display:block;width:100%;min-height:44px;border:0;background:var(--card);color:var(--mut);font-size:14px;text-align:left;padding:6px 12px}
+.lk-hgo:disabled{opacity:1}
+.lk-hgo:not(:disabled){background:var(--accent);color:var(--accent-ink);font-weight:700;cursor:pointer}
+.lk-hat{display:grid;background:var(--task)}
+.lk-hat>*{grid-area:1/1;visibility:hidden}
+.lk-hat>.on{visibility:visible}
+.lk-hat>div{display:grid;grid-template-columns:24px 1fr;gap:8px;align-items:center;padding:6px 10px}
+.lk-hat .lk-hno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.lk-hat .lk-hgo{height:100%;text-align:center}
+.lk-off{display:none!important}
+#lk-read{white-space:pre-line}
+#lk-read .now{font-size:20px}
+.lk-hlist li.lk-hnow{background:none}
+.lk-hlist li:first-child{grid-template-columns:24px 1fr auto}
+.lk-hlist li:first-child .lk-hrec{display:block}
+.lk-hlist li:last-child{border-bottom:0}
+.lk-end{border-style:dashed}
+.lk-end.on{border-style:solid;border-color:var(--accent)}
+.lk-hans{font-weight:700;margin:2px 0}
 table.t{border-collapse:collapse;font-size:13px;margin:6px 0}
 table.t td,table.t th{border-bottom:1px solid var(--line);padding:3px 10px;text-align:right}
 table.t tr.sum td{font-weight:700;border-top:2px solid var(--fg)}
@@ -403,11 +436,49 @@ if(!$("lk-bar")){const b=document.createElement("div");b.id="lk-bar";b.className
 order.forEach(k=>modes[k].init&&modes[k].init());
 if(cfg.set&&modes[m].apply)modes[m].apply(cfg.set);
 if(STEPS&&STEPS[0].set&&modes[m].apply)modes[m].apply(STEPS[0].set);
-show(m);if(TOUR){tourStart();return;}fixPicks();taskCard();if(cfg.predict)lock(true);
-if(!cfg.predict){const t=$("lk-task");if(t&&EMBED)t.after($("lk-bar"));bar();}else $("lk-bar").hidden=true;
+show(m);handsStart();if(TOUR){tourStart();return;}fixPicks();taskCard();if(cfg.predict)lock(true);
+if(!cfg.predict){const t=$("lk-task");if(t&&EMBED&&!HANDS)t.after($("lk-bar"));bar();}else $("lk-bar").hidden=true;
 ["input","change","click"].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest(".mode"))moved=true;setTimeout(live,0);}));}
+const HANDS=cfg.hands||null;let H=null;
+const INL=!!HANDS&&HANDS.place==="inline";
+let held=false;const hold=on=>{const was=held;held=on;if(was&&!on){modes[cur].render();if(H)handsLook();}};
+if(HANDS){addEventListener("pointerdown",e=>hold(!!e.target.matches&&e.target.matches(".mode input[type=range]")),true);["pointerup","pointercancel","change","blur"].forEach(k=>addEventListener(k,()=>hold(false)));}
+function handsStart(){if(!HANDS)return;const n=HANDS.steps.length+1;H={moved:false,pick:null,rec:Array(n).fill(null),answer:""};
+const row=(i,t,x)=>`<li data-i="${i}"><span class="lk-hno">${i+1}</span><div class="lk-ht">${esc(t)}${x||""}</div><span class="lk-hrec"></span></li>`;
+const box=document.createElement("div");box.id="lk-hands";box.className="lk-hands";
+const opt=`<div class="lk-hopt">${HANDS.options.map(o=>`<button type="button" aria-pressed="false">${esc(o)}</button>`).join("")}</div>`,go='<button type="button" class="lk-hgo" id="lk-hgo" disabled></button>';
+box.innerHTML=`<ol>${row(0,HANDS.ask,INL?"":opt)}${HANDS.steps.map((t,i)=>row(i+1,t.do||t)).join("")}</ol>${INL?"":go}`;if(INL)box.classList.add("lk-hlist");
+$("tabs").before(box);if(HANDS.read)handsFit();
+const end=document.createElement("div");end.id="lk-end";end.className="card lk-end";const m=$("m-"+cur);m.insertBefore(end,m.querySelector("details.card:not([hidden])"));
+if(INL){const at=document.createElement("div"),no=i=>`<span class="lk-hno">${i+1}</span>`;at.id="lk-hat";at.className="lk-hands lk-hat";
+at.innerHTML=`<div>${no(0)}<div class="lk-ht">${esc(HANDS.ask)}${opt}</div></div>${HANDS.steps.map((t,i)=>`<div>${no(i+1)}<div class="lk-ht">${esc(t.do||t)}</div></div>`).join("")}${go}`;
+[...m.querySelectorAll(".lk-step,.row.ctl")].find(e=>e.offsetHeight).before(at);end.before(box);}
+if(HANDS.more){const d=document.createElement("details");d.className="card";d.innerHTML="<summary>くわしく</summary>";HANDS.more.forEach(i=>d.append($(i)));m.append(d);}
+(INL?$("lk-hat"):box).querySelectorAll(".lk-hopt button").forEach(b=>b.onclick=()=>{if(H.rec.slice(1).some(r=>r!==null))return;H.pick=b.textContent;H.rec[0]="";handsDraw();modes[cur].render();handsLook();});
+$("lk-hgo").onclick=()=>end.scrollIntoView({block:"center",behavior:RM()?"auto":"smooth"});handsDraw();modes[cur].render();handsLook();["input","change","click"].forEach(k=>document.addEventListener(k,e=>{if(e.target.closest&&e.target.closest(".lk-step,.row.ctl")){H.moved=true;if(HANDS.wait)handsSkip();}handsLook();}));}
+const hv=k=>{if(k[0]==="#"){const e=$(k.slice(1)),n=+e.value;return {v:Number.isNaN(n)?e.value:n,text:String(e.value).replace("-","−")};}return modes[cur].value(k);};
+const hfill=t=>String(t).replace(/\{([^{}]+)\}/g,(_,k)=>hv(k).text);
+const HOP={"=":(a,b)=>typeof b==="number"?Math.abs(a-b)<1e-9:a===b,"<=":(a,b)=>a<=b+1e-9,">=":(a,b)=>a>=b-1e-9,"<":(a,b)=>a<b-1e-9,">":(a,b)=>a>b+1e-9};
+function handsFit(){const m=$("m-"+cur),row=e=>e.closest(".lk-step")||e.closest("label")||e;m.querySelector("p.mut").hidden=true;
+(HANDS.hide||[]).forEach(i=>row($(i)).classList.add("lk-off"));
+m.querySelectorAll(".row.ctl").forEach(r=>{if([...r.children].every(e=>e.classList.contains("lk-off")))r.classList.add("lk-off");});
+const c=[...m.children].filter(e=>e.matches(".lk-step,.row.ctl")&&e.offsetHeight).pop(),r=document.createElement("div");r.id="lk-read";r.className="card";c.after(r);}
+function handsLook(){if(!HANDS.read)return;const open=handsOpen();$("lk-read").innerHTML=open||!HANDS.wait?hfill(esc(HANDS.read)).replace(/\*\*(.+?)\*\*/g,'<b class="now">$1</b>'):"予想を1つ押すと、ここに数が出る。";
+(HANDS.wait||[]).forEach(i=>$(i).style.visibility=open?"":"hidden");
+if(!held&&H.moved)HANDS.steps.forEach((s,i)=>{if(s.when&&s.when.every(([k,o,v])=>HOP[o](hv(k).v,v)))handsDone(i+2,hfill(s.rec),HANDS.answer);});}
+function handsDraw(){const left=H.rec.filter(r=>r===null).length,now=H.rec.indexOf(null),moved=H.rec.slice(1).some(r=>r!==null);
+document.querySelectorAll("#lk-hands li").forEach((li,i)=>{const done=H.rec[i]!==null;const skip=!i&&done&&!H.pick;li.className=skip?"skip":done?"done":i===now?"lk-hnow":"";li.setAttribute("aria-current",i===now?"step":"false");
+li.querySelector(".lk-hno").textContent=skip?"−":done?"✓":i+1;li.querySelector(".lk-hrec").textContent=(INL&&!i?H.pick:H.rec[i])||"";});
+if(INL)[...$("lk-hat").children].forEach((e,i)=>e.classList.toggle("on",i===(now<0?H.rec.length:now)));
+document.querySelectorAll(".lk-hopt button").forEach(b=>{const on=b.textContent===H.pick;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.disabled=moved&&!on;});
+const go=$("lk-hgo"),end=$("lk-end");go.disabled=!!left;go.textContent=left?`つまり　あと${left}つで、いちばん下に出る`:"つまりが出た　読む ▼";
+if(left)end.innerHTML=`<b>つまり</b>　<span class="mut">あと${left}つの手順が済むと、ここに出る。</span>`;
+else if(!end.classList.contains("on")){end.classList.add("on");end.innerHTML=`<b>つまり</b>${H.answer?`<div class="lk-hans">${H.pick?`予想は「${esc(H.pick)}」。`:""}${esc(H.answer)}</div>`:""}<div>${esc(HANDS.gist)}</div>`;haptic();}}
+function handsDone(i,rec,answer){if(!H||H.rec[i-1]!==null)return;H.rec[i-1]=rec;if(answer)H.answer=answer;if(H.rec[0]===null)H.rec[0]="";handsDraw();}
+const handsOpen=()=>!H||H.rec[0]!==null;
+function handsSkip(){if(!handsOpen()){H.rec[0]="";handsDraw();}}
 const rng=seed=>{const R=MLRandom.createRandom(seed);const f=()=>R.next();f.seed=R.seed;f.int=(lo,hi)=>R.int(lo,hi);f.normal=()=>MLRandom.normal(R);f.shuffle=a=>MLRandom.shuffle(R,a);f.sample=(a,k)=>MLRandom.sampleWithout(R,a,k);return f;};
-return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,fixed,approx,embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
+return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,fixed,approx,handsDone,handsOpen,handsSkip,get held(){return held;},embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
 tour:TOUR?{go:tGo,frame:tFrame,play:tPlay,free:tFree,back:tBack,get state(){return {i:T.i,f:T.f,free:T.free,playing:!!T.timer};}}:null};
 })();
 const $=LK.$,esc=LK.esc,f=LK.fmtNum;

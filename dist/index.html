@@ -144,6 +144,39 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important}}
 /* 動く数は字の幅をそろえる（値が変わっても横にずれない。issue 761） */
 .res, .lk-formula, svg text{font-variant-numeric:tabular-nums}
+/* ハンズオン（hands）：番号つきの手順と「つまり」の場所を、初めから出す。済んでも行の高さは変えない */
+.lk-hands{border:1px solid var(--line);border-radius:12px;margin:6px 0;overflow:hidden;font-size:14px;line-height:1.45}
+.lk-hands ol{list-style:none;margin:0;padding:0}
+.lk-hands li{display:grid;grid-template-columns:24px 1fr auto;gap:8px;align-items:center;min-height:54px;padding:6px 10px;border-bottom:1px solid var(--line)}
+.lk-hands li.lk-hnow{background:var(--task)}
+.lk-hno{width:24px;height:24px;border-radius:50%;border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--mut)}
+.lk-hands .lk-hnow .lk-hno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.lk-hands .done .lk-hno{border-color:var(--ok);color:var(--ok)}
+.lk-hrec{width:5.4em;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:pre-line}
+.lk-hands li:first-child{grid-template-columns:24px 1fr}
+.lk-hands li:first-child .lk-hrec{display:none}
+.lk-hopt{display:flex;gap:6px;margin-top:4px}
+.lk-hopt button{flex:1;min-height:44px;padding:4px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:15px;cursor:pointer}
+.lk-hopt button.on{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent);opacity:1}
+.lk-hgo{display:block;width:100%;min-height:44px;border:0;background:var(--card);color:var(--mut);font-size:14px;text-align:left;padding:6px 12px}
+.lk-hgo:disabled{opacity:1}
+.lk-hgo:not(:disabled){background:var(--accent);color:var(--accent-ink);font-weight:700;cursor:pointer}
+.lk-hat{display:grid;background:var(--task)}
+.lk-hat>*{grid-area:1/1;visibility:hidden}
+.lk-hat>.on{visibility:visible}
+.lk-hat>div{display:grid;grid-template-columns:24px 1fr;gap:8px;align-items:center;padding:6px 10px}
+.lk-hat .lk-hno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.lk-hat .lk-hgo{height:100%;text-align:center}
+.lk-off{display:none!important}
+#lk-read{white-space:pre-line}
+#lk-read .now{font-size:20px}
+.lk-hlist li.lk-hnow{background:none}
+.lk-hlist li:first-child{grid-template-columns:24px 1fr auto}
+.lk-hlist li:first-child .lk-hrec{display:block}
+.lk-hlist li:last-child{border-bottom:0}
+.lk-end{border-style:dashed}
+.lk-end.on{border-style:solid;border-color:var(--accent)}
+.lk-hans{font-weight:700;margin:2px 0}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
 .seg button{min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:14px;cursor:pointer}
 .seg button.on{border-color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc)}
@@ -194,7 +227,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.12)}
 <div class="card res key" id="ssum"></div>
 </div>
 <script>
-window.__LABPRESETS__={"s1-box": {"mode": "box", "set": {"data": "sales"}, "task": "最大の55万円をもっと大きく（たとえば80万円に）すると、平均と中央値のどちらが大きく動くか。", "predict": {"type": "choice", "key": "moves", "label": "大きく動くのは", "options": ["平均", "中央値", "同じくらい"]}, "why": "平均は全部の値を足すので1つの値に引っ張られる。中央値は真ん中の順位の値なので、端の値が変わっても動かない。"}, "s2-box": {"mode": "box", "set": {"data": "nine"}, "task": "9個のデータで、最大の30をQ₃（11）の近くまで下げていく。いくつより小さくなると外れ値候補でなくなるか。"}, "s4-cmp": {"mode": "cmp", "modes": ["cmp", "shape"], "task": "5店舗の箱ひげ図で、ばらつきの大きい店と裾の向きを読む。次に「同じ箱でも」で、箱ひげ図から分からないことを確かめる。"}, "s5-w10": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "20日の売上の表で、各階級の度数と相対度数を読む。柱の高さを、度数のままにしたときと「相対度数÷幅」にしたときで、それぞれいくつになるかを自分で計算する。"}, "s5-year": {"mode": "hist", "set": {"data": "year", "w": 10}, "task": "1年の売上365日の表で、各階級の相対度数を読む。柱の高さを「相対度数÷幅」にして、前の版の20日の売上の柱の高さと、同じ縦軸に並べたらどうなるかを考える。"}, "s6-wait": {"mode": "hist", "set": {"data": "wait", "w": 1}, "task": "手書きの待ち時間140件を幅1分で描き、とがった柱がどの値かを見る。幅を5に変え、5の倍数の値がどの階級に入るか、いちばん度数が多い階級はどこかを表で確かめる。データを自動計測の60件に替え、同じ幅で相対度数といちばん多い階級を比べる。"}, "ch07-bins": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "20日の売上を、階級の幅を 20・10・5 と変えて描く。柱の数、最も度数の多い階級、値の主なまとまりの位置がどう変わるかを見る。表の度数を全部足すと、どの幅でも 20 になることも確かめる。"}, "Q-U05-002": {"mode": "box", "set": {"data": "nine"}, "task": "9個のデータ（3〜30）の上の柵はいくつか。", "predict": {"type": "number", "key": "hi", "label": "上の柵（Q₃＋1.5×IQR）"}, "why": "柵は真ん中の半分（Q₁〜Q₃）だけで決まる。30は柵の外なので外れ値候補。最大値を動かしても柵は動かない。"}, "Q-U05-003": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "20日の売上で、30万円未満の日の割合（累積相対度数）はいくらか。", "predict": {"type": "number", "key": "below:30", "label": "30万円未満の割合"}, "why": "10〜20 の4日と 20〜30 の9日で13日。13÷20＝0.65。表の累積の列はこの「足していった割合」。"}, "Q-U05-004": {"mode": "box", "set": {"data": "visits"}, "task": "8日の来店客数で、上の柵（Q₃＋1.5×IQR）はいくつか。", "predict": {"type": "number", "key": "hi", "label": "上の柵"}, "why": "120人は柵の外。平均（61.5人）は120人に引っ張られて中央値（53.5人）よりかなり大きい。"}, "Q-U05-010": {"mode": "dens", "set": {"classes": "0-10:4,10-30:6"}, "task": "「10以上30未満」（度数6）の棒の高さ（度数密度）はいくつか。", "predict": {"type": "number", "key": "dens:1", "label": "10〜30 の高さ"}, "why": "度数密度＝度数÷幅＝6÷20。「高さ＝度数」に切り替えると、幅20の棒の面積が度数の20倍になってしまう。"}, "Q-U05-020": {"mode": "cmp", "task": "C店のひげが長く伸びているのは、上（売上の多い側）と下（売上の少ない側）のどちらか。", "predict": {"type": "choice", "key": "tail", "label": "ひげが長いのは", "options": ["上（売上の多い側）", "下（売上の少ない側）"]}, "why": "C店はQ₃からひげの端までが、Q₁からひげの端までより長い。売上の多い日が他店より大きく伸びる。中央値は5店ともほぼ同じなので、中央値だけ比べると見落とす。"}, "Q-U05-021": {"mode": "shape", "set": {"dots": false}, "task": "5つの数がまったく同じX店とY店。2店の売上は「同じ分布」と言えるか。", "predict": {"type": "choice", "key": "sameDist", "label": "同じ分布と", "options": ["言える", "言えない"]}, "why": "「中身を見る」で1つ1つの値を出すと、Y店は真ん中に1日もなく2つのかたまりに分かれている。箱ひげ図からは山の数が分からない。"}, "Q-U05-023": {"mode": "box", "set": {"data": "sales"}, "task": "20日の売上の平均はいくつか（中央値は26.5）。", "predict": {"type": "number", "key": "mean", "label": "平均", "unit": "万円"}, "why": "最大値を42（外れ値でない値）まで下げると、平均は26.95まで下がる。外れた1日が平均を押し上げている。"}, "Q-U05-024": {"mode": "hist", "set": {"data": "sales", "w": 5}, "unlock": ["w"], "task": "階級の幅を5万円にすると、いちばん度数が多い階級はどこか。", "predict": {"type": "choice", "key": "modeClass", "label": "いちばん多い階級", "options": ["20〜25", "25〜30", "30〜35"]}, "why": "幅10では「20〜30」の9日がまとまって見えたが、幅5では25〜30に5日、20〜25に4日と分かれる。幅を10・20にも切り替えて比べる。"}, "Q-U05-040": {"mode": "hist", "set": {"data": "zstore", "w": 10}, "unlock": ["w"], "task": "Z店の14日の昼の客数を、階級の幅10と5で描き分け、柱の並び方がどう変わるかを見る。"}, "Q-U08-024": {"mode": "box", "set": {"data": "sales"}, "task": "右に裾が長い20日の売上（12〜55万円。Q₁ 21.5・中央値 26.5）の箱ひげ図。Q₃ はいくつか。", "predict": {"type": "number", "key": "q3", "label": "Q₃", "unit": "万円"}, "why": "Q₁→中央値は5、中央値→Q₃は5.5で箱はほぼ同じ幅だが、上のひげは32から55まで長く伸びる。右に裾が長いと、上側（大きい値の側）が長くなる。"}};window.__LABCFG__=(function(){try{var p=new URLSearchParams(location.search).get("p");return (p&&window.__LABPRESETS__[p])||{};}catch(e){return {};}})();
+window.__LABPRESETS__={"s1-box": {"mode": "box", "set": {"data": "sales"}, "task": "最大の55万円をもっと大きく（たとえば80万円に）すると、平均と中央値のどちらが大きく動くか。", "predict": {"type": "choice", "key": "moves", "label": "大きく動くのは", "options": ["平均", "中央値", "同じくらい"]}, "why": "平均は全部の値を足すので1つの値に引っ張られる。中央値は真ん中の順位の値なので、端の値が変わっても動かない。"}, "s2-box": {"mode": "box", "set": {"data": "nine"}, "task": "9個のデータで、最大の30をQ₃（11）の近くまで下げていく。いくつより小さくなると外れ値候補でなくなるか。"}, "s4-cmp": {"mode": "cmp", "modes": ["cmp", "shape"], "task": "5店舗の箱ひげ図で、ばらつきの大きい店と裾の向きを読む。次に「同じ箱でも」で、箱ひげ図から分からないことを確かめる。"}, "s5-w10": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "20日の売上の表で、各階級の度数と相対度数を読む。柱の高さを、度数のままにしたときと「相対度数÷幅」にしたときで、それぞれいくつになるかを自分で計算する。"}, "s5-year": {"mode": "hist", "set": {"data": "year", "w": 10}, "task": "1年の売上365日の表で、各階級の相対度数を読む。柱の高さを「相対度数÷幅」にして、前の版の20日の売上の柱の高さと、同じ縦軸に並べたらどうなるかを考える。"}, "s6-wait": {"mode": "hist", "set": {"data": "wait", "w": 1}, "task": "手書きの待ち時間140件を幅1分で描き、とがった柱がどの値かを見る。幅を5に変え、5の倍数の値がどの階級に入るか、いちばん度数が多い階級はどこかを表で確かめる。データを自動計測の60件に替え、同じ幅で相対度数といちばん多い階級を比べる。"}, "ch07-bins": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "同じ20日の売上でも、区切る幅で図の印象が変わる。どこまでがデータの形だろうか。", "hands": {"place": "inline", "ask": "幅を10から5にすると、最も高い柱は？", "options": ["低くなる", "同じ", "高くなる"], "steps": [{"do": "階級の幅を5にする", "when": [["#hw", "=", 5]], "rec": "{nbins}の柱\n最高{top}"}, {"do": "階級の幅を20にして、見比べる", "when": [["#hw", "=", 20]], "rec": "{nbins}の柱\n最高{top}"}], "answer": "幅を5に狭めると、いちばん高い柱は低くなった。", "gist": "20日の記録は同じなのに、幅を狭めると柱が増えて低くなり、広げると柱が減って高くなった。広すぎると、20万円台に集まっている様子が見えず、狭すぎると、でこぼこが目立つ。ヒストグラムを見るときは、先に幅を確かめる。幅の違う2つの図の柱の高さは、そのまま比べない。", "read": "柱は {nbins}　いちばん高い柱 **{top}**", "hide": ["hdata"], "more": ["hsum", "htab"]}}, "Q-U05-002": {"mode": "box", "set": {"data": "nine"}, "task": "9個のデータ（3〜30）の上の柵はいくつか。", "predict": {"type": "number", "key": "hi", "label": "上の柵（Q₃＋1.5×IQR）"}, "why": "柵は真ん中の半分（Q₁〜Q₃）だけで決まる。30は柵の外なので外れ値候補。最大値を動かしても柵は動かない。"}, "Q-U05-003": {"mode": "hist", "set": {"data": "sales", "w": 10}, "task": "20日の売上で、30万円未満の日の割合（累積相対度数）はいくらか。", "predict": {"type": "number", "key": "below:30", "label": "30万円未満の割合"}, "why": "10〜20 の4日と 20〜30 の9日で13日。13÷20＝0.65。表の累積の列はこの「足していった割合」。"}, "Q-U05-004": {"mode": "box", "set": {"data": "visits"}, "task": "8日の来店客数で、上の柵（Q₃＋1.5×IQR）はいくつか。", "predict": {"type": "number", "key": "hi", "label": "上の柵"}, "why": "120人は柵の外。平均（61.5人）は120人に引っ張られて中央値（53.5人）よりかなり大きい。"}, "Q-U05-010": {"mode": "dens", "set": {"classes": "0-10:4,10-30:6"}, "task": "「10以上30未満」（度数6）の棒の高さ（度数密度）はいくつか。", "predict": {"type": "number", "key": "dens:1", "label": "10〜30 の高さ"}, "why": "度数密度＝度数÷幅＝6÷20。「高さ＝度数」に切り替えると、幅20の棒の面積が度数の20倍になってしまう。"}, "Q-U05-020": {"mode": "cmp", "task": "C店のひげが長く伸びているのは、上（売上の多い側）と下（売上の少ない側）のどちらか。", "predict": {"type": "choice", "key": "tail", "label": "ひげが長いのは", "options": ["上（売上の多い側）", "下（売上の少ない側）"]}, "why": "C店はQ₃からひげの端までが、Q₁からひげの端までより長い。売上の多い日が他店より大きく伸びる。中央値は5店ともほぼ同じなので、中央値だけ比べると見落とす。"}, "Q-U05-021": {"mode": "shape", "set": {"dots": false}, "task": "5つの数がまったく同じX店とY店。2店の売上は「同じ分布」と言えるか。", "predict": {"type": "choice", "key": "sameDist", "label": "同じ分布と", "options": ["言える", "言えない"]}, "why": "「中身を見る」で1つ1つの値を出すと、Y店は真ん中に1日もなく2つのかたまりに分かれている。箱ひげ図からは山の数が分からない。"}, "Q-U05-023": {"mode": "box", "set": {"data": "sales"}, "task": "20日の売上の平均はいくつか（中央値は26.5）。", "predict": {"type": "number", "key": "mean", "label": "平均", "unit": "万円"}, "why": "最大値を42（外れ値でない値）まで下げると、平均は26.95まで下がる。外れた1日が平均を押し上げている。"}, "Q-U05-024": {"mode": "hist", "set": {"data": "sales", "w": 5}, "unlock": ["w"], "task": "階級の幅を5万円にすると、いちばん度数が多い階級はどこか。", "predict": {"type": "choice", "key": "modeClass", "label": "いちばん多い階級", "options": ["20〜25", "25〜30", "30〜35"]}, "why": "幅10では「20〜30」の9日がまとまって見えたが、幅5では25〜30に5日、20〜25に4日と分かれる。幅を10・20にも切り替えて比べる。"}, "Q-U05-040": {"mode": "hist", "set": {"data": "zstore", "w": 10}, "unlock": ["w"], "task": "Z店の14日の昼の客数を、階級の幅10と5で描き分け、柱の並び方がどう変わるかを見る。"}, "Q-U08-024": {"mode": "box", "set": {"data": "sales"}, "task": "右に裾が長い20日の売上（12〜55万円。Q₁ 21.5・中央値 26.5）の箱ひげ図。Q₃ はいくつか。", "predict": {"type": "number", "key": "q3", "label": "Q₃", "unit": "万円"}, "why": "Q₁→中央値は5、中央値→Q₃は5.5で箱はほぼ同じ幅だが、上のひげは32から55まで長く伸びる。右に裾が長いと、上側（大きい値の側）が長くなる。"}};window.__LABCFG__=(function(){try{var p=new URLSearchParams(location.search).get("p");return (p&&window.__LABPRESETS__[p])||{};}catch(e){return {};}})();
 var MLRandom = (function(exports) {
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
 /** 種を 32 ビットの整数にそろえる（小数・負の数・大きな数でも同じ規則で）。 */
@@ -402,11 +435,49 @@ if(!$("lk-bar")){const b=document.createElement("div");b.id="lk-bar";b.className
 order.forEach(k=>modes[k].init&&modes[k].init());
 if(cfg.set&&modes[m].apply)modes[m].apply(cfg.set);
 if(STEPS&&STEPS[0].set&&modes[m].apply)modes[m].apply(STEPS[0].set);
-show(m);if(TOUR){tourStart();return;}fixPicks();taskCard();if(cfg.predict)lock(true);
-if(!cfg.predict){const t=$("lk-task");if(t&&EMBED)t.after($("lk-bar"));bar();}else $("lk-bar").hidden=true;
+show(m);handsStart();if(TOUR){tourStart();return;}fixPicks();taskCard();if(cfg.predict)lock(true);
+if(!cfg.predict){const t=$("lk-task");if(t&&EMBED&&!HANDS)t.after($("lk-bar"));bar();}else $("lk-bar").hidden=true;
 ["input","change","click"].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest(".mode"))moved=true;setTimeout(live,0);}));}
+const HANDS=cfg.hands||null;let H=null;
+const INL=!!HANDS&&HANDS.place==="inline";
+let held=false;const hold=on=>{const was=held;held=on;if(was&&!on){modes[cur].render();if(H)handsLook();}};
+if(HANDS){addEventListener("pointerdown",e=>hold(!!e.target.matches&&e.target.matches(".mode input[type=range]")),true);["pointerup","pointercancel","change","blur"].forEach(k=>addEventListener(k,()=>hold(false)));}
+function handsStart(){if(!HANDS)return;const n=HANDS.steps.length+1;H={moved:false,pick:null,rec:Array(n).fill(null),answer:""};
+const row=(i,t,x)=>`<li data-i="${i}"><span class="lk-hno">${i+1}</span><div class="lk-ht">${esc(t)}${x||""}</div><span class="lk-hrec"></span></li>`;
+const box=document.createElement("div");box.id="lk-hands";box.className="lk-hands";
+const opt=`<div class="lk-hopt">${HANDS.options.map(o=>`<button type="button" aria-pressed="false">${esc(o)}</button>`).join("")}</div>`,go='<button type="button" class="lk-hgo" id="lk-hgo" disabled></button>';
+box.innerHTML=`<ol>${row(0,HANDS.ask,INL?"":opt)}${HANDS.steps.map((t,i)=>row(i+1,t.do||t)).join("")}</ol>${INL?"":go}`;if(INL)box.classList.add("lk-hlist");
+$("tabs").before(box);if(HANDS.read)handsFit();
+const end=document.createElement("div");end.id="lk-end";end.className="card lk-end";const m=$("m-"+cur);m.insertBefore(end,m.querySelector("details.card:not([hidden])"));
+if(INL){const at=document.createElement("div"),no=i=>`<span class="lk-hno">${i+1}</span>`;at.id="lk-hat";at.className="lk-hands lk-hat";
+at.innerHTML=`<div>${no(0)}<div class="lk-ht">${esc(HANDS.ask)}${opt}</div></div>${HANDS.steps.map((t,i)=>`<div>${no(i+1)}<div class="lk-ht">${esc(t.do||t)}</div></div>`).join("")}${go}`;
+[...m.querySelectorAll(".lk-step,.row.ctl")].find(e=>e.offsetHeight).before(at);end.before(box);}
+if(HANDS.more){const d=document.createElement("details");d.className="card";d.innerHTML="<summary>くわしく</summary>";HANDS.more.forEach(i=>d.append($(i)));m.append(d);}
+(INL?$("lk-hat"):box).querySelectorAll(".lk-hopt button").forEach(b=>b.onclick=()=>{if(H.rec.slice(1).some(r=>r!==null))return;H.pick=b.textContent;H.rec[0]="";handsDraw();modes[cur].render();handsLook();});
+$("lk-hgo").onclick=()=>end.scrollIntoView({block:"center",behavior:RM()?"auto":"smooth"});handsDraw();modes[cur].render();handsLook();["input","change","click"].forEach(k=>document.addEventListener(k,e=>{if(e.target.closest&&e.target.closest(".lk-step,.row.ctl")){H.moved=true;if(HANDS.wait)handsSkip();}handsLook();}));}
+const hv=k=>{if(k[0]==="#"){const e=$(k.slice(1)),n=+e.value;return {v:Number.isNaN(n)?e.value:n,text:String(e.value).replace("-","−")};}return modes[cur].value(k);};
+const hfill=t=>String(t).replace(/\{([^{}]+)\}/g,(_,k)=>hv(k).text);
+const HOP={"=":(a,b)=>typeof b==="number"?Math.abs(a-b)<1e-9:a===b,"<=":(a,b)=>a<=b+1e-9,">=":(a,b)=>a>=b-1e-9,"<":(a,b)=>a<b-1e-9,">":(a,b)=>a>b+1e-9};
+function handsFit(){const m=$("m-"+cur),row=e=>e.closest(".lk-step")||e.closest("label")||e;m.querySelector("p.mut").hidden=true;
+(HANDS.hide||[]).forEach(i=>row($(i)).classList.add("lk-off"));
+m.querySelectorAll(".row.ctl").forEach(r=>{if([...r.children].every(e=>e.classList.contains("lk-off")))r.classList.add("lk-off");});
+const c=[...m.children].filter(e=>e.matches(".lk-step,.row.ctl")&&e.offsetHeight).pop(),r=document.createElement("div");r.id="lk-read";r.className="card";c.after(r);}
+function handsLook(){if(!HANDS.read)return;const open=handsOpen();$("lk-read").innerHTML=open||!HANDS.wait?hfill(esc(HANDS.read)).replace(/\*\*(.+?)\*\*/g,'<b class="now">$1</b>'):"予想を1つ押すと、ここに数が出る。";
+(HANDS.wait||[]).forEach(i=>$(i).style.visibility=open?"":"hidden");
+if(!held&&H.moved)HANDS.steps.forEach((s,i)=>{if(s.when&&s.when.every(([k,o,v])=>HOP[o](hv(k).v,v)))handsDone(i+2,hfill(s.rec),HANDS.answer);});}
+function handsDraw(){const left=H.rec.filter(r=>r===null).length,now=H.rec.indexOf(null),moved=H.rec.slice(1).some(r=>r!==null);
+document.querySelectorAll("#lk-hands li").forEach((li,i)=>{const done=H.rec[i]!==null;const skip=!i&&done&&!H.pick;li.className=skip?"skip":done?"done":i===now?"lk-hnow":"";li.setAttribute("aria-current",i===now?"step":"false");
+li.querySelector(".lk-hno").textContent=skip?"−":done?"✓":i+1;li.querySelector(".lk-hrec").textContent=(INL&&!i?H.pick:H.rec[i])||"";});
+if(INL)[...$("lk-hat").children].forEach((e,i)=>e.classList.toggle("on",i===(now<0?H.rec.length:now)));
+document.querySelectorAll(".lk-hopt button").forEach(b=>{const on=b.textContent===H.pick;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.disabled=moved&&!on;});
+const go=$("lk-hgo"),end=$("lk-end");go.disabled=!!left;go.textContent=left?`つまり　あと${left}つで、いちばん下に出る`:"つまりが出た　読む ▼";
+if(left)end.innerHTML=`<b>つまり</b>　<span class="mut">あと${left}つの手順が済むと、ここに出る。</span>`;
+else if(!end.classList.contains("on")){end.classList.add("on");end.innerHTML=`<b>つまり</b>${H.answer?`<div class="lk-hans">${H.pick?`予想は「${esc(H.pick)}」。`:""}${esc(H.answer)}</div>`:""}<div>${esc(HANDS.gist)}</div>`;haptic();}}
+function handsDone(i,rec,answer){if(!H||H.rec[i-1]!==null)return;H.rec[i-1]=rec;if(answer)H.answer=answer;if(H.rec[0]===null)H.rec[0]="";handsDraw();}
+const handsOpen=()=>!H||H.rec[0]!==null;
+function handsSkip(){if(!handsOpen()){H.rec[0]="";handsDraw();}}
 const rng=seed=>{const R=MLRandom.createRandom(seed);const f=()=>R.next();f.seed=R.seed;f.int=(lo,hi)=>R.int(lo,hi);f.normal=()=>MLRandom.normal(R);f.shuffle=a=>MLRandom.shuffle(R,a);f.sample=(a,k)=>MLRandom.sampleWithout(R,a,k);return f;};
-return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,fixed,approx,embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
+return {cfg,$,esc,rng,get step(){return si;},register,show,start,stepper,setRange,formula,fmtNum,fixed,approx,handsDone,handsOpen,handsSkip,get held(){return held;},embed:EMBED,focus:FOCUS,get last(){return last;},get locked(){return locked;},value:k=>modes[cur].value(k),get mode(){return cur;},
 tour:TOUR?{go:tGo,frame:tFrame,play:tPlay,free:tFree,back:tBack,get state(){return {i:T.i,f:T.f,free:T.free,playing:!!T.timer};}}:null};
 })();
 const $=LK.$,esc=LK.esc,f=LK.fmtNum;
@@ -460,6 +531,7 @@ init(){$("hdata").innerHTML=Object.entries(DATA).map(([k,d])=>`<option value="${
 apply(s){if(s.data)$("hdata").value=s.data;if(s.w)$("hw").value=String(s.w);hRender();},
 render:hRender,
 value(key){const {d,cls}=hCur();if(key==="modeClass"){const m=hMode();return {v:m,text:m};}
+if(key==="top"){const t=Math.max(...cls.map(c=>c.n));return {v:t,text:t+"日"};}
 if(key==="nbins")return {v:cls.length,text:cls.length+"個"};
 const t=+key.split(":")[1],p=d.v.filter(x=>x<t).length/d.v.length;return {v:p,text:p.toFixed(2)};}});
 function bVals(){const d=DATA[$("bdata").value],v=[...d.v].sort((a,b)=>a-b);v[v.length-1]=+$("bmax").value;return v;}
